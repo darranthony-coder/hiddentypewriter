@@ -121,7 +121,7 @@ nav a:hover{color:#fff}
   position:relative;
   overflow:hidden;
   background:
-    linear-gradient(rgba(9,9,9,0.25), rgba(9,9,9,0.55)),
+    linear-gradient(rgba(9,9,9,.25),rgba(9,9,9,.55)),
     url('16015a3b06d7d2d9cb0a3251084cdb55.jpg')
     center/cover no-repeat;
 }
@@ -192,6 +192,155 @@ h1 span{color:#d64b55}
   background:transparent;
   color:white;
 }
+
+/* YUIITSU MUSIC PLAYER */
+
+.featured-track{
+  padding:65px 9%;
+  background:
+    radial-gradient(ellipse at 85% 50%,rgba(150,25,38,.16),transparent 55%),
+    #0d0d0d;
+  border-bottom:1px solid #292929;
+}
+
+.track-label{
+  color:#df626a;
+  font-size:11px;
+  letter-spacing:4px;
+  font-weight:bold;
+  margin-bottom:22px;
+}
+
+.player-card{
+  display:grid;
+  grid-template-columns:minmax(230px,360px) 1fr;
+  gap:35px;
+  align-items:center;
+  background:linear-gradient(135deg,#191919,#101010);
+  border:1px solid #373737;
+  border-radius:12px;
+  padding:25px;
+  box-shadow:0 15px 45px rgba(0,0,0,.4);
+}
+
+.track-cover-wrap{
+  position:relative;
+  overflow:hidden;
+  border-radius:8px;
+  box-shadow:0 12px 35px rgba(0,0,0,.5);
+}
+
+.track-cover{
+  display:block;
+  width:100%;
+  aspect-ratio:1/1;
+  object-fit:cover;
+}
+
+.track-info{
+  min-width:0;
+}
+
+.track-tag{
+  display:inline-block;
+  color:#fff;
+  background:#a92130;
+  padding:7px 11px;
+  border-radius:3px;
+  font-size:10px;
+  font-weight:bold;
+  letter-spacing:2px;
+  margin-bottom:18px;
+}
+
+.track-info h2{
+  font-size:clamp(28px,4vw,43px);
+  letter-spacing:2px;
+  margin-bottom:10px;
+}
+
+.track-subtitle{
+  color:#aaa;
+  font-size:14px;
+  line-height:1.7;
+  margin-bottom:28px;
+}
+
+.audio-player{
+  width:100%;
+}
+
+.time-row{
+  display:flex;
+  justify-content:space-between;
+  color:#999;
+  font-size:11px;
+  font-variant-numeric:tabular-nums;
+  margin-bottom:9px;
+}
+
+.seek-bar{
+  width:100%;
+  height:5px;
+  accent-color:#c52d35;
+  cursor:pointer;
+  display:block;
+}
+
+.player-controls{
+  display:flex;
+  align-items:center;
+  gap:17px;
+  margin-top:22px;
+}
+
+.play-button{
+  width:58px;
+  height:58px;
+  border:0;
+  border-radius:50%;
+  background:#bd2935;
+  color:#fff;
+  font-size:23px;
+  cursor:pointer;
+  box-shadow:0 0 25px rgba(189,41,53,.25);
+  transition:transform .2s,background .2s;
+}
+
+.play-button:hover{
+  transform:scale(1.07);
+  background:#d43845;
+}
+
+.player-status{
+  color:#aaa;
+  font-size:11px;
+  letter-spacing:1px;
+}
+
+.volume-control{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  margin-left:auto;
+  color:#aaa;
+}
+
+.volume-control input{
+  width:85px;
+  accent-color:#c52d35;
+  cursor:pointer;
+}
+
+.track-error{
+  display:none;
+  color:#e58b91;
+  font-size:12px;
+  margin-top:12px;
+  line-height:1.5;
+}
+
+/* GENERAL SECTIONS */
 
 .section{padding:75px 9%}
 
@@ -272,7 +421,7 @@ h2{
   line-height:1.6;
 }
 
-/* MUSIC SECTION */
+/* MUSIC ALBUMS */
 
 .music-section{
   background:#101010;
@@ -398,9 +547,7 @@ footer strong{
 
   header{padding:15px 5% 12px}
 
-  .header-top{
-    gap:10px;
-  }
+  .header-top{gap:10px}
 
   .logo{
     font-size:15px;
@@ -408,7 +555,6 @@ footer strong{
   }
 
   nav{gap:10px}
-
   nav a{display:none}
 
   .lang{
@@ -433,10 +579,7 @@ footer strong{
     min-height:750px;
     padding:65px 7%;
     background-image:
-      linear-gradient(
-        rgba(9,9,9,0.25),
-        rgba(9,9,9,0.55)
-      ),
+      linear-gradient(rgba(9,9,9,.25),rgba(9,9,9,.55)),
       url('yuitsu-mobile.jpg');
     background-position:center center;
     background-size:cover;
@@ -444,11 +587,7 @@ footer strong{
   }
 
   .hero:after{
-    background:linear-gradient(
-      90deg,
-      rgba(9,9,9,0.45) 0%,
-      transparent 100%
-    );
+    background:linear-gradient(90deg,rgba(9,9,9,.45) 0%,transparent 100%);
   }
 
   .hero-content{max-width:100%}
@@ -459,6 +598,26 @@ footer strong{
   }
 
   .hero p{font-size:16px}
+
+  .featured-track{padding:48px 7%}
+
+  .player-card{
+    grid-template-columns:1fr;
+    gap:25px;
+    padding:18px;
+  }
+
+  .track-cover-wrap{
+    width:100%;
+    max-width:340px;
+    margin:auto;
+  }
+
+  .track-info h2{font-size:30px}
+
+  .player-controls{gap:13px}
+
+  .volume-control input{width:65px}
 
   .section{padding:55px 7%}
 
@@ -563,6 +722,95 @@ footer strong{
   </div>
 </section>
 
+<!-- YUIITSU FEATURED SOUNDTRACK -->
+
+<section class="featured-track">
+
+  <div class="track-label">YUIITSU · OFFICIAL SOUNDTRACK</div>
+
+  <div class="player-card">
+
+    <div class="track-cover-wrap">
+      <img
+        class="track-cover"
+        src="AME%20NO%20YAIBA.png"
+        alt="AME NO YAIBA soundtrack artwork">
+    </div>
+
+    <div class="track-info">
+
+      <div class="track-tag">NEW RELEASE</div>
+
+      <h2>AME NO YAIBA</h2>
+
+      <p class="track-subtitle">
+        YUIITSU Original Soundtrack
+        <br>
+        An original song from the YUIITSU universe.
+      </p>
+
+      <audio id="yuitsuAudio" preload="metadata">
+        <source src="%E9%9B%A8%E3%81%AE%E5%88%80.mp3" type="audio/mpeg">
+        Your browser does not support audio playback.
+      </audio>
+
+      <div class="audio-player">
+
+        <div class="time-row">
+          <span id="currentTime">00:00</span>
+          <span id="duration">00:00</span>
+        </div>
+
+        <input
+          class="seek-bar"
+          id="seekBar"
+          type="range"
+          min="0"
+          max="100"
+          value="0"
+          step="0.1"
+          aria-label="Audio progress">
+
+        <div class="player-controls">
+
+          <button
+            class="play-button"
+            id="playButton"
+            type="button"
+            aria-label="Play">
+            ▶
+          </button>
+
+          <span class="player-status" id="playerStatus">
+            READY TO PLAY
+          </span>
+
+          <div class="volume-control">
+            <span>♪</span>
+            <input
+              id="volumeBar"
+              type="range"
+              min="0"
+              max="1"
+              step="0.05"
+              value="0.8"
+              aria-label="Volume">
+          </div>
+
+        </div>
+
+        <p class="track-error" id="trackError">
+          The audio could not be loaded. Please try again later.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
 <section class="section" id="about">
 
   <div class="section-label"
@@ -662,8 +910,6 @@ footer strong{
 
   <div class="album-grid">
 
-    <!-- AMAMI -->
-
     <div class="music-card">
 
       <img class="album-cover"
@@ -682,51 +928,35 @@ footer strong{
 
         <a class="platform-link spotify-link"
           href="https://open.spotify.com/intl-fr/album/07nORJq5asmOfFaNQvtG65?si=6Dw4QmppRxCGIBLydxryTA"
-          target="_blank" rel="noopener noreferrer">
-          SPOTIFY
-        </a>
+          target="_blank" rel="noopener noreferrer">SPOTIFY</a>
 
         <a class="platform-link"
           href="https://link.deezer.com/s/35ebKVFlQfYRdmdiUNhz0"
-          target="_blank" rel="noopener noreferrer">
-          DEEZER
-        </a>
+          target="_blank" rel="noopener noreferrer">DEEZER</a>
 
         <a class="platform-link"
           href="https://music.apple.com/lu/album/amami/6838495882?l=fr-FR"
-          target="_blank" rel="noopener noreferrer">
-          APPLE MUSIC
-        </a>
+          target="_blank" rel="noopener noreferrer">APPLE MUSIC</a>
 
         <a class="platform-link"
           href="https://tidal.com/album/581734248/u"
-          target="_blank" rel="noopener noreferrer">
-          TIDAL
-        </a>
+          target="_blank" rel="noopener noreferrer">TIDAL</a>
 
         <a class="platform-link"
           href="https://music.amazon.com.br/albums/B0HSQDDGL1?ref=dm_sh_4cPFP5oZ9zgR5Fs86nEyUB0XI"
-          target="_blank" rel="noopener noreferrer">
-          AMAZON MUSIC
-        </a>
+          target="_blank" rel="noopener noreferrer">AMAZON MUSIC</a>
 
         <a class="platform-link"
           href="https://music.youtube.com/playlist?list=OLAK5uy_nOEp08drAQkkaJ0KQCvU_-i7erslQOB0Q&si=fg_3AVS6KpDjoOKs&drli=1"
-          target="_blank" rel="noopener noreferrer">
-          YOUTUBE MUSIC
-        </a>
+          target="_blank" rel="noopener noreferrer">YOUTUBE MUSIC</a>
 
         <a class="platform-link"
           href="https://youtube.com/playlist?list=OLAK5uy_n1bmbRDsB8uWUhMEDJAQzqxCyBrkkq_BQ&si=RP3rOh8s9g_kN6He"
-          target="_blank" rel="noopener noreferrer">
-          YOUTUBE
-        </a>
+          target="_blank" rel="noopener noreferrer">YOUTUBE</a>
 
       </div>
 
     </div>
-
-    <!-- VITA DA CLONE -->
 
     <div class="music-card">
 
@@ -746,33 +976,23 @@ footer strong{
 
         <a class="platform-link spotify-link"
           href="https://open.spotify.com/intl-fr/album/1pKWV94CL9VXrTfSbKBtVy?si=TBCE7ItaT2iKLw7XLIAYrg"
-          target="_blank" rel="noopener noreferrer">
-          SPOTIFY
-        </a>
+          target="_blank" rel="noopener noreferrer">SPOTIFY</a>
 
         <a class="platform-link"
           href="https://www.deezer.com/fr/album/981656351"
-          target="_blank" rel="noopener noreferrer">
-          DEEZER
-        </a>
+          target="_blank" rel="noopener noreferrer">DEEZER</a>
 
         <a class="platform-link"
           href="https://music.apple.com/lu/album/vita-da-clone/6769385894?l=fr-FR"
-          target="_blank" rel="noopener noreferrer">
-          APPLE MUSIC
-        </a>
+          target="_blank" rel="noopener noreferrer">APPLE MUSIC</a>
 
         <a class="platform-link"
           href="https://tidal.com/album/524153768/u"
-          target="_blank" rel="noopener noreferrer">
-          TIDAL
-        </a>
+          target="_blank" rel="noopener noreferrer">TIDAL</a>
 
         <a class="platform-link"
           href="https://music.youtube.com/playlist?list=OLAK5uy_mh2hQXamq8enAYxVqGiGekLFMvBq4P1_A"
-          target="_blank" rel="noopener noreferrer">
-          YOUTUBE MUSIC
-        </a>
+          target="_blank" rel="noopener noreferrer">YOUTUBE MUSIC</a>
 
       </div>
 
@@ -815,6 +1035,88 @@ function comingSoon(){
     ?"Secure streaming will be available soon. Stay tuned!"
     :"Lo streaming sicuro sarà disponibile prossimamente. Resta aggiornato!");
 }
+
+/* CUSTOM YUIITSU AUDIO PLAYER */
+
+const audio=document.getElementById("yuitsuAudio");
+const playButton=document.getElementById("playButton");
+const seekBar=document.getElementById("seekBar");
+const volumeBar=document.getElementById("volumeBar");
+const currentTimeDisplay=document.getElementById("currentTime");
+const durationDisplay=document.getElementById("duration");
+const playerStatus=document.getElementById("playerStatus");
+const trackError=document.getElementById("trackError");
+
+function formatTime(seconds){
+  if(!Number.isFinite(seconds)) return "00:00";
+  const minutes=Math.floor(seconds/60);
+  const remaining=Math.floor(seconds%60);
+  return String(minutes).padStart(2,"0")+":"+String(remaining).padStart(2,"0");
+}
+
+playButton.addEventListener("click",async()=>{
+  if(audio.paused){
+    try{
+      await audio.play();
+      trackError.style.display="none";
+    }catch(error){
+      playerStatus.textContent="AUDIO UNAVAILABLE";
+      trackError.style.display="block";
+    }
+  }else{
+    audio.pause();
+  }
+});
+
+audio.addEventListener("play",()=>{
+  playButton.textContent="Ⅱ";
+  playButton.setAttribute("aria-label","Pause");
+  playerStatus.textContent="NOW PLAYING";
+});
+
+audio.addEventListener("pause",()=>{
+  playButton.textContent="▶";
+  playButton.setAttribute("aria-label","Play");
+  if(!audio.ended){
+    playerStatus.textContent="PAUSED";
+  }
+});
+
+audio.addEventListener("loadedmetadata",()=>{
+  durationDisplay.textContent=formatTime(audio.duration);
+});
+
+audio.addEventListener("timeupdate",()=>{
+  currentTimeDisplay.textContent=formatTime(audio.currentTime);
+
+  if(Number.isFinite(audio.duration)&&audio.duration>0){
+    seekBar.value=(audio.currentTime/audio.duration)*100;
+  }
+});
+
+seekBar.addEventListener("input",()=>{
+  if(Number.isFinite(audio.duration)&&audio.duration>0){
+    audio.currentTime=(seekBar.value/100)*audio.duration;
+  }
+});
+
+volumeBar.addEventListener("input",()=>{
+  audio.volume=Number(volumeBar.value);
+});
+
+audio.addEventListener("ended",()=>{
+  playButton.textContent="▶";
+  playButton.setAttribute("aria-label","Play");
+  playerStatus.textContent="TRACK FINISHED";
+  seekBar.value=0;
+});
+
+audio.addEventListener("error",()=>{
+  playerStatus.textContent="AUDIO UNAVAILABLE";
+  trackError.style.display="block";
+});
+
+audio.volume=0.8;
 </script>
 
 </body>
