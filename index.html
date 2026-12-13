@@ -237,9 +237,7 @@ h1 span{color:#d64b55}
   object-fit:cover;
 }
 
-.track-info{
-  min-width:0;
-}
+.track-info{min-width:0}
 
 .track-tag{
   display:inline-block;
@@ -266,9 +264,7 @@ h1 span{color:#d64b55}
   margin-bottom:28px;
 }
 
-.audio-player{
-  width:100%;
-}
+.audio-player{width:100%}
 
 .time-row{
   display:flex;
@@ -546,7 +542,6 @@ footer strong{
 @media(max-width:700px){
 
   header{padding:15px 5% 12px}
-
   .header-top{gap:10px}
 
   .logo{
@@ -616,25 +611,16 @@ footer strong{
   .track-info h2{font-size:30px}
 
   .player-controls{gap:13px}
-
   .volume-control input{width:65px}
 
   .section{padding:55px 7%}
-
   .series-card{grid-template-columns:1fr}
-
   .poster{min-height:230px}
-
   .details{padding:27px}
-
   .album-grid{grid-template-columns:1fr}
-
   .music-card{padding:20px}
-
   .album-cover{max-width:320px}
-
   .platform-grid{grid-template-columns:1fr 1fr}
-
   footer{padding:30px 7%}
 }
 
@@ -750,7 +736,7 @@ footer strong{
       </p>
 
       <audio id="yuitsuAudio" preload="metadata">
-        <source src="%E9%9B%A8%E3%81%AE%E5%88%80.mp3" type="audio/mpeg">
+        <source src="Ame%20no%20yaiba.mp3" type="audio/mpeg">
         Your browser does not support audio playback.
       </audio>
 
@@ -761,23 +747,14 @@ footer strong{
           <span id="duration">00:00</span>
         </div>
 
-        <input
-          class="seek-bar"
-          id="seekBar"
-          type="range"
-          min="0"
-          max="100"
-          value="0"
-          step="0.1"
+        <input class="seek-bar" id="seekBar"
+          type="range" min="0" max="100" value="0" step="0.1"
           aria-label="Audio progress">
 
         <div class="player-controls">
 
-          <button
-            class="play-button"
-            id="playButton"
-            type="button"
-            aria-label="Play">
+          <button class="play-button" id="playButton"
+            type="button" aria-label="Play">
             ▶
           </button>
 
@@ -787,13 +764,8 @@ footer strong{
 
           <div class="volume-control">
             <span>♪</span>
-            <input
-              id="volumeBar"
-              type="range"
-              min="0"
-              max="1"
-              step="0.05"
-              value="0.8"
+            <input id="volumeBar" type="range"
+              min="0" max="1" step="0.05" value="0.8"
               aria-label="Volume">
           </div>
 
@@ -913,8 +885,7 @@ footer strong{
     <div class="music-card">
 
       <img class="album-cover"
-        src="Amami.png"
-        alt="AMAMI album cover">
+        src="Amami.png" alt="AMAMI album cover">
 
       <h3>AMAMI</h3>
 
@@ -961,8 +932,7 @@ footer strong{
     <div class="music-card">
 
       <img class="album-cover"
-        src="Vita da clone.png"
-        alt="Vita da Clone album cover">
+        src="Vita da clone.png" alt="Vita da Clone album cover">
 
       <h3>VITA DA CLONE</h3>
 
