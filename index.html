@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>HIDDEN TYPEWRITER | Original Stories</title>
+<meta name="description" content="Discover original stories and exclusive cinematic series on Hidden Typewriter.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#090909;color:#fff;font-family:Arial,Helvetica,sans-serif}
+header{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #252525;background:#090909}
+.logo{font-size:21px;font-weight:800;letter-spacing:3px}
+.logo span{color:#c52d35}
+nav{display:flex;align-items:center;gap:28px}
+nav a{color:#ccc;text-decoration:none;font-size:13px}
+nav a:hover{color:#fff}
+.lang{background:#171717;color:white;border:1px solid #444;padding:10px 14px;border-radius:5px;cursor:pointer}
+.hero{min-height:570px;padding:90px 9%;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 75% 45%,#542027 0%,#251014 28%,#090909 72%)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#090909 0%,transparent 100%);pointer-events:none}
+.hero-content{position:relative;z-index:1;max-width:650px}
+.eyebrow{color:#df626a;font-size:12px;letter-spacing:4px;font-weight:bold;margin-bottom:22px}
+h1{font-size:clamp(48px,8vw,88px);line-height:.98;letter-spacing:-4px;margin-bottom:25px}
+h1 span{color:#d64b55}
+.hero p{color:#c2c2c2;font-size:17px;line-height:1.7;max-width:490px;margin-bottom:30px}
+.buttons{display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:15px 25px;border-radius:4px;text-decoration:none;font-weight:bold;font-size:13px;cursor:pointer;border:1px solid #555}
+.primary{background:#bd2935;color:white;border-color:#bd2935}
+.secondary{background:transparent;color:white}
+.section{padding:75px 9%}
+.section-label{font-size:11px;letter-spacing:4px;color:#d64b55;margin-bottom:15px}
+h2{font-size:34px;margin-bottom:18px}
+.intro{color:#aaa;line-height:1.7;max-width:650px}
+.series-card{margin-top:35px;background:#141414;border:1px solid #292929;border-radius:8px;overflow:hidden;display:grid;grid-template-columns:1.1fr 1fr}
+.poster{min-height:300px;background:radial-gradient(circle at 65% 35%,#8d303b,#34131b 45%,#101010 85%);display:flex;align-items:center;justify-content:center;text-align:center;padding:25px}
+.poster strong{font-size:clamp(35px,6vw,65px);letter-spacing:7px;text-shadow:0 5px 25px #000}
+.details{padding:40px;display:flex;flex-direction:column;justify-content:center}
+.details h3{font-size:30px;letter-spacing:3px;margin-bottom:14px}
+.details p{color:#aaa;line-height:1.8;margin-bottom:20px}
+.meta{color:#d76b72;font-size:12px;letter-spacing:1px;margin-bottom:20px}
+.notice{color:#888;font-size:12px;margin-top:15px;line-height:1.6}
+footer{padding:35px 9%;border-top:1px solid #292929;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#777;font-size:12px}
+footer strong{color:#ddd;letter-spacing:2px}
+@media(max-width:700px){
+header{padding:0 5%;height:70px}
+.logo{font-size:16px;letter-spacing:2px}
+nav{gap:12px}
+nav a{display:none}
+.hero{min-height:510px;padding:65px 7%}
+h1{letter-spacing:-2px}
+.section{padding:55px 7%}
+.series-card{grid-template-columns:1fr}
+.poster{min-height:230px}
+.details{padding:27px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">HIDDEN<span>TYPEWRITER</span></div>
+  <nav>
+    <a href="#home" data-en="Home" data-it="Home">Home</a>
+    <a href="#series" data-en="Series" data-it="Serie">Series</a>
+    <button class="lang" onclick="toggleLanguage()">EN / IT</button>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow" data-en="INDEPENDENT CINEMATIC STORIES" data-it="STORIE CINEMATOGRAFICHE INDIPENDENTI">INDEPENDENT CINEMATIC STORIES</div>
+    <h1>HIDDEN<br><span>TYPEWRITER</span></h1>
+    <p data-en="Discover original worlds, unforgettable characters and stories created beyond imagination." data-it="Scopri mondi originali, personaggi indimenticabili e storie nate oltre ogni immaginazione.">Discover original worlds, unforgettable characters and stories created beyond imagination.</p>
+    <div class="buttons">
+      <a href="#series" class="btn primary" data-en="DISCOVER OUR SERIES" data-it="SCOPRI LE NOSTRE SERIE">DISCOVER OUR SERIES</a>
+      <a href="#about" class="btn secondary" data-en="OUR STORY" data-it="LA NOSTRA STORIA">OUR STORY</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="section-label" data-en="OUR VISION" data-it="LA NOSTRA VISIONE">OUR VISION</div>
+  <h2 data-en="Stories without limits." data-it="Storie senza limiti.">Stories without limits.</h2>
+  <p class="intro" data-en="Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins with one original action series." data-it="Hidden Typewriter è una piattaforma creativa indipendente dedicata a storie originali, personaggi unici ed esperienze cinematografiche. Il nostro viaggio inizia con una serie d'azione originale.">Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins with one original action series.</p>
+</section>
+
+<section class="section" id="series">
+  <div class="section-label" data-en="FEATURED ORIGINAL" data-it="PRODUZIONE ORIGINALE">FEATURED ORIGINAL</div>
+  <h2 data-en="Discover the series" data-it="Scopri la serie">Discover the series</h2>
+
+  <div class="series-card">
+    <div class="poster">
+      <strong>YUIITSU</strong>
+    </div>
+    <div class="details">
+      <div class="meta">ORIGINAL SERIES · ACTION</div>
+      <h3>YUIITSU</h3>
+      <p data-en="An original action universe. Discover the characters, the story and a world created entirely from an independent imagination." data-it="Un universo d'azione originale. Scopri i personaggi, la storia e un mondo creato interamente da un'immaginazione indipendente.">An original action universe. Discover the characters, the story and a world created entirely from an independent imagination.</p>
+      <div class="meta" data-en="15 MIN APPROX. · ENGLISH SUBTITLES" data-it="15 MIN CIRCA · SOTTOTITOLI IN INGLESE">15 MIN APPROX. · ENGLISH SUBTITLES</div>
+      <button class="btn primary" onclick="comingSoon()" data-en="WATCH THE SERIES" data-it="GUARDA LA SERIE">WATCH THE SERIES</button>
+      <div class="notice" data-en="Episodes and secure streaming access are coming soon." data-it="Gli episodi e l'accesso sicuro allo streaming saranno disponibili prossimamente.">Episodes and secure streaming access are coming soon.</div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <strong>HIDDEN TYPEWRITER</strong>
+  <span>© 2026 Hidden Typewriter. All rights reserved.</span>
+  <span>Independent creative platform</span>
+</footer>
+
+<script>
+let currentLanguage="en";
+
+function toggleLanguage(){
+  currentLanguage=currentLanguage==="en"?"it":"en";
+  document.documentElement.lang=currentLanguage;
+  document.querySelectorAll("[data-en]").forEach(element=>{
+    element.textContent=element.getAttribute("data-"+currentLanguage);
+  });
+}
+
+function comingSoon(){
+  alert(currentLanguage==="en"
+    ?"Secure streaming will be available soon. Stay tuned!"
+    :"Lo streaming sicuro sarà disponibile prossimamente. Resta aggiornato!");
+}
+</script>
+
+</body>
+</html>
