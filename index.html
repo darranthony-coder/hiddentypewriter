@@ -117,9 +117,11 @@ nav a:hover{color:#fff}
 
 .hero{
   min-height:570px;
-  padding:90px 9%;
+  padding:75px 7.8%;
   display:flex;
   align-items:center;
+  justify-content:space-between;
+  gap:55px;
   position:relative;
   overflow:hidden;
   background:
@@ -132,13 +134,15 @@ nav a:hover{color:#fff}
   content:"";
   position:absolute;
   inset:0;
-  background:linear-gradient(90deg,#090909 0%,transparent 100%);
+  background:linear-gradient(90deg,rgba(9,9,9,.55) 0%,rgba(9,9,9,.08) 100%);
   pointer-events:none;
+  z-index:0;
 }
 
 .hero-content{
   position:relative;
-  z-index:1;
+  z-index:2;
+  flex:1 1 48%;
   max-width:650px;
 }
 
@@ -193,6 +197,29 @@ h1 span{color:#d64b55}
 .secondary{
   background:transparent;
   color:white;
+}
+
+/* HERO VIDEO */
+
+.hero-video-wrap{
+  position:relative;
+  z-index:2;
+  flex:0 1 47%;
+  width:47%;
+  max-width:620px;
+  aspect-ratio:16/9;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:9px;
+  background:#080808;
+  box-shadow:0 15px 50px rgba(0,0,0,.55);
+}
+
+.hero-video{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
 }
 
 /* FEATURED SOUNDTRACK */
@@ -397,8 +424,6 @@ h2{
   flex-direction:column;
   justify-content:center;
 }
-
-/* YUIITSU LOGO ON RIGHT PANEL */
 
 .yuitsu-logo-wrap{
   width:100%;
@@ -664,8 +689,12 @@ footer strong{
   }
 
   .hero{
-    min-height:750px;
+    min-height:0;
     padding:65px 7%;
+    flex-direction:column;
+    align-items:flex-start;
+    justify-content:center;
+    gap:35px;
     background-image:
       linear-gradient(rgba(9,9,9,.25),rgba(9,9,9,.55)),
       url('yuitsu-mobile.jpg');
@@ -678,7 +707,11 @@ footer strong{
     background:linear-gradient(90deg,rgba(9,9,9,.45) 0%,transparent 100%);
   }
 
-  .hero-content{max-width:100%}
+  .hero-content{
+    max-width:100%;
+    width:100%;
+    flex:auto;
+  }
 
   h1{
     letter-spacing:-2px;
@@ -686,6 +719,13 @@ footer strong{
   }
 
   .hero p{font-size:16px}
+
+  .hero-video-wrap{
+    width:100%;
+    max-width:100%;
+    flex:none;
+    aspect-ratio:16/9;
+  }
 
   .featured-track{padding:48px 7%}
 
@@ -802,37 +842,54 @@ footer strong{
 <!-- HOME -->
 
 <section class="hero" id="home">
-<div class="hero-content">
 
-  <div class="eyebrow"
-    data-en="INDEPENDENT CINEMATIC STORIES"
-    data-it="STORIE CINEMATOGRAFICHE INDIPENDENTI">
-    INDEPENDENT CINEMATIC STORIES
+  <div class="hero-content">
+
+    <div class="eyebrow"
+      data-en="INDEPENDENT CINEMATIC STORIES"
+      data-it="STORIE CINEMATOGRAFICHE INDIPENDENTI">
+      INDEPENDENT CINEMATIC STORIES
+    </div>
+
+    <h1>HIDDEN<br><span>TYPEWRITER</span></h1>
+
+    <p
+      data-en="Discover original worlds, unforgettable characters and stories created beyond imagination."
+      data-it="Scopri mondi originali, personaggi indimenticabili e storie nate oltre ogni immaginazione.">
+      Discover original worlds, unforgettable characters and stories created beyond imagination.
+    </p>
+
+    <div class="buttons">
+      <a href="#series" class="btn primary"
+        data-en="DISCOVER OUR SERIES"
+        data-it="SCOPRI LE NOSTRE SERIE">
+        DISCOVER OUR SERIES
+      </a>
+
+      <a href="#about" class="btn secondary"
+        data-en="OUR STORY"
+        data-it="LA NOSTRA STORIA">
+        OUR STORY
+      </a>
+    </div>
+
   </div>
 
-  <h1>HIDDEN<br><span>TYPEWRITER</span></h1>
+  <!-- VIDEO INDEPENDANTE DANS LE HERO -->
 
-  <p
-    data-en="Discover original worlds, unforgettable characters and stories created beyond imagination."
-    data-it="Scopri mondi originali, personaggi indimenticabili e storie nate oltre ogni immaginazione.">
-    Discover original worlds, unforgettable characters and stories created beyond imagination.
-  </p>
-
-  <div class="buttons">
-    <a href="#series" class="btn primary"
-      data-en="DISCOVER OUR SERIES"
-      data-it="SCOPRI LE NOSTRE SERIE">
-      DISCOVER OUR SERIES
-    </a>
-
-    <a href="#about" class="btn secondary"
-      data-en="OUR STORY"
-      data-it="LA NOSTRA STORIA">
-      OUR STORY
-    </a>
+  <div class="hero-video-wrap">
+    <video
+      class="hero-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="metadata">
+      <source src="1215.mp4" type="video/mp4">
+      Your browser does not support video playback.
+    </video>
   </div>
 
-</div>
 </section>
 
 <!-- FEATURED SOUNDTRACK -->
@@ -948,15 +1005,11 @@ footer strong{
 
 <div class="series-card">
 
-  <!-- LEFT: OFFICIAL POSTER ONLY -->
-
   <div class="poster">
     <img
       src="Banniere%20YUIITSU%209-16.png"
       alt="YUIITSU official poster">
   </div>
-
-  <!-- RIGHT: LOGO, TITLE AND DESCRIPTION -->
 
   <div class="details">
 
