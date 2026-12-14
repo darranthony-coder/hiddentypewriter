@@ -376,29 +376,19 @@ h2{
   min-height:500px;
   background:#090909;
   display:flex;
-  flex-direction:column;
   align-items:center;
   justify-content:center;
   overflow:hidden;
-  padding:12px;
+  padding:0;
 }
 
 .poster img{
   display:block;
   width:100%;
-  height:auto;
+  height:100%;
   max-height:650px;
   object-fit:contain;
   object-position:center;
-}
-
-.yuitsu-logo{
-  display:block;
-  width:94%;
-  max-width:520px;
-  height:auto;
-  object-fit:contain;
-  margin:12px auto 5px;
 }
 
 .details{
@@ -406,6 +396,27 @@ h2{
   display:flex;
   flex-direction:column;
   justify-content:center;
+}
+
+/* YUIITSU LOGO ON RIGHT PANEL */
+
+.yuitsu-logo-wrap{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin:0 auto 25px;
+  padding:5px 0;
+}
+
+.yuitsu-logo{
+  display:block;
+  width:100%;
+  max-width:540px;
+  height:auto;
+  max-height:190px;
+  object-fit:contain;
+  object-position:center;
 }
 
 .details h3{
@@ -706,16 +717,22 @@ footer strong{
 
   .poster img{
     width:100%;
+    height:auto;
     max-height:none;
   }
 
-  .yuitsu-logo{
-    width:92%;
-    max-width:520px;
-    margin:10px auto 12px;
+  .details{padding:27px}
+
+  .yuitsu-logo-wrap{
+    margin:0 auto 22px;
+    padding:0;
   }
 
-  .details{padding:27px}
+  .yuitsu-logo{
+    width:100%;
+    max-width:480px;
+    max-height:150px;
+  }
 
   .comics-card{
     grid-template-columns:1fr;
@@ -931,20 +948,24 @@ footer strong{
 
 <div class="series-card">
 
-  <div class="poster">
+  <!-- LEFT: OFFICIAL POSTER ONLY -->
 
+  <div class="poster">
     <img
       src="Banniere%20YUIITSU%209-16.png"
       alt="YUIITSU official poster">
-
-    <img
-      class="yuitsu-logo"
-      src="a_clean_graphic_png_logo_on_a_transparent_checkerb.png"
-      alt="YUIITSU Tabula rasa logo">
-
   </div>
 
+  <!-- RIGHT: LOGO, TITLE AND DESCRIPTION -->
+
   <div class="details">
+
+    <div class="yuitsu-logo-wrap">
+      <img
+        class="yuitsu-logo"
+        src="a_clean_graphic_png_logo_on_a_transparent_checkerb.png"
+        alt="YUIITSU Tabula rasa logo">
+    </div>
 
     <div class="meta">ORIGINAL SERIES · ACTION</div>
 
