@@ -60,6 +60,7 @@ nav a:hover{color:#fff}
   padding:10px 14px;
   border-radius:5px;
   cursor:pointer;
+  font-family:Arial,Helvetica,sans-serif;
 }
 
 .header-platforms{
@@ -804,7 +805,15 @@ footer strong{
     <a href="#series" data-en="Series" data-it="Serie">Series</a>
     <a href="#comics" data-en="Comics" data-it="Fumetti">Comics</a>
     <a href="#music" data-en="Music" data-it="Musica">Music</a>
-    <button class="lang" onclick="toggleLanguage()">EN / IT</button>
+
+    <select class="lang" id="languageSelect" aria-label="Select language" onchange="changeLanguage(this.value)">
+      <option value="en">🇬🇧 EN</option>
+      <option value="fr">🇫🇷 FR</option>
+      <option value="es">🇪🇸 ES</option>
+      <option value="de">🇩🇪 DE</option>
+      <option value="ja">🇯🇵 JA</option>
+      <option value="it">🇮🇹 IT</option>
+    </select>
   </nav>
 </div>
 
@@ -1240,19 +1249,126 @@ footer strong{
 <script>
 let currentLanguage="en";
 
-function toggleLanguage(){
-  currentLanguage=currentLanguage==="en"?"it":"en";
-  document.documentElement.lang=currentLanguage;
+const translations={
+  fr:{
+    "Home":"Accueil","Series":"Séries","Comics":"Comics","Music":"Musique",
+    "INDEPENDENT CINEMATIC STORIES":"RÉCITS CINÉMATOGRAPHIQUES INDÉPENDANTS",
+    "Discover original worlds, unforgettable characters and stories created beyond imagination.":"Découvrez des univers originaux, des personnages inoubliables et des histoires qui dépassent l'imagination.",
+    "DISCOVER OUR SERIES":"DÉCOUVRIR NOS SÉRIES","OUR STORY":"NOTRE HISTOIRE",
+    "OUR VISION":"NOTRE VISION","Stories without limits.":"Des histoires sans limites.",
+    "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins with one original action series.":"Hidden Typewriter est une plateforme créative indépendante consacrée aux histoires originales, aux personnages uniques et aux expériences cinématographiques. Notre aventure commence avec une série d'action originale.",
+    "FEATURED ORIGINAL":"CRÉATION ORIGINALE À L'AFFICHE","Discover the series":"Découvrez la série",
+    "An original action universe. Discover the characters, the story and a world created entirely from an independent imagination.":"Un univers d'action original. Découvrez les personnages, l'histoire et un monde né d'une imagination indépendante.",
+    "15 MIN APPROX. · ENGLISH SUBTITLES":"ENVIRON 15 MIN · SOUS-TITRES EN ANGLAIS",
+    "WATCH THE SERIES":"REGARDER LA SÉRIE","Episodes and secure streaming access are coming soon.":"Les épisodes et l'accès sécurisé au streaming seront bientôt disponibles.",
+    "HIDDEN TYPEWRITER COMICS":"LES COMICS HIDDEN TYPEWRITER","Stories beyond the page.":"Des histoires au-delà des pages.",
+    "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":"Découvrez l'univers de bande dessinée de Hidden Typewriter. Chaque numéro ouvre une nouvelle porte vers une autre histoire.",
+    "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story.":"Un voyageur. Un écrivain. Un gardien. Un homme aux multiples univers. Entrez dans le monde de Hidden Typewriter et découvrez une histoire où les réalités ne sont qu'une autre histoire.",
+    "The first issue preview is presented here. More comic content will be added soon.":"Un aperçu du premier numéro est présenté ici. D'autres contenus seront bientôt ajoutés.",
+    "OFFICIAL MUSIC":"MUSIQUE OFFICIELLE","Music & Soundtracks":"Musique et bandes originales",
+    "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":"Découvrez la musique de Hidden Typewriter. Écoutez nos sorties sur vos plateformes de streaming préférées.",
+    "Listen to AMAMI on your favourite music platform.":"Écoutez AMAMI sur votre plateforme musicale préférée.",
+    "Listen to VITA DA CLONE on your favourite music platform.":"Écoutez VITA DA CLONE sur votre plateforme musicale préférée.",
+    "FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM":"SUIVEZ HIDDEN TYPEWRITER SUR INSTAGRAM"
+  },
+
+  es:{
+    "Home":"Inicio","Series":"Series","Comics":"Cómics","Music":"Música",
+    "INDEPENDENT CINEMATIC STORIES":"HISTORIAS CINEMATOGRÁFICAS INDEPENDIENTES",
+    "Discover original worlds, unforgettable characters and stories created beyond imagination.":"Descubre mundos originales, personajes inolvidables e historias que van más allá de la imaginación.",
+    "DISCOVER OUR SERIES":"DESCUBRE NUESTRAS SERIES","OUR STORY":"NUESTRA HISTORIA",
+    "OUR VISION":"NUESTRA VISIÓN","Stories without limits.":"Historias sin límites.",
+    "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins with one original action series.":"Hidden Typewriter es una plataforma creativa independiente dedicada a historias originales, personajes únicos y experiencias cinematográficas. Nuestro viaje comienza con una serie de acción original.",
+    "FEATURED ORIGINAL":"PRODUCCIÓN ORIGINAL DESTACADA","Discover the series":"Descubre la serie",
+    "An original action universe. Discover the characters, the story and a world created entirely from an independent imagination.":"Un universo de acción original. Descubre los personajes, la historia y un mundo creado desde una imaginación independiente.",
+    "15 MIN APPROX. · ENGLISH SUBTITLES":"15 MIN APROX. · SUBTÍTULOS EN INGLÉS",
+    "WATCH THE SERIES":"VER LA SERIE","Episodes and secure streaming access are coming soon.":"Los episodios y el acceso seguro al streaming estarán disponibles próximamente.",
+    "HIDDEN TYPEWRITER COMICS":"CÓMICS HIDDEN TYPEWRITER","Stories beyond the page.":"Historias más allá de la página.",
+    "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":"Descubre el universo de cómics de Hidden Typewriter. Cada número abre una nueva puerta a otra historia.",
+    "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story.":"Un viajero. Un escritor. Un guardián. Un hombre de muchos mundos. Entra en el universo de Hidden Typewriter y descubre una historia donde las realidades son otra historia.",
+    "The first issue preview is presented here. More comic content will be added soon.":"Aquí se presenta un adelanto del primer número. Pronto habrá más contenido de cómic.",
+    "OFFICIAL MUSIC":"MÚSICA OFICIAL","Music & Soundtracks":"Música y bandas sonoras",
+    "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":"Descubre la música de Hidden Typewriter. Escucha nuestros lanzamientos en tus plataformas de streaming favoritas.",
+    "Listen to AMAMI on your favourite music platform.":"Escucha AMAMI en tu plataforma musical favorita.",
+    "Listen to VITA DA CLONE on your favourite music platform.":"Escucha VITA DA CLONE en tu plataforma musical favorita.",
+    "FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM":"SIGUE A HIDDEN TYPEWRITER EN INSTAGRAM"
+  },
+
+  de:{
+    "Home":"Startseite","Series":"Serien","Comics":"Comics","Music":"Musik",
+    "INDEPENDENT CINEMATIC STORIES":"UNABHÄNGIGE FILMISCHE GESCHICHTEN",
+    "Discover original worlds, unforgettable characters and stories created beyond imagination.":"Entdecke originelle Welten, unvergessliche Figuren und Geschichten jenseits der Vorstellungskraft.",
+    "DISCOVER OUR SERIES":"UNSERE SERIEN ENTDECKEN","OUR STORY":"UNSERE GESCHICHTE",
+    "OUR VISION":"UNSERE VISION","Stories without limits.":"Geschichten ohne Grenzen.",
+    "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins with one original action series.":"Hidden Typewriter ist eine unabhängige Kreativplattform für originelle Geschichten, einzigartige Figuren und filmische Erlebnisse. Unsere Reise beginnt mit einer eigenen Actionserie.",
+    "FEATURED ORIGINAL":"AUSGEWÄHLTES ORIGINAL","Discover the series":"Entdecke die Serie",
+    "An original action universe. Discover the characters, the story and a world created entirely from an independent imagination.":"Ein originelles Action-Universum. Entdecke die Figuren, die Geschichte und eine Welt aus unabhängiger Vorstellungskraft.",
+    "15 MIN APPROX. · ENGLISH SUBTITLES":"CA. 15 MIN. · ENGLISCHE UNTERTITEL",
+    "WATCH THE SERIES":"SERIE ANSEHEN","Episodes and secure streaming access are coming soon.":"Episoden und sicherer Streaming-Zugang sind in Kürze verfügbar.",
+    "HIDDEN TYPEWRITER COMICS":"HIDDEN TYPEWRITER COMICS","Stories beyond the page.":"Geschichten jenseits der Seite.",
+    "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":"Entdecke das Comic-Universum von Hidden Typewriter. Jede Ausgabe öffnet eine neue Tür zu einer weiteren Geschichte.",
+    "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story.":"Ein Reisender. Ein Schriftsteller. Ein Wächter. Ein Mann aus vielen Welten. Betritt die Welt von Hidden Typewriter und entdecke eine Geschichte, in der Realitäten selbst Geschichten sind.",
+    "The first issue preview is presented here. More comic content will be added soon.":"Hier wird eine Vorschau der ersten Ausgabe gezeigt. Weitere Comic-Inhalte folgen bald.",
+    "OFFICIAL MUSIC":"OFFIZIELLE MUSIK","Music & Soundtracks":"Musik und Soundtracks",
+    "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":"Entdecke die Musik von Hidden Typewriter. Höre unsere Veröffentlichungen auf deinen bevorzugten Streaming-Plattformen.",
+    "Listen to AMAMI on your favourite music platform.":"Höre AMAMI auf deiner bevorzugten Musikplattform.",
+    "Listen to VITA DA CLONE on your favourite music platform.":"Höre VITA DA CLONE auf deiner bevorzugten Musikplattform.",
+    "FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM":"FOLGE HIDDEN TYPEWRITER AUF INSTAGRAM"
+  },
+
+  ja:{
+    "Home":"ホーム","Series":"シリーズ","Comics":"コミック","Music":"音楽",
+    "INDEPENDENT CINEMATIC STORIES":"独立系シネマティック・ストーリー",
+    "Discover original worlds, unforgettable characters and stories created beyond imagination.":"独創的な世界、忘れられないキャラクター、想像を超える物語を発見してください。",
+    "DISCOVER OUR SERIES":"シリーズを見る","OUR STORY":"私たちのストーリー",
+    "OUR VISION":"私たちのビジョン","Stories without limits.":"限界のない物語。",
+    "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins with one original action series.":"Hidden Typewriterは、オリジナルの物語、個性豊かなキャラクター、映画のような体験を届ける独立系クリエイティブ・プラットフォームです。私たちの旅は、オリジナルアクションシリーズから始まります。",
+    "FEATURED ORIGINAL":"注目のオリジナル作品","Discover the series":"シリーズをチェック",
+    "An original action universe. Discover the characters, the story and a world created entirely from an independent imagination.":"オリジナルのアクション世界。キャラクターや物語、独自の想像力から生まれた世界を発見してください。",
+    "15 MIN APPROX. · ENGLISH SUBTITLES":"約15分 · 英語字幕",
+    "WATCH THE SERIES":"シリーズを見る","Episodes and secure streaming access are coming soon.":"エピソードと安全なストリーミングは近日公開予定です。",
+    "HIDDEN TYPEWRITER COMICS":"HIDDEN TYPEWRITER コミック","Stories beyond the page.":"ページを超える物語。",
+    "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":"Hidden Typewriterのコミックの世界へ。各号が新たな物語への扉を開きます。",
+    "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story.":"旅人。作家。守護者。多くの世界を生きる男。Hidden Typewriterの世界に入り、現実そのものが物語となる世界を発見してください。",
+    "The first issue preview is presented here. More comic content will be added soon.":"第1号のプレビューを掲載しています。コミックの内容は今後追加予定です。",
+    "OFFICIAL MUSIC":"公式音楽","Music & Soundtracks":"音楽・サウンドトラック",
+    "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":"Hidden Typewriterの音楽をお楽しみください。お好みのストリーミングサービスで作品をお聴きいただけます。",
+    "Listen to AMAMI on your favourite music platform.":"お好みの音楽配信サービスでAMAMIをお聴きください。",
+    "Listen to VITA DA CLONE on your favourite music platform.":"お好みの音楽配信サービスでVITA DA CLONEをお聴きください。",
+    "FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM":"InstagramでHIDDEN TYPEWRITERをフォロー"
+  }
+};
+
+function changeLanguage(language){
+  currentLanguage=language;
+  document.documentElement.lang=language;
 
   document.querySelectorAll("[data-en]").forEach(element=>{
-    element.textContent=element.getAttribute("data-"+currentLanguage);
+    const englishText=element.getAttribute("data-en");
+
+    if(language==="it"){
+      element.textContent=element.getAttribute("data-it")||englishText;
+    }else if(language==="en"){
+      element.textContent=englishText;
+    }else{
+      element.textContent=(translations[language]&&translations[language][englishText])||englishText;
+    }
   });
+
+  const messages={
+    en:"Secure streaming will be available soon. Stay tuned!",
+    fr:"Le streaming sécurisé sera bientôt disponible. Restez à l'écoute !",
+    es:"El streaming seguro estará disponible próximamente. ¡Mantente al tanto!",
+    de:"Sicheres Streaming ist bald verfügbar. Bleib dran!",
+    ja:"安全なストリーミングは近日公開予定です。お楽しみに！",
+    it:"Lo streaming sicuro sarà disponibile prossimamente. Resta aggiornato!"
+  };
+
+  window.comingSoonMessage=messages[language]||messages.en;
 }
 
 function comingSoon(){
-  alert(currentLanguage==="en"
-    ?"Secure streaming will be available soon. Stay tuned!"
-    :"Lo streaming sicuro sarà disponibile prossimamente. Resta aggiornato!");
+  alert(window.comingSoonMessage||"Secure streaming will be available soon. Stay tuned!");
 }
 
 /* CUSTOM YUIITSU AUDIO PLAYER */
@@ -1339,6 +1455,7 @@ audio.addEventListener("error",()=>{
 });
 
 audio.volume=0.8;
+changeLanguage("en");
 </script>
 
 </body>
