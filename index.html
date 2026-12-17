@@ -592,6 +592,34 @@ h2{
   font-size:14px;
 }
 
+/* SINGLE TRACK PREVIEW AND EMAIL ORDER */
+
+.track-preview{
+  display:block;
+  width:100%;
+  margin:18px 0 22px;
+  accent-color:#bd2935;
+}
+
+.email-order{
+  display:block;
+  width:100%;
+  text-align:center;
+  margin-top:10px;
+  background:#bd2935;
+  border:1px solid #bd2935;
+  border-radius:5px;
+  padding:15px 20px;
+  color:#fff;
+  text-decoration:none;
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:1px;
+  transition:background .2s;
+}
+
+.email-order:hover{background:#d43845}
+
 .platform-grid{
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
@@ -1225,6 +1253,31 @@ footer strong{
         target="_blank" rel="noopener noreferrer">YOUTUBE MUSIC</a>
 
     </div>
+  </div>
+
+  <div class="music-card">
+
+    <img class="album-cover"
+      src="Ti%20sento%20ancora.jpg" alt="Ti sento ancora single cover">
+
+    <h3>TI SENTO ANCORA</h3>
+
+    <p>
+      Discover TI SENTO ANCORA. Listen to a 30-second preview and contact us to order the full track.
+    </p>
+
+    <audio class="track-preview" controls preload="none">
+      <source src="Ti%20sento%20ancora%2030%20sec.mp3" type="audio/mpeg">
+      Your browser does not support audio playback.
+    </audio>
+
+    <a class="email-order"
+      href="mailto:anthonydarr@hotmail.com?subject=Order%20-%20Ti%20sento%20ancora&body=Hello%2C%20I%20would%20like%20to%20order%20the%20full%20track%20Ti%20sento%20ancora.%20Please%20send%20me%20payment%20instructions."
+      data-en="BUY / ORDER BY EMAIL"
+      data-it="ACQUISTA / ORDINA VIA EMAIL">
+      BUY / ORDER BY EMAIL
+    </a>
+
   </div>
 
 </div>
