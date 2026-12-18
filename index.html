@@ -906,12 +906,12 @@ footer strong{
     <a href="#music" data-en="Music" data-it="Musica">Music</a>
 
     <select class="lang" id="languageSelect" aria-label="Select language" onchange="changeLanguage(this.value)">
-      <option value="en">EN</option> 
-      <option value="fr">FR</option> 
-      <option value="es">ES</option> 
-      <option value="de">DE</option> 
-      <option value="ja">JA</option> 
-      <option value="it">IT</option>
+      <option value="en">nn EN</option> 
+      <option value="fr">nn FR</option> 
+      <option value="es">nn ES</option> 
+      <option value="de">nn DE</option> 
+      <option value="ja">nn JA</option> 
+      <option value="it">nn IT</option>
     </select>
   </nav> 
 </div>
@@ -1029,9 +1029,9 @@ rel="noopener noreferrer">
       An original song from the YUIITSU universe. 
     </p>
 
-    <audio id="yuitsuAudio" preload="metadata">
-      <source src="Ame%20no%20yaiba.mp3" type="audio/mpeg">
-      Your browser does not support audio playback. 
+    <audio id="yuitsuAudio" controls preload="metadata" style="width:100%;margin:12px 0;">
+      <source src="./Ame%20no%20yaiba.mp3" type="audio/mpeg"> 
+      Your browser does not support audio playback.
     </audio>
 
     <div class="audio-player">
@@ -1556,6 +1556,8 @@ Typewriternnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
 function changeLanguage(language){
   currentLanguage=language; 
   document.documentElement.lang=language;
+  const languageSelect=document.getElementById("languageSelect"); 
+  if(languageSelect) languageSelect.value=language;
 
   document.querySelectorAll("[data-en]").forEach(element=>{
     const englishText=element.getAttribute("data-en"); 
@@ -1595,113 +1597,13 @@ function comingSoon(){
   alert(window.comingSoonMessage||"Secure streaming will be available soon. Stay tuned!");
 }
 
-/* CUSTOM YUIITSU AUDIO PLAYER */
-
-const audio=document.getElementById("yuitsuAudio");
-const playButton=document.getElementById("playButton");
-const seekBar=document.getElementById("seekBar");
-const volumeBar=document.getElementById("volumeBar");
-const currentTimeDisplay=document.getElementById("currentTime"); 
-const durationDisplay=document.getElementById("duration");
-const playerStatus=document.getElementById("playerStatus");
-const trackError=document.getElementById("trackError");
-
-const playerLabels={
-  en:{play:"Play",pause:"Pause",ready:"READY TO PLAY",playing:"NOW PLAYING",paused:"PAUSED",finished:"TRACK FINISHED",
-error:"AUDIO UNAVAILABLE"},
-  fr:{play:"Lire",pause:"Pause",ready:"PRÊT À LIRE",playing:"EN COURS",paused:"EN PAUSE",finished:"PISTE TERMINÉE",
-error:"AUDIO INDISPONIBLE"},
-  es:{play:"Reproducir",pause:"Pausa",ready:"LISTO PARA REPRODUCIR",playing:"REPRODUCIENDO",paused:"EN PAUSA",finished:
-"PISTA TERMINADA",error:"AUDIO NO DISPONIBLE"}, 
-  de:{play:"Abspielen",pause:"Pause",ready:"BEREIT",playing:"WIEDERGABE",paused:"PAUSIERT",finished:"TITEL BEENDET",
-error:"AUDIO NICHT VERFÜGBAR"}, 
-  ja:{play:"nn",pause:"nnnn",ready:"nnnnnn",playing:"nnn",paused:"nnnnn",finished:"nnnn",error:"nnnnnnnnnn"},
-  it:{play:"Riproduci",pause:"Pausa",ready:"PRONTO PER LA RIPRODUZIONE",playing:"IN RIPRODUZIONE",paused:"IN PAUSA", 
-finished:"BRANO TERMINATO",error:"AUDIO NON DISPONIBILE"}
-};
-function setPlayerText(key){
-  const labels=playerLabels[currentLanguage]||playerLabels.en; 
-  playerStatus.textContent=labels[key];
-  if(key==="play"||key==="pause") playButton.setAttribute("aria-label",labels[key]);
+/* Native HTML audio controls use the existing repository MP3 directly.
+   Browser handles play, pause, seek and volume without custom button scripts. */
+const audio=document.getElementById("yuitsuAudio"); 
+if(audio){
+  audio.addEventListener("error",()=>console.warn("Audio failed to load:", audio.currentSrc));
 }
-
-function formatTime(seconds){ 
-  if(!Number.isFinite(seconds)) return "00:00";
-
-  const minutes=Math.floor(seconds/60); 
-  const remaining=Math.floor(seconds%60);
-
-  return String(minutes).padStart(2,"0")+":"+String(remaining).padStart(2,"0");
-}
-
-playButton.addEventListener("click",async()=>{
-  if(audio.paused){
-    try{
-      await audio.play(); 
-      trackError.style.display="none";
-    }catch(error){ 
-      setPlayerText("error");
-      trackError.style.display="block"; 
-    }
-  }else{ 
-    audio.pause();
-  }
-
-
-});
-
-audio.addEventListener("play",()=>{ 
-  playButton.textContent="PAUSE";
-  setPlayerText("pause"); 
-  setPlayerText("playing");
-});
-
-audio.addEventListener("pause",()=>{
-  playButton.textContent="PLAY"; 
-  setPlayerText("play");
-
-  if(!audio.ended){ 
-    setPlayerText("paused");
-  } 
-});
-
-audio.addEventListener("loadedmetadata",()=>{ 
-  durationDisplay.textContent=formatTime(audio.duration);
-});
-
-audio.addEventListener("timeupdate",()=>{ 
-  currentTimeDisplay.textContent=formatTime(audio.currentTime);
-
-  if(Number.isFinite(audio.duration)&&audio.duration>0){ 
-    seekBar.value=(audio.currentTime/audio.duration)*100;
-  } 
-});
-
-seekBar.addEventListener("input",()=>{ 
-  if(Number.isFinite(audio.duration)&&audio.duration>0){
-    audio.currentTime=(seekBar.value/100)*audio.duration; 
-  }
-});
-
-volumeBar.addEventListener("input",()=>{
-  audio.volume=Number(volumeBar.value); 
-});
-
-audio.addEventListener("ended",()=>{
-  playButton.textContent="PLAY"; 
-  setPlayerText("play"); 
-  setPlayerText("finished"); 
-  seekBar.value=0;
-});
-
-audio.addEventListener("error",()=>{
-  setPlayerText("error"); 
-  trackError.style.display="block";
-});
-
-audio.volume=0.8; 
 changeLanguage("en"); 
-setPlayerText("ready"); 
 </script>
 
 </body> 
