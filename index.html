@@ -4,9 +4,59 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="theme-color" content="#090909">
-        <title>HIDDEN TYPEWRITER | Original Stories</title>
-        <meta name="description" content="Discover original stories, cinematic series and music on Hidden Typewriter."> 
-        <style>
+        <title>Hidden Typewriter | YUIITSU: Original Action Series, Comics &amp; Music</title>
+<meta name="description" content="Watch YUIITSU Episode I free on Hidden Typewriter: an original independent action series, with its soundtrack, comics and music.">
+<!-- Share preview (WhatsApp, Facebook, Instagram, X...) : needs share.jpg in the repository -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hidden Typewriter">
+<meta property="og:title" content="YUIITSU Episode I | Hidden Typewriter">
+<meta property="og:description" content="Watch YUIITSU Episode I free on Hidden Typewriter: an original independent action series, with its soundtrack, comics and music."> 
+<meta property="og:image" content="https://raw.githubusercontent.com/darranthony-coder/hiddentypewriter/main/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="YUIITSU Tabula rasa, an original series by Hidden Typewriter">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="YUIITSU Episode I | Hidden Typewriter">
+<meta name="twitter:description" content="Watch YUIITSU Episode I free on Hidden Typewriter: an original independent action series, with its soundtrack, comics and music."> 
+<meta name="twitter:image" content="https://raw.githubusercontent.com/darranthony-coder/hiddentypewriter/main/share.jpg">
+<!-- Search engines -->
+<meta name="robots" content="index, follow, max-image-preview:large">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org", 
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "#organization",
+   "name": "Hidden Typewriter",
+   "description": "Independent creative platform for original stories, cinematic series, comics and music.", 
+   "logo": "https://raw.githubusercontent.com/darranthony-coder/hiddentypewriter/main/share.jpg",
+   "sameAs": [
+    "https://www.instagram.com/hidden_typewriter/", 
+    "https://open.spotify.com/artist/7mUstDsziSumzBdNYYVyJI", 
+    "https://www.deezer.com/artist/360448952", 
+    "https://music.apple.com/lu/artist/hidden-typewriter/1857746781"
+   ] 
+  }, 
+  {
+   "@type": "VideoObject",
+   "name": "YUIITSU - Episode I",
+   "description": "First full episode of YUIITSU, an original action series by Hidden Typewriter. English subtitles.", 
+   "thumbnailUrl": "https://raw.githubusercontent.com/darranthony-coder/hiddentypewriter/main/share.jpg", 
+   "uploadDate": "2026-12-18T20:40:51+01:00",
+   "duration": "PT16M10S",
+   "embedUrl": "https://player.mediadelivery.net/embed/846979/084eb619-4d38-4c4d-96a7-9b242b2fd4ab",
+   "publisher": {
+    "@id": "#organization" 
+   }
+  }
+ ]
+
+
+}
+</script> 
+<style>
         *{box-sizing:border-box;margin:0;padding:0} 
         body{
           background:#090909;
@@ -49,9 +99,7 @@
   border:1px solid #444; 
   border-radius:5px; 
   padding:7px 11px; 
-  font-size:17px;
-
-
+  font-size:17px; 
   line-height:1; 
   cursor:pointer;
 }
@@ -60,6 +108,8 @@
           color:white;
           border:1px solid #444;
           padding:10px 14px;
+
+
           border-radius:5px;
           cursor:pointer;
           font-family:Arial,Helvetica,sans-serif; 
@@ -88,6 +138,7 @@
           transition:.2s;
         }
         .header-platforms a:hover{
+
           color:#fff;
           border-color:#bd2935;
           background:#1b1b1b;
@@ -103,8 +154,6 @@
     color:white; 
     font-size:10px; 
     font-weight:bold;
-
-
 }
 .spotify-icon{background:#1b9b50} 
 .deezer-icon{background:#7446d8} 
@@ -115,6 +164,8 @@
 /* HERO */
 .hero{
   min-height:570px;
+
+
   padding:75px 7.8%; 
   display:flex; 
   align-items:center; 
@@ -156,9 +207,7 @@ h1{
 }
 h1 span{color:#d64b55} 
 .hero p{
-  color:#c2c2c2;
-
-
+  color:#c2c2c2; 
   font-size:17px; 
   line-height:1.7; 
   max-width:490px; 
@@ -170,6 +219,8 @@ h1 span{color:#d64b55}
   flex-wrap:wrap;
 }
 .btn{
+
+
   display:inline-block; 
   padding:15px 25px; 
   border-radius:4px; 
@@ -210,8 +261,6 @@ h1 span{color:#d64b55}
 }
 /* FEATURED SOUNDTRACK */ 
 .featured-track{
-
-
   padding:65px 9%; 
   background:
     radial-gradient(ellipse at 85% 50%,rgba(150,25,38,.16),transparent 55%), 
@@ -225,8 +274,10 @@ h1 span{color:#d64b55}
   font-weight:bold; 
   margin-bottom:22px;
 }
-.player-card{ 
-  display:grid;
+.player-card{
+
+
+  display:grid; 
   grid-template-columns:minmax(230px,360px) 1fr; 
   gap:35px;
   align-items:center; 
@@ -262,9 +313,7 @@ h1 span{color:#d64b55}
 }
 .track-info h2{ 
   font-size:clamp(28px,4vw,43px);
-  letter-spacing:2px;
-
-
+  letter-spacing:2px; 
   margin-bottom:10px;
 }
 .track-subtitle{
@@ -281,6 +330,8 @@ h1 span{color:#d64b55}
   font-size:11px; 
   font-variant-numeric:tabular-nums; 
   margin-bottom:9px;
+
+
 }
 .seek-bar{ 
     width:100%;
@@ -317,8 +368,6 @@ h1 span{color:#d64b55}
   color:#aaa;
   font-size:11px; 
   letter-spacing:1px;
-
-
 }
 .volume-control{
   display:flex; 
@@ -332,10 +381,13 @@ h1 span{color:#d64b55}
   accent-color:#c52d35; 
   cursor:pointer;
 }
+
 .track-error{ 
   display:none;
   color:#e58b91; 
-  font-size:12px; 
+  font-size:12px;
+
+
   margin-top:12px; 
   line-height:1.5;
 }
@@ -369,9 +421,7 @@ h2{
 .poster{ 
   min-height:500px;
   background:#090909; 
-  display:flex;
-
-
+  display:flex; 
   align-items:center; 
   justify-content:center; 
   overflow:hidden; 
@@ -392,6 +442,8 @@ h2{
   justify-content:center;
 }
 .yuitsu-logo-wrap{
+
+
   width:100%; 
   display:flex; 
   justify-content:center; 
@@ -411,6 +463,7 @@ h2{
 .details h3{ 
   font-size:30px;
   letter-spacing:3px;
+
   margin-bottom:14px;
 }
 .details p{ 
@@ -423,8 +476,6 @@ h2{
   font-size:12px; 
   letter-spacing:1px; 
   margin-bottom:20px;
-
-
 }
 .notice{ 
   color:#888;
@@ -446,7 +497,9 @@ h2{
 .yuitsu-player iframe{ 
   position:absolute;
   inset:0; 
-  width:100%; 
+  width:100%;
+
+
   height:100%; 
   border:0;
 }
@@ -477,8 +530,6 @@ h2{
   font-weight:bold; 
   letter-spacing:1.5px;
 }
-
-
 /* COMICS */ 
 .comics-section{
   background:#090909; 
@@ -492,6 +543,7 @@ h2{
   align-items:center;
   padding:28px;
   background:#141414;
+
   border:1px solid #303030; 
   border-radius:8px;
 }
@@ -501,7 +553,9 @@ h2{
   align-items:center; 
   min-width:0; 
   background:#080808; 
-  border-radius:5px; 
+  border-radius:5px;
+
+
   overflow:hidden;
 }
 .comic-cover{ 
@@ -530,8 +584,6 @@ h2{
 }
 .comic-label{ 
   color:#d76b72;
-
-
   font-size:11px; 
   letter-spacing:3px; 
   font-weight:bold; 
@@ -557,7 +609,9 @@ h2{
 }
 .music-card{ 
   background:#171717;
-  border:1px solid #303030; 
+  border:1px solid #303030;
+
+
   border-radius:8px; 
   padding:25px; 
   min-width:0;
@@ -582,9 +636,7 @@ h2{
   color:#aaa; 
   line-height:1.7; 
   margin-bottom:22px; 
-  text-align:center;
-
-
+  text-align:center; 
   font-size:14px;
 }
 /* SINGLE TRACK PREVIEW AND EMAIL ORDER */ 
@@ -612,7 +664,9 @@ h2{
 }
 .email-order:hover{background:#d43845} 
 .platform-grid{
-  display:grid; 
+  display:grid;
+
+
   grid-template-columns:repeat(2,minmax(0,1fr)); 
   gap:11px;
 }
@@ -637,8 +691,6 @@ h2{
   background:#292929; 
   border-color:#bd2935;
 }
-
-
 .spotify-link{ 
   background:#173322;
   border-color:#245a39;
@@ -668,6 +720,8 @@ footer{
 footer strong{
   color:#ddd; 
   letter-spacing:2px;
+
+
 }
 /* MOBILE */ 
 @media(max-width:700px){
@@ -687,12 +741,10 @@ footer strong{
   nav.open a{
     display:block; 
     order:1;
-    flex:0 0 100%; 
+    flex:0 0 100%;
     padding:12px 2px; 
-    font-size:15px;
-
-
-    border-top:1px solid #252525; 
+    font-size:15px; 
+    border-top:1px solid #252525;
   }
     .lang{
       padding:9px 10px;
@@ -724,6 +776,8 @@ footer strong{
       background-repeat:no-repeat;
     } 
     .hero:after{
+
+
       background:linear-gradient(90deg,rgba(9,9,9,.45) 0%,transparent 100%); 
     }
     .hero-content{
@@ -740,13 +794,12 @@ footer strong{
       width:100%;
       max-width:100%;
       flex:none;
+
       aspect-ratio:16/9;
     }
-    .featured-track{padding:48px 7%}
-
-
-    .player-card{ 
-      grid-template-columns:1fr;
+    .featured-track{padding:48px 7%} 
+    .player-card{
+      grid-template-columns:1fr; 
       gap:25px;
       padding:18px;
     } 
@@ -779,6 +832,8 @@ footer strong{
     padding:0;
   } 
   .yuitsu-logo{
+
+
     width:100%;
     max-width:480px; 
     max-height:150px;
@@ -796,24 +851,82 @@ footer strong{
   footer{padding:30px 7%}
 }
 /* NEWSLETTER SIGNUP — visual form ready for provider connection */
-.newsletter-section{padding:70px 9%;background:radial-gradient(ellipse at 15% 50%,rgba(150,25,38,.14),transparent 55%),#0d0d0d;border-top:1px solid #292929}
-
-
-.newsletter-card{max-width:820px;margin:28px auto 0;padding:35px;background:#171717;border:1px solid #383838;border-radius:9px;text-align:center}
+.newsletter-section{padding:70px 9%;background:radial-gradient(ellipse at 15% 50%,rgba(150,25,38,.14),transparent 55%),#0d0d0d;border-top:1px solid #292929} 
+.newsletter-card{max-width:820px;margin:28px auto 0;padding:35px;background:#171717;border:1px solid #383838;border-radius:9px;text-align:center} 
 .newsletter-card h2{font-size:clamp(26px,4vw,38px);letter-spacing:1px;margin-bottom:15px}
 .newsletter-card p{color:#aaa;line-height:1.7;margin-bottom:24px}
 .newsletter-form{display:flex;gap:12px;max-width:620px;margin:0 auto;flex-wrap:wrap}
 .newsletter-form input[type=email]{flex:1 1 260px;min-width:0;padding:15px 16px;background:#090909;color:#fff;border:1px solid #444;border-radius:4px} 
-.newsletter-form button{padding:15px 24px;background:#bd2935;border:1px solid #bd2935;border-radius:4px;color:#fff;font-weight:bold;letter-spacing:1px;cursor:pointer} 
+.newsletter-form button{padding:15px 24px;
+  background:#bd2935; 
+  border:1px solid #bd2935; 
+  border-radius:4px; 
+  color:#fff; 
+  font-weight:bold; 
+  letter-spacing:1px; 
+  cursor:pointer}
 .newsletter-consent{display:flex;align-items:flex-start;gap:9px;text-align:left;max-width:620px;margin:18px auto 0;color:#888;font-size:12px;line-height:1.6} 
 .newsletter-consent input{margin-top:3px;accent-color:#bd2935;flex-shrink:0}
 .newsletter-consent a{color:#ccc}
 .newsletter-note{font-size:12px!important;color:#777!important;margin:15px 0 0!important}
 @media(max-width:700px){.newsletter-section{padding:55px 7%}.newsletter-card{padding:23px 17px}.newsletter-form button{width:100%}} 
 @media(max-width:350px){.logo{font-size:13px;letter-spacing:.5px}.lang{padding:9px 6px}}
+/* EPISODE SHARING, NEWSLETTER LINKS, PRIVACY */
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#episode{scroll-margin-top:20px}
+.share-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px} 
+.share-label{color:#999;font-size:11px;font-weight:bold;letter-spacing:1.5px;margin-right:4px}
+.share-row a,.share-row button{
+  padding:10px 13px;
+  background:#1d1d1d;
+  color:#fff;
+  border:1px solid #393939; 
+  border-radius:5px;
+  font:bold 11px Arial,Helvetica,sans-serif; 
+  text-decoration:none;
+  cursor:pointer;
+}
+.share-row a:hover,.share-row button:hover{background:#292929;border-color:#bd2935}
+
+
+.notify-link{ 
+  display:block;
+  margin-top:14px; 
+  padding:15px 18px; 
+  background:#bd2935; 
+  color:#fff; 
+  border-radius:5px; 
+  font-size:13px; 
+  font-weight:bold; 
+  text-align:center; 
+  text-decoration:none;
+}
+.notify-link:hover{background:#d43845} 
+.newsletter-hp{position:absolute;left:-9999px}
+.newsletter-form button:disabled{opacity:.6;cursor:wait} 
+.newsletter-note.ok{color:#7fd6a0!important;font-size:14px!important} 
+.newsletter-note.error{color:#f0959b!important;font-size:14px!important} 
+footer a{color:#aaa}
+.privacy-dialog{
+  width:min(640px,92vw); 
+  max-height:85vh; 
+  margin:auto; 
+  padding:28px; 
+  overflow:auto; 
+  background:#171717; 
+  color:#ccc;
+  border:1px solid #444; 
+  border-radius:9px;
+}
+.privacy-dialog::backdrop{background:rgba(0,0,0,.75)} 
+.privacy-dialog h2{color:#fff;font-size:24px}
+.privacy-dialog p{font-size:14px;line-height:1.7;margin-bottom:14px} 
+.privacy-dialog a{color:#fff}
 </style>
 </head>
 <body>
+
 <header>
 <div class="header-top">
   <div class="logo">HIDDEN<span>TYPEWRITER</span></div> 
@@ -822,6 +935,7 @@ footer strong{
     <a href="#series" data-en="Series" data-it="Serie">Series</a>
     <a href="#comics" data-en="Comics" data-it="Fumetti">Comics</a>
     <a href="#music" data-en="Music" data-it="Musica">Music</a>
+    <a href="#newsletter" data-en="Newsletter">Newsletter</a>
     <select class="lang" id="languageSelect" aria-label="Select language" onchange="changeLanguage(this.value)">
       <option value="en">&#127468;&#127463; EN</option> 
       <option value="fr">&#127467;&#127479; FR</option> 
@@ -830,6 +944,8 @@ footer strong{
       <option value="ja">&#127471;&#127477; JA</option> 
       <option value="it">&#127470;&#127481; IT</option>
     </select>
+
+
     <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menu" aria-controls="mainNav" aria-expanded="false">&#9776;</button> 
   </nav>
 </div>
@@ -850,8 +966,6 @@ footer strong{
     <span class="mini-icon youtube-icon">Y</span> YOUTUBE
   </a>
   <a href="https://www.instagram.com/hidden_typewriter/" target="_blank" rel="noopener noreferrer">
-
-
     <span class="mini-icon instagram-icon">I</span> INSTAGRAM 
   </a>
 </div>
@@ -872,7 +986,8 @@ footer strong{
       Discover original worlds, unforgettable characters and stories created beyond imagination.
     </p>
     <div class="buttons">
-      <a href="#series" class="btn primary"
+      <a href="#episode" class="btn primary" data-en="WATCH EPISODE I">WATCH EPISODE I</a> 
+      <a href="#series" class="btn secondary"
         data-en="DISCOVER OUR SERIES" 
         data-it="SCOPRI LE NOSTRE SERIE"> 
         DISCOVER OUR SERIES
@@ -885,6 +1000,7 @@ footer strong{
     </div>
   </div>
   <!-- VIDEO INDEPENDANTE DANS LE HERO -->
+
 
   <div class="hero-video-wrap">
     <video
@@ -904,8 +1020,6 @@ footer strong{
 <div class="track-label" data-en="YUIITSU · OFFICIAL SOUNDTRACK">YUIITSU · OFFICIAL SOUNDTRACK</div> 
 <div class="player-card">
   <div class="track-cover-wrap">
-
-
     <img class="track-cover" 
       src="AME%20NO%20YAIBA.png"
       alt="AME NO YAIBA soundtrack artwork"> 
@@ -938,9 +1052,11 @@ footer strong{
   Stories without limits.
 </h2>
 <p class="intro"
-  data-en="Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins here."
-        data-it="Hidden Typewriter è una piattaforma creativa indipendente dedicata a storie originali, personaggi unici ed esperienze cinematografiche. Il nostro viaggio inizia qui."> 
-  Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins here.
+        data-en="Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins with one original action series."
+
+
+        data-it="Hidden Typewriter è una piattaforma creativa indipendente dedicata a storie originali, personaggi unici ed esperienze cinematografiche. Il nostro viaggio inizia con una serie d'azione originale."> 
+  Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins with one original action series.
 </p>
 </section>
 <!-- SERIES -->
@@ -957,8 +1073,6 @@ footer strong{
 </h2>
 
 <div class="series-card">
-
-
   <div class="poster">
     <img 
       src="Banniere%20YUIITSU%209-16.png"
@@ -984,7 +1098,7 @@ footer strong{
       15 MIN APPROX. · ENGLISH SUBTITLES
     </div>
     <div class="meta" data-en="EPISODE I · FULL EPISODE">EPISODE I · FULL EPISODE</div> 
-    <div class="yuitsu-player" aria-label="YUIITSU Episode I video player">
+    <div class="yuitsu-player" id="episode" aria-label="YUIITSU Episode I video player">
       <iframe
         src="https://player.mediadelivery.net/embed/846979/084eb619-4d38-4c4d-96a7-9b242b2fd4ab?autoplay=false&amp;loop=false&amp;muted=false&amp;preload=true&amp;responsive=true" 
         loading="lazy"
@@ -993,6 +1107,18 @@ footer strong{
         allowfullscreen>
       </iframe>
     </div>
+
+    <div class="share-row">
+
+
+      <span class="share-label" data-en="SHARE">SHARE</span>
+      <a id="shareWhatsapp" href="#episode" target="_blank" rel="noopener noreferrer">WhatsApp</a> 
+      <a id="shareFacebook" href="#episode" target="_blank" rel="noopener noreferrer">Facebook</a> 
+      <a id="shareX" href="#episode" target="_blank" rel="noopener noreferrer">X</a>
+      <button type="button" id="shareCopy" data-en="Copy link">Copy link</button>
+      <button type="button" id="shareMore" data-en="More..." hidden>More...</button>
+    </div>
+    <a class="notify-link" href="#newsletter" data-en="GET AN EMAIL WHEN EPISODE II IS OUT">GET AN EMAIL WHEN EPISODE II IS OUT</a> 
     <div class="episode-list" aria-label="Upcoming YUIITSU episodes">
       <div class="episode-card">
         <div class="episode-number">EPISODE II</div>
@@ -1008,11 +1134,9 @@ footer strong{
       </div>
     </div>
   </div>
-</div> 
+</div>
 </section>
 <!-- COMICS -->
-
-
 <section class="section comics-section" id="comics"> 
 <div class="section-label"
   data-en="HIDDEN TYPEWRITER COMICS" 
@@ -1040,8 +1164,10 @@ footer strong{
     <div class="comic-label" data-en="FIRST ISSUE · VOL. 1">FIRST ISSUE · VOL. 1</div> 
     <h3>HIDDEN TYPEWRITER — ISSUE #1</h3>
     <p
-      data-en="A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story."
-        data-it="Un viaggiatore. Uno scrittore. Un guardiano. Un uomo di molti mondi. Entra nell'universo di Hidden Typewriter e scopri una storia in cui le realtà sono soltanto un'altra storia."> 
+
+
+        data-en="A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story."
+        data-it="Un viaggiatore. Uno scrittore. Un guardiano. Un uomo di molti mondi. Entra nell'universo di Hidden Typewriter e scopri una storia in cui le realtà sono solo un'altra storia."> 
       A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story.
     </p>
     <div class="comic-quote">
@@ -1063,8 +1189,6 @@ footer strong{
   OFFICIAL MUSIC
 </div> 
 <h2
-
-
   data-en="Music & Soundtracks" 
   data-it="Musica e colonne sonore"> 
   Music & Soundtracks
@@ -1093,10 +1217,12 @@ footer strong{
         target="_blank" rel="noopener noreferrer">DEEZER</a>
       <a class="platform-link" 
         href="https://music.apple.com/lu/album/amami/6838495882?l=fr-FR"
-        target="_blank" rel="noopener noreferrer">APPLE MUSIC</a> 
-      <a class="platform-link"
-        href="https://tidal.com/album/581734248/u" 
-          target="_blank" rel="noopener noreferrer">TIDAL</a>
+        target="_blank" rel="noopener noreferrer">APPLE MUSIC</a>
+
+
+      <a class="platform-link" 
+        href="https://tidal.com/album/581734248/u"
+          target="_blank" rel="noopener noreferrer">TIDAL</a> 
         <a class="platform-link"
           href="https://music.amazon.com.br/albums/B0HSQDDGL1?ref=dm_sh_4cPFP5oZ9zgR5Fs86nEyUB0XI" 
           target="_blank" rel="noopener noreferrer">AMAZON MUSIC</a>
@@ -1116,8 +1242,6 @@ footer strong{
         data-en="Listen to VITA DA CLONE on your favourite music platform." 
         data-it="Ascolta VITA DA CLONE sulla tua piattaforma musicale preferita."> 
         Listen to VITA DA CLONE on your favourite music platform.
-
-
       </p>
       <div class="platform-grid">
         <a class="platform-link spotify-link"
@@ -1148,10 +1272,12 @@ footer strong{
         <source src="Ti%20sento%20ancora%2030%20sec.mp3" type="audio/mpeg">
         Your browser does not support audio playback. 
       </audio>
-      <a class="email-order" 
-        href="mailto:anthonydarr@hotmail.com?subject=Order%20-%20Ti%20sento%20ancora&body=Hello%2C%20I%20would%20like%20to%20order%20the%20full%20track%20Ti%20sento%20ancora."
-        data-en="BUY / ORDER BY EMAIL" 
-        data-it="ACQUISTA / ORDINA VIA EMAIL"> 
+      <a class="email-order"
+
+
+        href="mailto:anthonydarr@hotmail.com?subject=Order%20-%20Ti%20sento%20ancora&body=Hello%2C%20I%20would%20like%20to%20order%20the%20full%20track%20Ti%20sento%20ancora." 
+        data-en="BUY / ORDER BY EMAIL"
+        data-it="ACQUISTA / ORDINA VIA EMAIL">
         BUY / ORDER BY EMAIL
       </a>
     </div>
@@ -1165,12 +1291,11 @@ footer strong{
 </a> 
 </section> 
 </main>
+
 <!-- NEWSLETTER / STAY INFORMED -->
 <section class="newsletter-section" id="newsletter">
   <div class="section-label" 
         data-en="STAY CONNECTED"
-
-
         data-fr="RESTEZ CONNECTÉS" 
         data-es="MANTENTE CONECTADO" 
         data-de="BLEIB IN KONTAKT" 
@@ -1191,40 +1316,56 @@ footer strong{
         data-fr="Soyez parmi les premiers à découvrir les nouveaux épisodes, comics, musiques et annonces de Hidden Typewriter." 
         data-es="Sé de los primeros en descubrir los nuevos episodios, cómics, música y anuncios de Hidden Typewriter." 
         data-de="Entdecke als Erste:r neue Episoden, Comics, Musik und Ankündigungen von Hidden Typewriter."
-        data-ja="Hidden Typewriterの新しいエピソード、コミック、⾳楽、お知らせをいち早くお届けします。"
+        data-ja="Hidden Typewriterの新しいエピソード、コミック、音楽、お知らせをいち早くお届けします。"
         data-it="Scopri per primo i nuovi episodi, i fumetti, la musica e gli annunci di Hidden Typewriter.">
         Be the first to discover new episodes, comics, music and announcements from Hidden Typewriter.</p>
-    <form class="newsletter-form" id="newsletterForm">
-      <input type="email" id="newsletterEmail" name="email" autocomplete="email" placeholder="Your email address" aria-label="Your email address" required>
-      <button type="submit" data-en="SUBSCRIBE" data-fr="S'INSCRIRE" data-es="SUSCRIBIRSE" data-de="ABONNIEREN" data-ja="登録する" data-it="ISCRIVITI">SUBSCRIBE</button> 
+    <form class="newsletter-form" id="newsletterForm" action="https://formsubmit.co/anthonydarr@hotmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New Hidden Typewriter newsletter subscriber">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" id="newsletterNext" value="">
+      <input type="hidden" name="language" id="newsletterLanguage" value="en">
+      <input type="hidden" name="consent_date" id="newsletterDate" value="">
+      <input class="newsletter-hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="email" id="newsletterEmail" name="email" autocomplete="email" placeholder="Your email address" aria-label="Your email address" required> 
+      <button type="submit"
+        data-en="SUBSCRIBE"
+
+
+        data-fr="S'INSCRIRE"
+        data-es="SUSCRIBIRSE"
+        data-de="ABONNIEREN"
+        data-ja="登録する"
+        data-it="ISCRIVITI">
+        SUBSCRIBE</button>
     </form>
-    <label class="newsletter-consent"><input type="checkbox" id="newsletterConsent" name="consent" form="newsletterForm" required><span 
-        data-en="I agree to receive news and updates from Hidden Typewriter by email. I can unsubscribe at any time. See the privacy policy."
-        data-fr="J'accepte de recevoir par email les actualités et nouveautés de Hidden Typewriter. Je peux me désinscrire à tout moment. Consultez la politique de confidentialité." 
-        data-es="Acepto recibir por correo electrónico las noticias y novedades de Hidden Typewriter. Puedo darme de baja en cualquier momento. Consulta la política de privacidad." 
-        data-de="Ich möchte Neuigkeiten von Hidden Typewriter per E-Mail erhalten. Ich kann mich jederzeit abmelden. Siehe Datenschutzerklärung."
-        data-ja="Hidden Typewriterのニュースや最新情報をメールで受け取ることに同意します。いつでも配信を停⽌できます。プライバシーポリシーをご確認ください。"
-        data-it="Accetto di ricevere via email notizie e novità di Hidden Typewriter. Posso annullare l'iscrizione in qualsiasi momento. Consulta l'informativa sulla privacy.">
-        I agree to receive news and updates from Hidden Typewriter by email. I can unsubscribe at any time. See the privacy policy.</span></label>
-    <p class="newsletter-note" aria-live="polite" 
-        data-en="Newsletter signup will be activated soon."
-        data-fr="L'inscription à la newsletter sera activée prochainement." 
-        data-es="La suscripción al boletín se activará próximamente." 
-        data-de="Die Newsletter-Anmeldung wird in Kürze aktiviert." 
-        data-ja="ニュースレターの登録は近⽇開始予定です。" 
-        data-it="L'iscrizione alla newsletter sarà attivata prossimamente."> 
-        Newsletter signup will be activated soon.</p>
-  </div> 
+    <label class="newsletter-consent"><input type="checkbox" id="newsletterConsent" name="consent" value="yes" form="newsletterForm" required><span><span
+        data-en="I agree to receive news and updates from Hidden Typewriter by email. I can unsubscribe at any time."
+        data-fr="J'accepte de recevoir par email les actualités et nouveautés de Hidden Typewriter. Je peux me désinscrire à tout moment."
+        data-es="Acepto recibir por correo electrónico las noticias y novedades de Hidden Typewriter. Puedo darme de baja en cualquier momento." 
+        data-de="Ich möchte Neuigkeiten von Hidden Typewriter per E-Mail erhalten. Ich kann mich jederzeit abmelden."
+        data-ja="Hidden Typewriterのニュースや最新情報をメールで受け取ることに同意します。いつでも配信を停止できます。"
+        data-it="Accetto di ricevere via email notizie e novità di Hidden Typewriter. Posso annullare l'iscrizione in qualsiasi momento.">
+        I agree to receive news and updates from Hidden Typewriter by email. I can unsubscribe at any time.</span> <a href="#privacy" class="privacy-open" 
+        data-en="Privacy policy">Privacy policy</a></span></label>
+    <p class="newsletter-note" id="newsletterNote" role="status" aria-live="polite"></p> 
+  </div>
 </section>
 <footer>
 <strong>HIDDEN TYPEWRITER</strong>
 <span data-en="© 2026 Hidden Typewriter. All rights reserved.">© 2026 Hidden Typewriter. All rights reserved.</span> 
 <span data-en="Independent creative platform">Independent creative platform</span>
+<a href="#privacy" class="privacy-open" data-en="Privacy policy">Privacy policy</a>
 </footer>
+
+<dialog class="privacy-dialog" id="privacyDialog" aria-labelledby="privacyTitle">
+  <h2 id="privacyTitle" data-en="Privacy policy">Privacy policy</h2>
+  <div id="privacyText"></div>
+  <p><a href="mailto:anthonydarr@hotmail.com">anthonydarr@hotmail.com</a></p>
+  <button type="button" class="btn primary" id="privacyClose" data-en="Close">Close</button>
+</dialog>
+
 <script>
-let currentLanguage="en";
-
-
+let currentLanguage="en"; 
 const translations={
  "fr": {
   "Home": "Accueil",
@@ -1233,24 +1374,28 @@ const translations={
   "Music": "Musique", 
   "INDEPENDENT CINEMATIC STORIES": "RÉCITS CINÉMATOGRAPHIQUES INDÉPENDANTS",
   "Discover original worlds, unforgettable characters and stories created beyond imagination.":
-    "Découvrez des univers originaux, des personnages inoubliables et des histoires nées au-delà de l'imagination.",
+    "Découvrez des univers originaux, des personnages inoubliables et des histoires qui dépassent l'imagination.",
   "DISCOVER OUR SERIES": "DÉCOUVRIR NOS SÉRIES",
   "OUR STORY": "NOTRE HISTOIRE",
   "OUR VISION": "NOTRE VISION",
   "Stories without limits.": "Des histoires sans limites.",
-  "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins here.":
-    "Hidden Typewriter est une plateforme créative indépendante dédiée aux histoires originales, aux personnages uniques et aux expériences cinématographiques. Notre voyage commence ici.", 
+  "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins with one original action series.":
+    "Hidden Typewriter est une plateforme créative indépendante consacrée aux histoires originales, aux personnages uniques et aux expériences "+ 
+    "cinématographiques. Notre aventure commence avec une série d'action originale.",
   "FEATURED ORIGINAL": "CRÉATION ORIGINALE À L'AFFICHE",
   "Discover the series": "Découvrez la série",
   "An original action universe. Discover the characters, the story and a world created entirely from an independent imagination.":
-    "Un univers d'action original. Découvrez les personnages, l'histoire et un monde entièrement né d'une imagination indépendante.", 
+
+
+    "Un univers d'action original. Découvrez les personnages, l'histoire et un monde né d'une imagination indépendante.", 
   "15 MIN APPROX. · ENGLISH SUBTITLES": "ENVIRON 15 MIN · SOUS-TITRES EN ANGLAIS",
   "HIDDEN TYPEWRITER COMICS": "LES COMICS HIDDEN TYPEWRITER",
   "Stories beyond the page.": "Des histoires au-delà des pages.",
   "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":
     "Découvrez l'univers de bande dessinée de Hidden Typewriter. Chaque numéro ouvre une nouvelle porte vers une autre histoire.",
   "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story.":
-    "Un voyageur. Un écrivain. Un gardien. Un homme aux multiples univers. Entrez dans le monde de Hidden Typewriter et découvrez un récit où les réalités ne sont qu'une histoire de plus.", 
+    "Un voyageur. Un écrivain. Un gardien. Un homme aux multiples univers. Entrez dans le monde de Hidden Typewriter et découvrez une histoire où les "+ 
+    "réalités ne sont qu'une autre histoire.",
   "The first issue preview is presented here. More comic content will be added soon.":
     "Un aperçu du premier numéro est présenté ici. D'autres contenus seront bientôt ajoutés.",
   "OFFICIAL MUSIC": "MUSIQUE OFFICIELLE",
@@ -1272,36 +1417,47 @@ const translations={
   "COMING SOON": "BIENTÔT DISPONIBLE",
   "FIRST ISSUE · VOL. 1": "PREMIER NUMÉRO · VOL. 1",
   "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. Tous droits réservés.",
-  "Independent creative platform": "Plateforme créative indépendante"
+  "Independent creative platform": "Plateforme créative indépendante",
+  "Newsletter": "Newsletter",
+  "WATCH EPISODE I": "REGARDER L'ÉPISODE I",
+  "SHARE": "PARTAGER",
+  "Copy link": "Copier le lien",
+  "More...": "Plus...",
+  "GET AN EMAIL WHEN EPISODE II IS OUT": "ÊTRE PRÉVENU DE LA SORTIE DE L'ÉPISODE II",
+  "Privacy policy": "Politique de confidentialité",
+  "Close": "Fermer"
  }, 
  "es": {
-  "Home": "Inicio", 
+  "Home": "Inicio",
   "Series": "Series",
-
-
   "Comics": "Cómics",
   "Music": "Música",
   "INDEPENDENT CINEMATIC STORIES": "HISTORIAS CINEMATOGRÁFICAS INDEPENDIENTES",
   "Discover original worlds, unforgettable characters and stories created beyond imagination.":
-    "Descubre mundos originales, personajes inolvidables e historias creadas más allá de la imaginación.",
+    "Descubre mundos originales, personajes inolvidables e historias que van más allá de la imaginación.",
   "DISCOVER OUR SERIES": "DESCUBRE NUESTRAS SERIES",
   "OUR STORY": "NUESTRA HISTORIA",
   "OUR VISION": "NUESTRA VISIÓN",
   "Stories without limits.": "Historias sin límites.",
-  "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins here.":
-    "Hidden Typewriter es una plataforma creativa independiente dedicada a historias originales, personajes únicos y experiencias cinematográficas. Nuestro viaje comienza aquí.", 
+  "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins with one original action series.":
+    "Hidden Typewriter es una plataforma creativa independiente dedicada a historias originales, personajes únicos y experiencias cinematográficas. "+
+
+
+    "Nuestro viaje comienza con una serie de acción original.",
   "FEATURED ORIGINAL": "PRODUCCIÓN ORIGINAL DESTACADA",
   "Discover the series": "Descubre la serie",
   "An original action universe. Discover the characters, the story and a world created entirely from an independent imagination.":
-    "Un universo de acción original. Descubre los personajes, la historia y un mundo creado por completo desde una imaginación independiente.", 
+    "Un universo de acción original. Descubre los personajes, la historia y un mundo creado desde una imaginación independiente.", 
   "15 MIN APPROX. · ENGLISH SUBTITLES": "15 MIN APROX. · SUBTÍTULOS EN INGLÉS",
   "HIDDEN TYPEWRITER COMICS": "CÓMICS HIDDEN TYPEWRITER",
   "Stories beyond the page.": "Historias más allá de la página.",
   "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":
     "Descubre el universo de cómics de Hidden Typewriter. Cada número abre una nueva puerta a otra historia.",
   "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story.":
-    "Un viajero. Un escritor. Un guardián. Un hombre de muchos mundos. Entra en el mundo de Hidden Typewriter y descubre una historia donde las realidades son solo otra historia.", 
-  "The first issue preview is presented here. More comic content will be added soon.": "Aquí se presenta un adelanto del primer número. Pronto habrá más contenido.",
+    "Un viajero. Un escritor. Un guardián. Un hombre de muchos mundos. Entra en el universo de Hidden Typewriter y descubre una historia donde las "+ 
+    "realidades son otra historia.",
+  "The first issue preview is presented here. More comic content will be added soon.":
+    "Aquí se presenta un adelanto del primer número. Pronto habrá más contenido de cómic.",
   "OFFICIAL MUSIC": "MÚSICA OFICIAL",
   "Music & Soundtracks": "Música y bandas sonoras",
   "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":
@@ -1321,7 +1477,15 @@ const translations={
   "COMING SOON": "PRÓXIMAMENTE",
   "FIRST ISSUE · VOL. 1": "PRIMER NÚMERO · VOL. 1",
   "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. Todos los derechos reservados.", 
-  "Independent creative platform": "Plataforma creativa independiente"
+  "Independent creative platform": "Plataforma creativa independiente",
+  "Newsletter": "Newsletter",
+  "WATCH EPISODE I": "VER EL EPISODIO I",
+  "SHARE": "COMPARTIR",
+  "Copy link": "Copiar enlace",
+  "More...": "Más...",
+  "GET AN EMAIL WHEN EPISODE II IS OUT": "AVÍSAME CUANDO SALGA EL EPISODIO II",
+  "Privacy policy": "Política de privacidad",
+  "Close": "Cerrar"
  }, 
  "de": {
   "Home": "Startseite",
@@ -1330,28 +1494,30 @@ const translations={
   "Music": "Musik",
   "INDEPENDENT CINEMATIC STORIES": "UNABHÄNGIGE FILMISCHE GESCHICHTEN",
   "Discover original worlds, unforgettable characters and stories created beyond imagination.":
-    "Entdecke originelle Welten, unvergessliche Figuren und Geschichten jenseits der Vorstellungskraft.",
-
-
+    "Entdecke originelle Welten, unvergessliche Figuren und Geschichten jenseits der Vorstellungskraft.", 
   "DISCOVER OUR SERIES": "UNSERE SERIEN ENTDECKEN",
   "OUR STORY": "UNSERE GESCHICHTE",
+
+
   "OUR VISION": "UNSERE VISION",
   "Stories without limits.": "Geschichten ohne Grenzen.",
-  "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins here.":
-    "Hidden Typewriter ist eine unabhängige Kreativplattform für originelle Geschichten, einzigartige Figuren und filmische Erlebnisse. Unsere Reise beginnt hier.", 
+  "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins with one original action series.":
+    "Hidden Typewriter ist eine unabhängige Kreativplattform für originelle Geschichten, einzigartige Figuren und filmische Erlebnisse. Unsere Reise "+ 
+    "beginnt mit einer eigenen Actionserie.",
   "FEATURED ORIGINAL": "AUSGEWÄHLTES ORIGINAL",
   "Discover the series": "Entdecke die Serie",
   "An original action universe. Discover the characters, the story and a world created entirely from an independent imagination.":
-    "Ein originelles Action-Universum. Entdecke die Figuren, die Geschichte und eine Welt, die ganz aus unabhängiger Fantasie entstanden ist.", 
+    "Ein originelles Action-Universum. Entdecke die Figuren, die Geschichte und eine Welt aus unabhängiger Vorstellungskraft.", 
   "15 MIN APPROX. · ENGLISH SUBTITLES": "CA. 15 MIN. · ENGLISCHE UNTERTITEL",
   "HIDDEN TYPEWRITER COMICS": "HIDDEN TYPEWRITER COMICS",
   "Stories beyond the page.": "Geschichten jenseits der Seite.",
   "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":
     "Entdecke das Comic-Universum von Hidden Typewriter. Jede Ausgabe öffnet eine neue Tür zu einer weiteren Geschichte.",
   "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story.":
-    "Ein Reisender. Ein Schriftsteller. Ein Wächter. Ein Mann vieler Welten. Tritt ein in die Welt von Hidden Typewriter und entdecke eine Geschichte, in der Realitäten nur eine weitere Geschichte sind.", 
+    "Ein Reisender. Ein Schriftsteller. Ein Wächter. Ein Mann aus vielen Welten. Betritt die Welt von Hidden Typewriter und entdecke eine Geschichte, in "+ 
+    "der Realitäten selbst Geschichten sind.",
   "The first issue preview is presented here. More comic content will be added soon.":
-    "Hier wird eine Vorschau der ersten Ausgabe gezeigt. Weitere Comic-Inhalte folgen in Kürze.",
+    "Hier wird eine Vorschau der ersten Ausgabe gezeigt. Weitere Comic-Inhalte folgen bald.",
   "OFFICIAL MUSIC": "OFFIZIELLE MUSIK",
   "Music & Soundtracks": "Musik und Soundtracks",
   "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":
@@ -1371,60 +1537,80 @@ const translations={
   "COMING SOON": "DEMNÄCHST",
   "FIRST ISSUE · VOL. 1": "ERSTE AUSGABE · VOL. 1",
   "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. Alle Rechte vorbehalten.",
-  "Independent creative platform": "Unabhängige Kreativplattform"
+  "Independent creative platform": "Unabhängige Kreativplattform",
+  "Newsletter": "Newsletter",
+  "WATCH EPISODE I": "EPISODE I ANSEHEN",
+  "SHARE": "TEILEN",
+  "Copy link": "Link kopieren",
+  "More...": "Mehr...",
+  "GET AN EMAIL WHEN EPISODE II IS OUT": "BENACHRICHTIGE MICH ZU EPISODE II",
+  "Privacy policy": "Datenschutzerklärung",
+  "Close": "Schließen"
  }, 
  "ja": {
   "Home": "ホーム",
   "Series": "シリーズ",
   "Comics": "コミック",
-  "Music": "⾳楽",
-  "INDEPENDENT CINEMATIC STORIES": "インディペンデント‧シネマティック‧ストーリー",
-  "Discover original worlds, unforgettable characters and stories created beyond imagination.": "独創的な世界、忘れられないキャラクター、想像を超えた物語を発⾒しよう。", 
-  "DISCOVER OUR SERIES": "シリーズを⾒る",
+  "Music": "音楽",
+  "INDEPENDENT CINEMATIC STORIES": "インディペンデント・シネマティック・ストーリー",
+
+
+  "Discover original worlds, unforgettable characters and stories created beyond imagination.":
+    "独創的な世界、忘れられないキャラクター、想像を超えた物語を発見しよう。",
+  "DISCOVER OUR SERIES": "シリーズを見る",
   "OUR STORY": "私たちの物語",
   "OUR VISION": "私たちのビジョン",
   "Stories without limits.": "限界のない物語。",
-  "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins here.":
-
-
-    "Hidden Typewriterは、オリジナルの物語、個性的なキャラクター、映画のような体験に特化した独⽴系クリエイティブプラットフォームです。私たちの旅はここから始まります。", 
-  "FEATURED ORIGINAL": "注⽬のオリジナル作品",
-  "Discover the series": "シリーズを発⾒する",
+  "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins with one original action series.":
+    "Hidden Typewriterは、オリジナルの物語、個性的なキャラクター、映画のような体験に特化した独立系クリエイティブプラットフォームです。私たちの旅は、"+ 
+    "一つのオリジナル・アクションシリーズから始まります。",
+  "FEATURED ORIGINAL": "注目のオリジナル作品", 
+  "Discover the series": "シリーズを発見する", 
   "An original action universe. Discover the characters, the story and a world created entirely from an independent imagination.":
-    "オリジナルのアクション‧ユニバース。キャラクター、物語、そして独⽴した想像⼒だけで⽣み出された世界をお楽しみください。", 
+    "オリジナルのアクション・ユニバース。キャラクター、物語、そして独立した想像力だけで生み出された世界をお楽しみください。", 
   "15 MIN APPROX. · ENGLISH SUBTITLES": "約15分 · 英語字幕",
   "HIDDEN TYPEWRITER COMICS": "HIDDEN TYPEWRITER コミック",
   "Stories beyond the page.": "ページを超える物語。",
   "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":
     "Hidden Typewriterのコミックの世界へ。各号が、また別の物語への新しい扉を開きます。",
   "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story.":
-    "旅⼈。作家。守護者。数多の世界を⽣きる男。Hidden Typewriterの世界に⼊り、現実さえもひとつの物語にすぎない物語を発⾒しよう。",
-  "The first issue preview is presented here. More comic content will be added soon.": "第1号のプレビューを公開中です。コミックの続報は近⽇追加予定です。",
-  "OFFICIAL MUSIC": "公式⾳楽",
-  "Music & Soundtracks": "⾳楽とサウンドトラック",
+    "旅人。作家。守護者。数多の世界を生きる男。Hidden Typewriterの世界に入り、現実さえもひとつの物語にすぎない物語を発見しよう。",
+  "The first issue preview is presented here. More comic content will be added soon.": "第1号のプレビューを公開中です。コミックの続報は近日追加予定です。",
+  "OFFICIAL MUSIC": "公式音楽",
+  "Music & Soundtracks": "音楽とサウンドトラック",
   "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":
-    "Hidden Typewriterの⾳楽をご紹介します。お好みの配信サービスでお聴きください。",
-  "Listen to AMAMI on your favourite music platform.": "お好みの⾳楽配信サービスでAMAMIをお聴きください。",
-  "Listen to VITA DA CLONE on your favourite music platform.": "お好みの⾳楽配信サービスでVITA DA CLONEをお聴きください。", 
+    "Hidden Typewriterの音楽をご紹介します。お好みの配信サービスでお聴きください。",
+  "Listen to AMAMI on your favourite music platform.": "お好みの音楽配信サービスでAMAMIをお聴きください。",
+  "Listen to VITA DA CLONE on your favourite music platform.": "お好みの音楽配信サービスでVITA DA CLONEをお聴きください。", 
   "FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM": "InstagramでHIDDEN TYPEWRITERをフォロー",
-  "BUY / ORDER BY EMAIL": "メールで購⼊‧注⽂",
+  "BUY / ORDER BY EMAIL": "メールで購入・注文",
   "Discover TI SENTO ANCORA. Listen to a 30-second preview and contact us to order the full track.":
-    "TI SENTO ANCORAをご紹介します。30秒の試聴をお聴きいただき、フル⾳源のご注⽂はお問い合わせください。", 
+    "TI SENTO ANCORAをご紹介します。30秒の試聴をお聴きいただき、フル音源のご注文はお問い合わせください。", 
   "YUIITSU · OFFICIAL SOUNDTRACK": "YUIITSU · 公式サウンドトラック",
   "NEW RELEASE": "新着リリース",
-  "YUIITSU Original Soundtrack": "YUIITSU オリジナル‧サウンドトラック",
-  "An original song from the YUIITSU universe.": "YUIITSUの世界から⽣まれたオリジナル楽曲。",
+  "YUIITSU Original Soundtrack": "YUIITSU オリジナル・サウンドトラック",
+  "An original song from the YUIITSU universe.": "YUIITSUの世界から生まれたオリジナル楽曲。",
   "ORIGINAL SERIES · ACTION": "オリジナルシリーズ · アクション",
   "EPISODE I · FULL EPISODE": "エピソード I · 全編",
-  "COMING SOON": "近⽇公開",
+  "COMING SOON": "近日公開",
   "FIRST ISSUE · VOL. 1": "創刊号 · VOL. 1",
   "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. 無断転載を禁じます。", 
-  "Independent creative platform": "独⽴系クリエイティブプラットフォーム"
+  "Independent creative platform": "独立系クリエイティブプラットフォーム",
+  "Newsletter": "ニュースレター",
+  "WATCH EPISODE I": "エピソード I を見る",
+  "SHARE": "シェア",
+  "Copy link": "リンクをコピー",
+  "More...": "その他...",
+  "GET AN EMAIL WHEN EPISODE II IS OUT": "エピソード II の公開をメールで受け取る",
+  "Privacy policy": "プライバシーポリシー",
+  "Close": "閉じる"
  }, 
  "it": {
   "Discover TI SENTO ANCORA. Listen to a 30-second preview and contact us to order the full track.":
     "Scopri TI SENTO ANCORA. Ascolta un'anteprima di 30 secondi e contattaci per ordinare il brano completo.",
   "YUIITSU · OFFICIAL SOUNDTRACK": "YUIITSU · COLONNA SONORA UFFICIALE",
+
+
   "NEW RELEASE": "NUOVA USCITA",
   "YUIITSU Original Soundtrack": "Colonna sonora originale di YUIITSU",
   "An original song from the YUIITSU universe.": "Una canzone originale dall'universo di YUIITSU.",
@@ -1433,34 +1619,155 @@ const translations={
   "COMING SOON": "PROSSIMAMENTE",
   "FIRST ISSUE · VOL. 1": "PRIMO NUMERO · VOL. 1",
   "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. Tutti i diritti riservati.", 
-  "Independent creative platform": "Piattaforma creativa indipendente"
+  "Independent creative platform": "Piattaforma creativa indipendente",
+  "Newsletter": "Newsletter",
+  "WATCH EPISODE I": "GUARDA L'EPISODIO I",
+  "SHARE": "CONDIVIDI",
+  "Copy link": "Copia link",
+  "More...": "Altro...",
+  "GET AN EMAIL WHEN EPISODE II IS OUT": "AVVISAMI QUANDO ESCE L'EPISODIO II",
+  "Privacy policy": "Informativa sulla privacy",
+  "Close": "Chiudi"
  }
 };
 const newsletterText={
  "placeholder": {
   "en": "Your email address",
-
-
   "fr": "Votre adresse email", 
   "es": "Tu correo electrónico", 
   "de": "Deine E-Mail-Adresse", 
   "ja": "メールアドレス",
   "it": "Il tuo indirizzo email"
  }, 
- "pending": {
-  "en": "The form will be activated once the newsletter service is connected. No address has been saved.",
-  "fr": "Le formulaire sera activé après la connexion du service newsletter. Aucune adresse n'est enregistrée.",
-  "es": "El formulario se activará cuando se conecte el servicio de boletín. No se ha guardado ninguna dirección.", 
-  "de": "Das Formular wird aktiviert, sobald der Newsletter-Dienst verbunden ist. Es wurde keine Adresse gespeichert.", 
-  "ja": "ニュースレターサービスの接続後に有効になります。アドレスは保存されていません。",
-  "it": "Il modulo sarà attivato dopo il collegamento del servizio newsletter. Nessun indirizzo è stato salvato."
+ "sending": {
+  "en": "Sending...",
+  "fr": "Envoi en cours...", 
+  "es": "Enviando...",
+  "de": "Wird gesendet...", 
+  "ja": "送信中...",
+  "it": "Invio in corso..."
+ }, 
+ "ok": {
+  "en": "Thank you! You are on the list. We will write to you when there is news.",
+  "fr": "Merci ! Votre inscription est envoyée. Nous vous écrirons dès qu'il y aura du nouveau.", 
+  "es": "¡Gracias! Tu suscripción se ha enviado. Te escribiremos cuando haya novedades.",
+  "de": "Danke! Deine Anmeldung wurde gesendet. Wir schreiben dir, sobald es Neuigkeiten gibt.", 
+  "ja": "ありがとうございます。登録を受け付けました。新しいお知らせがあればご連絡します。",
+  "it": "Grazie! La tua iscrizione è stata inviata. Ti scriveremo quando ci saranno novità."
+ }, 
+ "redirect": {
+  "en": "One more step: finishing your signup on the next page...",
+  "fr": "Encore une étape : votre inscription se termine sur la page suivante...",
+  "es": "Un paso más: tu suscripción termina en la página siguiente...",
+  "de": "Noch ein Schritt: Die Anmeldung wird auf der nächsten Seite abgeschlossen...", 
+  "ja": "あと一歩です。次のページで登録を完了してください...",
+  "it": "Ancora un passo: l'iscrizione si completa nella pagina successiva..."
+ }, 
+ "offline": {
+  "en": "You seem to be offline. Please try again.",
+
+
+  "fr": "Vous semblez hors connexion. Réessayez.",
+  "es": "Parece que no tienes conexión. Inténtalo de nuevo.", 
+  "de": "Du scheinst offline zu sein. Bitte versuche es erneut.", 
+  "ja": "オフラインのようです。もう一度お試しください。",
+  "it": "Sembra che tu sia offline. Riprova."
+ }, 
+ "copied": {
+  "en": "Link copied!", 
+  "fr": "Lien copié !", 
+  "es": "¡Enlace copiado!",
+  "de": "Link kopiert!", 
+  "ja": "コピーしました", 
+  "it": "Link copiato!"
+ }, 
+ "share": {
+  "en": "Watch YUIITSU Episode I on Hidden Typewriter",
+  "fr": "Regardez YUIITSU Épisode I sur Hidden Typewriter", 
+  "es": "Mira YUIITSU Episodio I en Hidden Typewriter",
+  "de": "Sieh dir YUIITSU Episode I auf Hidden Typewriter an", 
+  "ja": "Hidden TypewriterでYUIITSU エピソード I を見よう", 
+  "it": "Guarda YUIITSU Episodio I su Hidden Typewriter"
  }
 };
+const privacyText={
+ "en": [
+  "This site is published by Hidden Typewriter. For any question about your data, write to the address below.",
+  "When you sign up for the newsletter, we receive your email address, your language and the date of your consent. We use them only to send you news "+
+    "from Hidden Typewriter, based on your consent.",
+  "The form is sent through the FormSubmit service, which forwards it to our mailbox. We do not sell your address.",
+  "We keep your address until you unsubscribe. You can unsubscribe, see, correct or delete your data at any time by writing to us. You can also complain "+
+    "to the data protection authority of your country.",
+  "Episodes are played by bunny.net. Its video player receives technical data such as your IP address in order to deliver the video."
+ ], 
+ "fr": [
+  "Ce site est édité par Hidden Typewriter. Pour toute question sur vos données, écrivez à l'adresse ci-dessous.",
+  "Quand vous vous inscrivez à la newsletter, nous recevons votre adresse email, votre langue et la date de votre accord. Elles servent uniquement à "+
+    "vous envoyer les nouveautés de Hidden Typewriter, sur la base de votre consentement.",
+  "Le formulaire passe par le service FormSubmit, qui le transmet à notre boîte mail. Nous ne vendons pas votre adresse.",
+  "Nous gardons votre adresse jusqu'à votre désinscription. Vous pouvez à tout moment vous désinscrire, consulter, corriger ou supprimer vos données en "+
+    "nous écrivant. Vous pouvez aussi saisir l'autorité de protection des données de votre pays (la CNIL en France).",
+  "Les épisodes sont diffusés par bunny.net. Son lecteur vidéo reçoit des données techniques, comme votre adresse IP, pour afficher la vidéo."
+ ], 
+ "es": [
+  "Este sitio está publicado por Hidden Typewriter. Para cualquier pregunta sobre tus datos, escribe a la dirección de abajo.",
+  "Al suscribirte al boletín recibimos tu correo electrónico, tu idioma y la fecha de tu consentimiento. Solo los usamos para enviarte novedades de "+
+    "Hidden Typewriter, con base en tu consentimiento.",
+  "El formulario se envía mediante el servicio FormSubmit, que lo reenvía a nuestro buzón. No vendemos tu dirección.",
+  "Conservamos tu dirección hasta que te des de baja. Puedes darte de baja, consultar, corregir o eliminar tus datos en cualquier momento "+
+    "escribiéndonos. También puedes reclamar ante la autoridad de protección de datos de tu país.",
+  "Los episodios se emiten a través de bunny.net. Su reproductor recibe datos técnicos, como tu dirección IP, para mostrar el vídeo."
+ ], 
+ "de": [
+  "Diese Website wird von Hidden Typewriter betrieben. Bei Fragen zu deinen Daten schreibe an die unten genannte Adresse.",
+  "Wenn du den Newsletter abonnierst, erhalten wir deine E-Mail-Adresse, deine Sprache und das Datum deiner Einwilligung. Wir nutzen sie nur, um dir "+
+
+
+    "Neuigkeiten von Hidden Typewriter zu senden, auf Grundlage deiner Einwilligung.",
+  "Das Formular läuft über den Dienst FormSubmit, der es an unser Postfach weiterleitet. Wir verkaufen deine Adresse nicht.",
+  "Wir speichern deine Adresse, bis du dich abmeldest. Du kannst dich jederzeit abmelden oder deine Daten einsehen, berichtigen oder löschen lassen, "+
+    "indem du uns schreibst. Du kannst dich auch bei der Datenschutzbehörde deines Landes beschweren.",
+  "Die Episoden werden über bunny.net abgespielt. Der Videoplayer erhält technische Daten wie deine IP-Adresse, um das Video zu liefern."
+ ], 
+ "ja": [
+  "このサイトはHidden Typewriterが運営しています。個人データに関するお問い合わせは、下記のアドレスまでご連絡ください。", 
+  "ニュースレターに登録すると、メールアドレス、言語、同意した日時を受け取ります。これらは同意に基づき、Hidden Typewriterのお知らせを送るためだけに使用します。", 
+  "フォームはFormSubmitというサービスを経由して、私たちのメールボックスに届きます。アドレスを販売することはありません。", 
+  "アドレスは登録解除まで保管します。ご連絡いただければ、いつでも登録解除、データの確認、訂正、削除ができます。"+
+    "お住まいの国のデータ保護機関に申し立てることもできます。", 
+  "エピソードはbunny.netを通じて配信されます。動画を表示するため、プレーヤーはIPアドレスなどの技術データを受け取ります。"
+ ], 
+ "it": [
+  "Questo sito è pubblicato da Hidden Typewriter. Per qualsiasi domanda sui tuoi dati, scrivi all'indirizzo qui sotto.",
+  "Quando ti iscrivi alla newsletter riceviamo il tuo indirizzo email, la tua lingua e la data del tuo consenso. Li usiamo solo per inviarti le novità "+
+    "di Hidden Typewriter, in base al tuo consenso.",
+  "Il modulo passa attraverso il servizio FormSubmit, che lo inoltra alla nostra casella di posta. Non vendiamo il tuo indirizzo.",
+  "Conserviamo il tuo indirizzo fino alla disiscrizione. Puoi disiscriverti, consultare, correggere o cancellare i tuoi dati in qualsiasi momento "+
+    "scrivendoci. Puoi anche rivolgerti all'autorità per la protezione dei dati del tuo Paese.",
+  "Gli episodi sono trasmessi da bunny.net. Il suo lettore riceve dati tecnici, come il tuo indirizzo IP, per mostrare il video."
+ ]
+};
+function message(key){return newsletterText[key][currentLanguage]||newsletterText[key].en;} 
+function showNote(text,state){
+  const note=document.getElementById("newsletterNote"); 
+  note.textContent=text; 
+  note.className="newsletter-note"+(state?" "+state:"");
+}
+// Sharing: the links always use the current address of the site
+function pageAddress(){return location.href.split("#")[0].split("?")[0];} 
+function updateShareLinks(){
+  const url=encodeURIComponent(pageAddress());
+  const text=encodeURIComponent(message("share")); 
+  document.getElementById("shareWhatsapp").href="https://wa.me/?text="+text+"%20"+url; 
+  document.getElementById("shareFacebook").href="https://www.facebook.com/sharer/sharer.php?u="+url; 
+  document.getElementById("shareX").href="https://twitter.com/intent/tweet?text="+text+"&url="+url;
+}
 function changeLanguage(language){
   currentLanguage=language; 
   document.documentElement.lang=language;
   const languageSelect=document.getElementById("languageSelect"); 
   if(languageSelect) languageSelect.value=language;
+
   document.querySelectorAll("[data-en]").forEach(element=>{
     const englishText=element.getAttribute("data-en")||"";
     // 1) data-xx attribute on the element, 2) translations table, 3) English 
@@ -1469,6 +1776,8 @@ function changeLanguage(language){
       ||englishText;
     // Only update a dedicated text node; preserve icons, spans, buttons and embedded media. 
     const textNodes=Array.from(element.childNodes).filter(
+
+
       node=>node.nodeType===Node.TEXT_NODE&&node.textContent.trim().length
     );
     if(textNodes.length) textNodes[textNodes.length-1].textContent=translatedText;
@@ -1476,8 +1785,17 @@ function changeLanguage(language){
   const email=document.getElementById("newsletterEmail"); 
   if(email){
     email.placeholder=newsletterText.placeholder[language]||newsletterText.placeholder.en; 
-    email.setAttribute("aria-label",email.placeholder);
+    email.setAttribute("aria-label",email.placeholder); 
+    document.getElementById("newsletterLanguage").value=language;
   }
+  showNote("","");
+  updateShareLinks();
+  const privacy=document.getElementById("privacyText"); 
+  privacy.replaceChildren(...(privacyText[language]||privacyText.en).map(text=>{
+    const p=document.createElement("p"); 
+    p.textContent=text;
+    return p;
+  }));
 }
 /* Native HTML audio controls use the existing repository MP3 directly.
    Browser handles play, pause, seek and volume without custom button scripts. */
@@ -1489,21 +1807,79 @@ if(audio){
 const mainNav=document.getElementById("mainNav");
 const menuToggle=document.getElementById("menuToggle"); 
 function setMenu(open){
-
-
   mainNav.classList.toggle("open",open); 
   menuToggle.setAttribute("aria-expanded",String(open)); 
   menuToggle.textContent=open?"\u2715":"\u2630";
 }
 menuToggle.addEventListener("click",()=>setMenu(!mainNav.classList.contains("open"))); 
 mainNav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>setMenu(false)));
+
 changeLanguage("en");
-// Newsletter layout placeholder: no email is stored or sent until a provider is connected. 
-document.getElementById("newsletterForm")?.addEventListener("submit",function(event){
+const shareCopy=document.getElementById("shareCopy"); 
+shareCopy.addEventListener("click",async()=>{
+  try{
+    await navigator.clipboard.writeText(pageAddress());
+    shareCopy.textContent=message("copied"); 
+    setTimeout(()=>{
+      const language=currentLanguage; 
+      shareCopy.textContent=(translations[language]&&translations[language]["Copy link"])||"Copy link";
+    },2000);
+  }catch(error){ 
+    window.prompt("",pageAddress());
+  } 
+});
+
+
+const shareMore=document.getElementById("shareMore"); 
+if(navigator.share){
+  shareMore.hidden=false; 
+  shareMore.addEventListener("click",()=>{
+    navigator.share({title:"YUIITSU Episode I",text:message("share"),url:pageAddress()}).catch(()=>{}); 
+  });
+}
+// Privacy policy window
+const privacyDialog=document.getElementById("privacyDialog"); 
+document.querySelectorAll(".privacy-open").forEach(link=>link.addEventListener("click",event=>{
+  event.preventDefault(); 
+  privacyDialog.showModal();
+})); 
+document.getElementById("privacyClose").addEventListener("click",()=>privacyDialog.close());
+
+// Newsletter: each signup is sent by FormSubmit to the mailbox written in the form "action". 
+const newsletterForm=document.getElementById("newsletterForm"); 
+newsletterForm.addEventListener("submit",async event=>{
   event.preventDefault();
-  const note=document.querySelector(".newsletter-note");
-  if(note) note.textContent=newsletterText.pending[currentLanguage]||newsletterText.pending.en;
+  if(newsletterForm.elements["_honey"].value) return; 
+  if(!navigator.onLine){showNote(message("offline"),"error");return;} 
+  document.getElementById("newsletterDate").value=new Date().toISOString(); 
+  document.getElementById("newsletterNext").value=pageAddress()+"?subscribed=1#newsletter"; 
+  const button=newsletterForm.querySelector("button");
+  button.disabled=true;
+  showNote(message("sending"),"");
+  let sent=false;
+  try{
+    const response=await fetch(newsletterForm.action.replace("formsubmit.co/","formsubmit.co/ajax/"),{
+      method:"POST",
+      headers:{"Content-Type":"application/json","Accept":"application/json"}, 
+      body:JSON.stringify(Object.fromEntries(new FormData(newsletterForm)))
+    });
+    const result=await response.json(); 
+    sent=response.ok&&String(result.success)==="true";
+  }catch(error){
+    sent=false;
+  } 
+  button.disabled=false; 
+  if(sent){
+    newsletterForm.reset(); 
+    document.getElementById("newsletterLanguage").value=currentLanguage; 
+    showNote(message("ok"),"ok");
+  }else{
+    // Direct sending did not work: finish on the FormSubmit page, which explains what to do.
+    showNote(message("redirect"),""); 
+    HTMLFormElement.prototype.submit.call(newsletterForm);
+  } 
 }); 
+if(new URLSearchParams(location.search).has("subscribed")) showNote(message("ok"),"ok");
 </script> 
 </body> 
 </html>
