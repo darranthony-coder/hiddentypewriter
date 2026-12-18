@@ -1,59 +1,62 @@
-        <!DOCTYPE html>
+<!DOCTYPE html>
         <html lang="en">
         <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="theme-color" content="#090909">
         <title>HIDDEN TYPEWRITER | Original Stories</title>
-        <meta name="description" content="Discover original stories, cinematic series and music on Hidden Typewriter.">
-
+        <meta name="description" content="Discover original stories, cinematic series and music on Hidden Typewriter."> 
         <style>
-        *{box-sizing:border-box;margin:0;padding:0}
-
+        *{box-sizing:border-box;margin:0;padding:0} 
         body{
           background:#090909;
           color:#fff;
           font-family:Arial,Helvetica,sans-serif; 
         }
-
         header{
           padding:17px 7% 13px;
           border-bottom:1px solid #252525; 
           background:#090909;
         }
-
         .header-top{
           display:flex;
           align-items:center;
           justify-content:space-between; 
           gap:20px;
         }
-
         .logo{
           font-size:21px;
           font-weight:800;
           letter-spacing:3px;
           white-space:nowrap;
         }
-
-        .logo span{color:#c52d35}
-
+        .logo span{color:#c52d35} 
         nav{
           display:flex;
           align-items:center;
           gap:28px;
         }
-
         nav a{
           color:#ccc;
           text-decoration:none;
           font-size:13px;
         }
-
         nav a:hover{color:#fff}
+        .menu-toggle{
+  display:none; 
+  background:#171717; 
+  color:#fff;
+  border:1px solid #444; 
+  border-radius:5px; 
+  padding:7px 11px; 
+  font-size:17px;
 
-        .lang{
-          background:#171717;
+
+  line-height:1; 
+  cursor:pointer;
+}
+.lang{ 
+  background:#171717;
           color:white;
           border:1px solid #444;
           padding:10px 14px;
@@ -61,7 +64,6 @@
           cursor:pointer;
           font-family:Arial,Helvetica,sans-serif; 
         }
-
         .header-platforms{
           display:flex;
           align-items:center;
@@ -70,7 +72,6 @@
           gap:9px;
           margin-top:13px;
         }
-
         .header-platforms a{
           display:flex;
           align-items:center;
@@ -86,16 +87,12 @@
           background:#111;
           transition:.2s;
         }
-
         .header-platforms a:hover{
-
-
           color:#fff;
           border-color:#bd2935;
           background:#1b1b1b;
         }
         .mini-icon{
-
     display:inline-flex; 
     align-items:center; 
     justify-content:center; 
@@ -106,18 +103,17 @@
     color:white; 
     font-size:10px; 
     font-weight:bold;
-}
 
+
+}
 .spotify-icon{background:#1b9b50} 
 .deezer-icon{background:#7446d8} 
 .apple-icon{background:#555} 
 .tidal-icon{background:#245caa} 
 .youtube-icon{background:#c62828} 
-.instagram-icon{background:#a43c78}
-
+.instagram-icon{background:#a43c78} 
 /* HERO */
-
-.hero{ 
+.hero{
   min-height:570px;
   padding:75px 7.8%; 
   display:flex; 
@@ -131,7 +127,6 @@
     url('16015a3b06d7d2d9cb0a3251084cdb55.jpg') 
     center/cover no-repeat;
 }
-
 .hero:after{ 
   content:"";
   position:absolute;
@@ -140,14 +135,12 @@
   pointer-events:none;
   z-index:0;
 }
-
 .hero-content{ 
   position:relative;
-  z-index:2;
+  z-index:2; 
   flex:1 1 48%; 
   max-width:650px;
 }
-
 .eyebrow{ 
   color:#df626a;
   font-size:12px; 
@@ -155,33 +148,28 @@
   font-weight:bold; 
   margin-bottom:22px;
 }
-
 h1{ 
   font-size:clamp(48px,8vw,88px);
   line-height:.98; 
   letter-spacing:-4px; 
   margin-bottom:25px;
 }
-
-h1 span{color:#d64b55}
-
-.hero p{ 
+h1 span{color:#d64b55} 
+.hero p{
   color:#c2c2c2;
+
+
   font-size:17px; 
   line-height:1.7; 
   max-width:490px; 
   margin-bottom:30px;
 }
-
 .buttons{ 
   display:flex;
   gap:14px; 
   flex-wrap:wrap;
 }
-
 .btn{
-
-
   display:inline-block; 
   padding:15px 25px; 
   border-radius:4px; 
@@ -191,51 +179,45 @@ h1 span{color:#d64b55}
   cursor:pointer; 
   border:1px solid #555;
 }
-
 .primary{ 
   background:#bd2935;
   color:white; 
   border-color:#bd2935;
 }
-
 .secondary{ 
   background:transparent;
   color:white;
 }
-/* HERO VIDEO */
-
-.hero-video-wrap{ 
+/* HERO VIDEO */ 
+.hero-video-wrap{
   position:relative;
   z-index:2;
-  flex:0 1 47%; 
-  width:47%; 
-  max-width:620px; 
-  aspect-ratio:16/9; 
+  flex:0 1 47%;
+  width:47%;
+  max-width:620px;
+  aspect-ratio:16/9;
   overflow:hidden;
-  b
-order:1px solid rgba(255,255,255,.25);
+  border:1px solid rgba(255,255,255,.25); 
   border-radius:9px;
   background:#080808;
   box-shadow:0 15px 50px rgba(0,0,0,.55);
 }
-
 .hero-video{ 
   display:block;
   width:100%; 
   height:100%; 
   object-fit:cover;
 }
+/* FEATURED SOUNDTRACK */ 
+.featured-track{
 
-/* FEATURED SOUNDTRACK */
 
-.featured-track{ 
-  padding:65px 9%;
+  padding:65px 9%; 
   background:
-    radial-gradient(ellipse at 85% 50%,rgba(150,25,38,.16),transparent 55%),
+    radial-gradient(ellipse at 85% 50%,rgba(150,25,38,.16),transparent 55%), 
     #0d0d0d;
   border-bottom:1px solid #292929;
 }
-
 .track-label{ 
   color:#df626a;
   font-size:11px; 
@@ -243,7 +225,6 @@ order:1px solid rgba(255,255,255,.25);
   font-weight:bold; 
   margin-bottom:22px;
 }
-
 .player-card{ 
   display:grid;
   grid-template-columns:minmax(230px,360px) 1fr; 
@@ -255,25 +236,20 @@ order:1px solid rgba(255,255,255,.25);
   padding:25px;
   box-shadow:0 15px 45px rgba(0,0,0,.4);
 }
-
 .track-cover-wrap{ 
   position:relative;
   overflow:hidden;
   border-radius:8px;
   box-shadow:0 12px 35px rgba(0,0,0,.5);
 }
-
 .track-cover{ 
   display:block;
   width:100%; 
   aspect-ratio:1/1; 
   object-fit:cover;
 }
-
 .track-info{min-width:0} 
 .track-tag{
-
-
   display:inline-block; 
   color:#fff; 
   background:#a92130; 
@@ -284,47 +260,41 @@ order:1px solid rgba(255,255,255,.25);
   letter-spacing:2px; 
   margin-bottom:18px;
 }
-
 .track-info h2{ 
   font-size:clamp(28px,4vw,43px);
-  letter-spacing:2px; 
+  letter-spacing:2px;
+
+
   margin-bottom:10px;
 }
-
 .track-subtitle{
   color:#aaa; 
   font-size:14px; 
   line-height:1.7; 
   margin-bottom:28px;
 }
-
-.audio-player{width:100%}
-
-.time-row{ 
-  display:flex;
+.audio-player{width:100%} 
+.time-row{
+  display:flex; 
   justify-content:space-between; 
   color:#999;
   font-size:11px; 
   font-variant-numeric:tabular-nums; 
   margin-bottom:9px;
 }
-
-.seek-bar{
-
+.seek-bar{ 
     width:100%;
     height:5px;
     accent-color:#c52d35; 
     cursor:pointer; 
     display:block;
 }
-
 .player-controls{ 
   display:flex;
   align-items:center; 
   gap:17px; 
   margin-top:22px;
 }
-
 .play-button{ 
   width:58px; 
   height:58px;
@@ -339,18 +309,17 @@ order:1px solid rgba(255,255,255,.25);
   box-shadow:0 0 25px rgba(189,41,53,.25); 
   transition:transform .2s,background .2s;
 }
-
 .play-button:hover{ 
   transform:scale(1.07);
   background:#d43845;
 }
-
 .player-status{ 
   color:#aaa;
   font-size:11px; 
   letter-spacing:1px;
-}
 
+
+}
 .volume-control{
   display:flex; 
   align-items:center; 
@@ -358,14 +327,11 @@ order:1px solid rgba(255,255,255,.25);
   margin-left:auto; 
   color:#aaa;
 }
-
 .volume-control input{
   width:85px; 
   accent-color:#c52d35; 
   cursor:pointer;
 }
-
-
 .track-error{ 
   display:none;
   color:#e58b91; 
@@ -373,32 +339,25 @@ order:1px solid rgba(255,255,255,.25);
   margin-top:12px; 
   line-height:1.5;
 }
-
-/* GENERAL SECTIONS */
-
-.section{padding:75px 9%}
-
-.section-label{ 
-  font-size:11px;
+/* GENERAL SECTIONS */ 
+.section{padding:75px 9%} 
+.section-label{
+  font-size:11px; 
   letter-spacing:4px; 
   color:#d64b55; 
   margin-bottom:15px;
 }
-
 h2{ 
   font-size:34px;
   margin-bottom:18px;
 }
-
 .intro{ 
   color:#aaa;
   line-height:1.7; 
   max-width:650px;
 }
-
-/* SERIES */
-
-.series-card{ 
+/* SERIES */ 
+.series-card{
   margin-top:35px;
   background:#141414;
   border:1px solid #292929;
@@ -407,33 +366,31 @@ h2{
   display:grid;
   grid-template-columns:minmax(0,.78fr) minmax(0,1fr);
 }
-
 .poster{ 
   min-height:500px;
   background:#090909; 
-  display:flex; 
+  display:flex;
+
+
   align-items:center; 
   justify-content:center; 
   overflow:hidden; 
   padding:0;
 }
-
 .poster img{ 
   display:block;
-  width:100%;
+  width:100%; 
   height:100%; 
   max-height:650px; 
   object-fit:contain; 
   object-position:center;
 }
-
 .details{ 
   padding:40px;
   display:flex; 
   flex-direction:column; 
   justify-content:center;
 }
-
 .yuitsu-logo-wrap{
   width:100%; 
   display:flex; 
@@ -442,7 +399,6 @@ h2{
   margin:0 auto 25px; 
   padding:5px 0;
 }
-
 .yuitsu-logo{ 
   display:block;
   width:100%; 
@@ -452,39 +408,33 @@ h2{
   object-fit:contain; 
   object-position:center;
 }
-
 .details h3{ 
   font-size:30px;
   letter-spacing:3px;
-
-
   margin-bottom:14px;
 }
-
 .details p{ 
   color:#aaa;
   line-height:1.8; 
   margin-bottom:20px;
 }
-
 .meta{ 
   color:#d76b72;
   font-size:12px; 
   letter-spacing:1px; 
   margin-bottom:20px;
-}
 
+
+}
 .notice{ 
   color:#888;
   font-size:12px; 
   margin-top:15px; 
   line-height:1.6;
 }
-
-/* YUIITSU EPISODE PLAYER + UPCOMING EPISODES */
-
-.yuitsu-player{ 
-  width:100%;
+/* YUIITSU EPISODE PLAYER + UPCOMING EPISODES */ 
+.yuitsu-player{
+  width:100%; 
   margin-top:8px; 
   aspect-ratio:16/9; 
   position:relative; 
@@ -493,7 +443,6 @@ h2{
   border:1px solid #343434; 
   border-radius:6px;
 }
-
 .yuitsu-player iframe{ 
   position:absolute;
   inset:0; 
@@ -501,14 +450,12 @@ h2{
   height:100%; 
   border:0;
 }
-
 .episode-list{ 
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr)); 
   gap:12px;
   margin-top:22px;
 }
-
 .episode-card{ 
   min-width:0; 
   padding:18px 12px;
@@ -517,7 +464,6 @@ h2{
   border:1px solid #303030;
   border-radius:5px;
 }
-
 .episode-number{ 
   color:#d64b55; 
   font-size:13px;
@@ -525,7 +471,6 @@ h2{
   letter-spacing:1.5px; 
   margin-bottom:9px;
 }
-
 .episode-status{
   color:#777; 
   font-size:10px; 
@@ -533,13 +478,12 @@ h2{
   letter-spacing:1.5px;
 }
 
-/* COMICS */
 
-.comics-section{ 
-  background:#090909;
+/* COMICS */ 
+.comics-section{
+  background:#090909; 
   border-bottom:1px solid #292929;
 }
-
 .comics-card{ 
   margin-top:35px;
   display:grid;
@@ -548,12 +492,9 @@ h2{
   align-items:center;
   padding:28px;
   background:#141414;
-
-
   border:1px solid #303030; 
   border-radius:8px;
 }
-
 .comic-cover-wrap{
   display:flex; 
   justify-content:center; 
@@ -563,7 +504,6 @@ h2{
   border-radius:5px; 
   overflow:hidden;
 }
-
 .comic-cover{ 
   display:block;
   width:100%; 
@@ -571,19 +511,16 @@ h2{
   height:auto; 
   object-fit:contain;
 }
-
 .comic-details h3{ 
   font-size:clamp(25px,3vw,38px);
   letter-spacing:2px; 
   margin-bottom:16px;
 }
-
 .comic-details p{
   color:#aaa; 
   line-height:1.8; 
   margin-bottom:20px;
 }
-
 .comic-quote{ 
   color:#d7b98c;
   font-size:13px; 
@@ -591,83 +528,72 @@ h2{
   letter-spacing:1px; 
   margin:22px 0;
 }
-
 .comic-label{ 
   color:#d76b72;
+
+
   font-size:11px; 
   letter-spacing:3px; 
   font-weight:bold; 
   margin-bottom:16px;
 }
-
-/* MUSIC */
-
-.music-section{ 
-  background:#101010;
+/* MUSIC */ 
+.music-section{
+  background:#101010; 
   border-top:1px solid #292929; 
   border-bottom:1px solid #292929;
 }
-
 .music-intro{ 
   color:#aaa; 
   line-height:1.7;
   max-width:650px; 
   margin-bottom:35px;
 }
-
 .album-grid{ 
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr)); 
   gap:25px;
   margin-top:30px;
 }
-
 .music-card{ 
   background:#171717;
   border:1px solid #303030; 
   border-radius:8px; 
-  padding:25px;
+  padding:25px; 
   min-width:0;
 }
-
 .album-cover{ 
   display:block;
-  width:100%;
-
+  width:100%; 
     max-width:360px;
-    aspect-ratio:1/1;
-    object-fit:cover;
+    aspect-ratio:1/1; 
+    object-fit:cover; 
     border-radius:5px;
     margin:0 auto 24px;
     box-shadow:0 8px 25px rgba(0,0,0,.4);
-
-
 }
-
 .music-card h3{ 
   font-size:23px;
   letter-spacing:2px; 
   margin-bottom:12px; 
   text-align:center;
 }
-
 .music-card p{
   color:#aaa; 
   line-height:1.7; 
   margin-bottom:22px; 
-  text-align:center; 
+  text-align:center;
+
+
   font-size:14px;
 }
-
-/* SINGLE TRACK PREVIEW AND EMAIL ORDER */
-
-.track-preview{ 
-  display:block;
+/* SINGLE TRACK PREVIEW AND EMAIL ORDER */ 
+.track-preview{
+  display:block; 
   width:100%; 
   margin:18px 0 22px; 
   accent-color:#bd2935;
 }
-
 .email-order{ 
   display:block;
   width:100%; 
@@ -678,22 +604,18 @@ h2{
   border-radius:5px; 
   padding:15px 20px; 
   color:#fff; 
-  text-decoration:none
-;
+  text-decoration:none; 
   font-size:12px; 
   font-weight:bold; 
   letter-spacing:1px; 
   transition:background .2s;
 }
-
-.email-order:hover{background:#d43845}
-
-.platform-grid{ 
+.email-order:hover{background:#d43845} 
+.platform-grid{
   display:grid; 
-  grid-template-columns:repeat(2,minmax(0,1fr));
+  grid-template-columns:repeat(2,minmax(0,1fr)); 
   gap:11px;
 }
-
 .platform-link{ 
   display:flex; 
   align-items:center;
@@ -711,83 +633,82 @@ h2{
   text-align:center;
   transition:background .2s,border-color .2s;
 }
-
 .platform-link:hover{ 
   background:#292929; 
   border-color:#bd2935;
 }
 
+
 .spotify-link{ 
   background:#173322;
   border-color:#245a39;
 }
-
-.spotify-link:hover{background:#20452e}
-
-.social-link{ 
-  display:inline-block;
+.spotify-link:hover{background:#20452e} 
+.social-link{
+  display:inline-block; 
   margin-top:30px;
   color:#fff; 
   text-decoration:none; 
   border-bottom:1px solid #bd2935; 
   padding-bottom:6px; 
   font-size:13px;
-
-
   font-weight:bold; 
   letter-spacing:1px;
 }
-
-footer{
-  padding:35px 9%; 
+footer{ 
+  padding:35px 9%;
   border-top:1px solid #292929; 
   display:flex; 
   justify-content:space-between;
-
     gap:20px;
     flex-wrap:wrap; 
     color:#777;
     font-size:12px;
 }
-
 footer strong{
   color:#ddd; 
   letter-spacing:2px;
 }
-
-/* MOBILE */
-
+/* MOBILE */ 
 @media(max-width:700px){
-
     header{padding:15px 5% 12px} 
     .header-top{gap:10px}
-
     .logo{
       font-size:15px;
-      letter-spacing:1.5px; 
+      letter-spacing:1.5px;
     }
+    nav{gap:10px} 
+    .header-top{flex-wrap:wrap}
+  .logo{margin-right:auto} 
+  nav{display:contents} 
+  .menu-toggle{display:block} 
+  .header-platforms a{white-space:nowrap} 
+  nav a{display:none}
+  nav.open a{
+    display:block; 
+    order:1;
+    flex:0 0 100%; 
+    padding:12px 2px; 
+    font-size:15px;
 
-    nav{gap:10px}
-    nav a{display:none}
 
+    border-top:1px solid #252525; 
+  }
     .lang{
       padding:9px 10px;
       font-size:11px;
-    }
-
-    .header-platforms{ 
-      justify-content:flex-start;
+    } 
+    .header-platforms{
+      justify-content:flex-start; 
       flex-wrap:nowrap;
       overflow-x:auto;
       padding-bottom:5px; 
       margin-top:12px;
     }
-
     .header-platforms a{
       flex-shrink:0;
       font-size:9px;
-    }
-
+    } 
     .hero{
       min-height:0;
       padding:65px 7%;
@@ -801,213 +722,169 @@ footer strong{
       background-position:center center; 
       background-size:cover; 
       background-repeat:no-repeat;
-    }
-
+    } 
     .hero:after{
-      background:linear-gradient(90deg,rgba(9,9,9,.45) 0%,transparent 100%);
+      background:linear-gradient(90deg,rgba(9,9,9,.45) 0%,transparent 100%); 
     }
-
-    .hero-content{ 
+    .hero-content{
       max-width:100%;
       width:100%;
       flex:auto;
-    }
-
+    } 
     h1{
       letter-spacing:-2px; 
       font-size:clamp(42px,11vw,58px);
     }
-
-    .hero p{font-size:16px}
-
+    .hero p{font-size:16px} 
     .hero-video-wrap{
       width:100%;
       max-width:100%;
       flex:none;
-
-
-      aspect-ratio:16/9; 
+      aspect-ratio:16/9;
     }
-
     .featured-track{padding:48px 7%}
+
 
     .player-card{ 
       grid-template-columns:1fr;
       gap:25px;
       padding:18px;
-    }
-
+    } 
     .track-cover-wrap{
       width:100%;
       max-width:340px;
       margin:auto;
     }
-
-    .track-info h2{font-size:30px}
-
+    .track-info h2{font-size:30px} 
     .player-controls{gap:13px} 
-    .volume-control input{width:65px}
-
-    .section{padding:55px 7%}
-
+    .volume-control input{width:65px} 
+    .section{padding:55px 7%} 
     .series-card{grid-template-columns:1fr}
-
   .poster{ 
     min-height:0;
     padding:0;
   }
-
-  .poster img{ 
+  .poster img{
     width:100%;
     height:auto; 
     max-height:none;
   }
-
   .details{padding:27px}
-
   .episode-list{gap:8px}
   .episode-card{padding:14px 7px} 
   .episode-number{font-size:11px;letter-spacing:1px} 
-  .episode-status{font-size:9px;letter-spacing:1px}
-
-  .yuitsu-logo-wrap{ 
-    margin:0 auto 22px;
+  .episode-status{font-size:9px;letter-spacing:1px} 
+  .yuitsu-logo-wrap{
+    margin:0 auto 22px; 
     padding:0;
-  }
-
-  .yuitsu-logo{ 
+  } 
+  .yuitsu-logo{
     width:100%;
     max-width:480px; 
     max-height:150px;
-  }
-
-  .comics-card{ 
-    grid-template-columns:1fr;
+  } 
+  .comics-card{
+    grid-template-columns:1fr; 
     gap:25px;
-    padding:18px; 
+    padding:18px;
   }
-
-  .comic-cover{max-width:380px}
-
+  .comic-cover{max-width:380px} 
   .album-grid{grid-template-columns:1fr} 
   .music-card{padding:20px} 
   .album-cover{max-width:320px} 
   .platform-grid{grid-template-columns:1fr 1fr} 
-  foot
-er{padding:30px 7%}
+  footer{padding:30px 7%}
 }
-
 /* NEWSLETTER SIGNUP — visual form ready for provider connection */
-.newsletter-section{padding:70px 9%;background:radial-gradient(ellipse at 15% 50%,rgba(150,25,38,.14),transparent 55%),#0d0d0d;border-top:1px solid 
-.newsletter-card{max-width:820px;margin:28px auto 0;padding:35px;background:#171717;border:1px solid #383838;border-radius:9px;text-align:center} 
+.newsletter-section{padding:70px 9%;background:radial-gradient(ellipse at 15% 50%,rgba(150,25,38,.14),transparent 55%),#0d0d0d;border-top:1px solid #292929}
+
+
+.newsletter-card{max-width:820px;margin:28px auto 0;padding:35px;background:#171717;border:1px solid #383838;border-radius:9px;text-align:center}
 .newsletter-card h2{font-size:clamp(26px,4vw,38px);letter-spacing:1px;margin-bottom:15px}
 .newsletter-card p{color:#aaa;line-height:1.7;margin-bottom:24px}
 .newsletter-form{display:flex;gap:12px;max-width:620px;margin:0 auto;flex-wrap:wrap}
-.newsletter-form input[type=email]{flex:1 1 260px;min-width:0;padding:15px 16px;background:#090909;color:#fff;border:1px solid #444;border-radius:4p 
-.newsletter-form button{padding:15px 24px;background:#bd2935;border:1px solid #bd2935;border-radius:4px;color:#fff;font-weight:bold;letter-spacing:1 
-.newsletter-consent{display:flex;align-items:flex-start;gap:9px;text-align:left;max-width:620px;margin:18px auto 0;color:#888;font-size:12px;line-he 
+.newsletter-form input[type=email]{flex:1 1 260px;min-width:0;padding:15px 16px;background:#090909;color:#fff;border:1px solid #444;border-radius:4px} 
+.newsletter-form button{padding:15px 24px;background:#bd2935;border:1px solid #bd2935;border-radius:4px;color:#fff;font-weight:bold;letter-spacing:1px;cursor:pointer} 
+.newsletter-consent{display:flex;align-items:flex-start;gap:9px;text-align:left;max-width:620px;margin:18px auto 0;color:#888;font-size:12px;line-height:1.6} 
 .newsletter-consent input{margin-top:3px;accent-color:#bd2935;flex-shrink:0}
 .newsletter-consent a{color:#ccc}
 .newsletter-note{font-size:12px!important;color:#777!important;margin:15px 0 0!important}
-@media(max-width:700px){.newsletter-section{padding:55px 7%}.newsletter-card{padding:23px 17px}.newsletter-form button{width:100%}}
-
-</style> 
+@media(max-width:700px){.newsletter-section{padding:55px 7%}.newsletter-card{padding:23px 17px}.newsletter-form button{width:100%}} 
+@media(max-width:350px){.logo{font-size:13px;letter-spacing:.5px}.lang{padding:9px 6px}}
+</style>
 </head>
-
 <body>
-
-
 <header>
-
 <div class="header-top">
-  <div class="logo">HIDDEN<span>TYPEWRITER</span></div>
-
-  <nav>
+  <div class="logo">HIDDEN<span>TYPEWRITER</span></div> 
+  <nav id="mainNav">
     <a href="#home" data-en="Home" data-it="Home">Home</a>
     <a href="#series" data-en="Series" data-it="Serie">Series</a>
-    <a href="#comics" data-en="Comics" data-it="Fumetti">Comics</a> 
+    <a href="#comics" data-en="Comics" data-it="Fumetti">Comics</a>
     <a href="#music" data-en="Music" data-it="Musica">Music</a>
-
     <select class="lang" id="languageSelect" aria-label="Select language" onchange="changeLanguage(this.value)">
-      <option value="en">nn EN</option> 
-      <option value="fr">nn FR</option> 
-      <option value="es">nn ES</option> 
-      <option value="de">nn DE</option> 
-      <option value="ja">nn JA</option> 
-      <option value="it">nn IT</option>
+      <option value="en">&#127468;&#127463; EN</option> 
+      <option value="fr">&#127467;&#127479; FR</option> 
+      <option value="es">&#127466;&#127480; ES</option> 
+      <option value="de">&#127465;&#127466; DE</option> 
+      <option value="ja">&#127471;&#127477; JA</option> 
+      <option value="it">&#127470;&#127481; IT</option>
     </select>
-  </nav> 
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menu" aria-controls="mainNav" aria-expanded="false">&#9776;</button> 
+  </nav>
 </div>
-
 <div class="header-platforms">
-
   <a href="https://open.spotify.com/intl-fr/artist/7mUstDsziSumzBdNYYVyJI?si=uAX8jVBpQ5a02VrLUbrqsw" target="_blank" rel="noopener noreferrer">
-    <span class="mini-icon spotify-icon">S</span> SPOTIFY 
+    <span class="mini-icon spotify-icon">S</span> SPOTIFY
   </a>
-
-  <a href="https://www.deezer.com/fr/album/981656351" target="_blank" rel="noopener noreferrer">
-    <span class="mini-icon deezer-icon">D</span> DEEZER 
+  <a href="https://www.deezer.com/fr/artist/360448952" target="_blank" rel="noopener noreferrer">
+    <span class="mini-icon deezer-icon">D</span> DEEZER
   </a>
-
-  <a href="https://music.apple.com/lu/album/amami/6838495882?l=fr-FR" target="_blank" rel="noopener noreferrer">
-    <span class="mini-icon apple-icon">A</span> APPLE MUSIC 
+  <a href="https://music.apple.com/lu/artist/hidden-typewriter/1857746781?l=fr-FR" target="_blank" rel="noopener noreferrer">
+    <span class="mini-icon apple-icon">A</span> APPLE MUSIC
   </a>
-
   <a href="https://tidal.com/album/524153768/u" target="_blank" rel="noopener noreferrer">
-    <span class="mini-icon tidal-icon">T</span> TIDAL 
+    <span class="mini-icon tidal-icon">T</span> TIDAL
   </a>
   <a href="https://music.youtube.com/playlist?list=OLAK5uy_mh2hQXamq8enAYxVqGiGekLFMvBq4P1_A" target="_blank" rel="noopener noreferrer">
-
-    <span class="mini-icon youtube-icon">Y</span> YOUTUBE 
+    <span class="mini-icon youtube-icon">Y</span> YOUTUBE
   </a>
-
   <a href="https://www.instagram.com/hidden_typewriter/" target="_blank" rel="noopener noreferrer">
+
+
     <span class="mini-icon instagram-icon">I</span> INSTAGRAM 
   </a>
-
-</div> 
+</div>
 </header>
-
 <main>
-
 <!-- HOME -->
-
 <section class="hero" id="home">
-
   <div class="hero-content">
-
     <div class="eyebrow" 
      data-en="INDEPENDENT CINEMATIC STORIES"
       data-it="STORIE CINEMATOGRAFICHE INDIPENDENTI"> 
       INDEPENDENT CINEMATIC STORIES
     </div>
-
-    <h1>HIDDEN<br><span>TYPEWRITER</span></h1>
-
+    <h1>HIDDEN<br><span>TYPEWRITER</span></h1> 
     <p
       data-en="Discover original worlds, unforgettable characters and stories created beyond imagination." 
       data-it="Scopri mondi originali, personaggi indimenticabili e storie nate oltre ogni immaginazione."> 
       Discover original worlds, unforgettable characters and stories created beyond imagination.
     </p>
-
     <div class="buttons">
       <a href="#series" class="btn primary"
         data-en="DISCOVER OUR SERIES" 
         data-it="SCOPRI LE NOSTRE SERIE"> 
         DISCOVER OUR SERIES
       </a>
-
       <a href="#about" class="btn secondary"
         data-en="OUR STORY"
         data-it="LA NOSTRA STORIA"> 
         OUR STORY
       </a>
     </div>
-
   </div>
-
   <!-- VIDEO INDEPENDANTE DANS LE HERO -->
-
 
   <div class="hero-video-wrap">
     <video
@@ -1020,544 +897,613 @@ er{padding:30px 7%}
       <source src="1215.mp4" type="video/mp4">
       Your browser does not support video playback.
     </video>
-  </div>
-
+  </div> 
 </section>
-
 <!-- FEATURED SOUNDTRACK -->
-
 <section class="featured-track">
-
-<div class="track-label">YUIITSU · OFFICIAL SOUNDTRACK</div>
-
+<div class="track-label" data-en="YUIITSU · OFFICIAL SOUNDTRACK">YUIITSU · OFFICIAL SOUNDTRACK</div> 
 <div class="player-card">
-
   <div class="track-cover-wrap">
+
+
     <img class="track-cover" 
       src="AME%20NO%20YAIBA.png"
       alt="AME NO YAIBA soundtrack artwork"> 
   </div>
-
   <div class="track-info">
-
-    <div class="track-tag">NEW RELEASE</div>
-
+    <div class="track-tag" data-en="NEW RELEASE">NEW RELEASE</div> 
     <h2>AME NO YAIBA</h2>
-
-    <p class="track-subtitle"> 
-      YUIITSU Original Soundtrack
+    <p class="track-subtitle">
+      <span data-en="YUIITSU Original Soundtrack">YUIITSU Original Soundtrack</span> 
       <br>
-      An original song from the YUIITSU universe. 
+      <span data-en="An original song from the YUIITSU universe.">An original song from the YUIITSU universe.</span> 
     </p>
-
     <audio id="yuitsuAudio" controls preload="metadata" style="width:100%;margin:12px 0;">
       <source src="./Ame%20no%20yaiba.mp3" type="audio/mpeg"> 
       Your browser does not support audio playback.
     </audio>
-
-  </div> 
-</div> 
+  </div>
+</div>
 </section>
-
 <!-- ABOUT -->
-
-<section class="section" id="about">
-
+<section class="section" id="about"> 
 <div class="section-label"
-
   data-en="OUR VISION" 
   data-it="LA NOSTRA VISIONE"> 
   OUR VISION
-</div>
-
+</div> 
 <h2
-  data-en="Stories without limits."
+  data-en="Stories without limits." 
   data-it="Storie senza limiti."> 
   Stories without limits.
 </h2>
-
 <p class="intro"
-  data-en="Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our jou
-  data-it="Hidden Typewriter è una piattaforma creativa indipendente dedicata a storie originali, personaggi unici ed esperienze cinematografiche. I 
-  Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begi
+  data-en="Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins here."
+        data-it="Hidden Typewriter è una piattaforma creativa indipendente dedicata a storie originali, personaggi unici ed esperienze cinematografiche. Il nostro viaggio inizia qui."> 
+  Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins here.
 </p>
-
 </section>
-
 <!-- SERIES -->
-
-<section class="section" id="series">
-
-<div class="section-label" 
-  data-en="FEATURED ORIGINAL"
+<section class="section" id="series"> 
+<div class="section-label"
+  data-en="FEATURED ORIGINAL" 
   data-it="PRODUZIONE ORIGINALE"> 
   FEATURED ORIGINAL
-</div>
-
+</div> 
 <h2
-  data-en="Discover the series"
+  data-en="Discover the series" 
   data-it="Scopri la serie"> 
   Discover the series
 </h2>
 
-
 <div class="series-card">
 
+
   <div class="poster">
-    <img
-      src="Banniere%20YUIITSU%209-16.png" 
-      alt="YUIITSU official poster">
+    <img 
+      src="Banniere%20YUIITSU%209-16.png"
+      alt="YUIITSU official poster"> 
   </div>
-
   <div class="details">
-
     <div class="yuitsu-logo-wrap">
       <img
          class="yuitsu-logo"
          src="a_clean_graphic_png_logo_on_a_transparent_checkerb.png" 
          alt="YUIITSU Tabula rasa logo">
   </div>
-
-    <div class="meta">ORIGINAL SERIES · ACTION</div>
-
-    <h3>YUIITSU</h3>
-
+    <div class="meta" data-en="ORIGINAL SERIES · ACTION">ORIGINAL SERIES · ACTION</div>
+    <h3>YUIITSU</h3> 
     <p
       data-en="An original action universe. Discover the characters, the story and a world created entirely from an independent imagination." 
       data-it="Un universo d'azione originale. Scopri i personaggi, la storia e un mondo creato interamente da un'immaginazione indipendente."> 
       An original action universe. Discover the characters, the story and a world created entirely from an independent imagination.
     </p>
-
     <div class="meta"
-      data-en="15 MIN APPROX. · ENGLISH SUBTITLES"
+      data-en="15 MIN APPROX. · ENGLISH SUBTITLES" 
       data-it="15 MIN CIRCA · SOTTOTITOLI IN INGLESE"> 
       15 MIN APPROX. · ENGLISH SUBTITLES
     </div>
-
-    <div class="meta">EPISODE I · FULL EPISODE</div>
-
+    <div class="meta" data-en="EPISODE I · FULL EPISODE">EPISODE I · FULL EPISODE</div> 
     <div class="yuitsu-player" aria-label="YUIITSU Episode I video player">
       <iframe
-        src="https://player.mediadelivery.net/embed/846979/084eb619-4d38-4c4d-96a7-9b242b2fd4ab?autoplay=false&amp;loop=false&amp;muted=false&amp;pr 
+        src="https://player.mediadelivery.net/embed/846979/084eb619-4d38-4c4d-96a7-9b242b2fd4ab?autoplay=false&amp;loop=false&amp;muted=false&amp;preload=true&amp;responsive=true" 
         loading="lazy"
         title="YUIITSU EPISODE I" 
         allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen" 
         allowfullscreen>
       </iframe>
     </div>
-
     <div class="episode-list" aria-label="Upcoming YUIITSU episodes">
       <div class="episode-card">
         <div class="episode-number">EPISODE II</div>
-        <div class="episode-status">COMING SOON</div> 
+        <div class="episode-status" data-en="COMING SOON">COMING SOON</div> 
       </div>
       <div class="episode-card">
         <div class="episode-number">EPISODE III</div>
-        <div class="episode-status">COMING SOON</div> 
+        <div class="episode-status" data-en="COMING SOON">COMING SOON</div> 
       </div>
       <div class="episode-card">
         <div class="episode-number">EPISODE IV</div>
-        <div class="episode-status">COMING SOON</div> 
+        <div class="episode-status" data-en="COMING SOON">COMING SOON</div> 
       </div>
     </div>
-
-  </div> 
+  </div>
 </div> 
 </section>
-
 <!-- COMICS -->
 
-<section class="section comics-section" id="comics">
 
-<div class="section-label" 
-  data-en="HIDDEN TYPEWRITER COMICS"
-
+<section class="section comics-section" id="comics"> 
+<div class="section-label"
+  data-en="HIDDEN TYPEWRITER COMICS" 
   data-it="FUMETTI HIDDEN TYPEWRITER"> 
   HIDDEN TYPEWRITER COMICS
-</div>
-
+</div> 
 <h2
-  data-en="Stories beyond the page."
+  data-en="Stories beyond the page." 
   data-it="Storie oltre la pagina."> 
   Stories beyond the page.
 </h2>
-
 <p class="music-intro"
-  data-en="Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story."
+  data-en="Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story." 
   data-it="Scopri l'universo a fumetti di Hidden Typewriter. Ogni numero apre una nuova porta verso un'altra storia."> 
   Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.
 </p>
-
 <div class="comics-card">
-
   <div class="comic-cover-wrap">
-
-
-    <img
-      class="comic-cover" 
+    <img 
+      class="comic-cover"
       src="Cover%20Hidden%20comic.png"
       alt="Hidden Typewriter Comics - Issue 1 cover">
   </div>
-
   <div class="comic-details">
-
-    <div class="comic-label">FIRST ISSUE · VOL. 1</div>
-
+    <div class="comic-label" data-en="FIRST ISSUE · VOL. 1">FIRST ISSUE · VOL. 1</div> 
     <h3>HIDDEN TYPEWRITER — ISSUE #1</h3>
-
     <p
-      data-en="A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are 
-      data-it="Un viaggiatore. Uno scrittore. Un guardiano. Un uomo di molti mondi. Entra nell'universo di Hidden Typewriter e scopri una storia in 
-      A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just ano
+      data-en="A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story."
+        data-it="Un viaggiatore. Uno scrittore. Un guardiano. Un uomo di molti mondi. Entra nell'universo di Hidden Typewriter e scopri una storia in cui le realtà sono soltanto un'altra storia."> 
+      A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story.
     </p>
-
     <div class="comic-quote">
-      “WORDS TRAVEL FURTHER THAN BULLETS.”
+      “WORDS TRAVEL FURTHER THAN BULLETS.” 
     </div>
-
-    <div class="notice" 
-      data-en="The first issue prev
-iew is presented here. More comic content will be added soon."
-      data-it="L'anteprima del primo numero è presentata qui. Altri contenuti a fumetti saranno aggiunti prossimamente.">
-      The first issue preview is presented here. More comic content will be added soon. 
+    <div class="notice"
+      data-en="The first issue preview is presented here. More comic content will be added soon."
+      data-it="L'anteprima del primo numero è presentata qui. Altri contenuti a fumetti saranno aggiunti prossimamente."> 
+      The first issue preview is presented here. More comic content will be added soon.
     </div>
-
-  </div> 
-</div> 
-</section>
-
-<!-- MUSIC -->
-
-<section class="section music-section" id="music">
-
-<div class="section-label" 
-  data-en="OFFICIAL MUSIC" 
-  data-it="MUSICA UFFICIALE">
-  OFFICIAL MUSIC 
+  </div>
 </div>
-
+</section>
+<!-- MUSIC -->
+<section class="section music-section" id="music"> 
+<div class="section-label"
+  data-en="OFFICIAL MUSIC" 
+  data-it="MUSICA UFFICIALE"> 
+  OFFICIAL MUSIC
+</div> 
 <h2
-  data-en="Music & Soundtracks"
+
+
+  data-en="Music & Soundtracks" 
   data-it="Musica e colonne sonore"> 
   Music & Soundtracks
 </h2>
-
 <p class="music-intro"
-  data-en="Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms."
+  data-en="Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms." 
   data-it="Scopri la musica di Hidden Typewriter. Ascolta le nostre pubblicazioni sulle tue piattaforme di streaming preferite."> 
   Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.
 </p>
-
 <div class="album-grid">
-
-  <div class="music-card">
-
+  <div class="music-card"> 
     <img class="album-cover"
-      src="Amami.png" alt="AMAMI album cover">
-
+      src="Amami.png" alt="AMAMI album cover"> 
     <h3>AMAMI</h3>
-
     <p
       data-en="Listen to AMAMI on your favourite music platform." 
       data-it="Ascolta AMAMI sulla tua piattaforma musicale preferita."> 
       Listen to AMAMI on your favourite music platform.
     </p>
-
     <div class="platform-grid">
-
       <a class="platform-link spotify-link" 
         href="https://open.spotify.com/intl-fr/album/07nORJq5asmOfFaNQvtG65?si=6Dw4QmppRxCGIBLydxryTA"
-        target="_blank" rel="noopener noreferrer">SPOTIFY</a>
-
-      <a class="platform-link" 
-        href="https://link.deezer.com/s/35ebKVFlQfYRdmdiUNhz0"
+        target="_blank" rel="noopener noreferrer">SPOTIFY</a> 
+      <a class="platform-link"
+        href="https://link.deezer.com/s/35ebKVFlQfYRdmdiUNhz0" 
         target="_blank" rel="noopener noreferrer">DEEZER</a>
-
       <a class="platform-link" 
         href="https://music.apple.com/lu/album/amami/6838495882?l=fr-FR"
-        target="_blank" rel="noopener noreferrer">APPLE MUSIC</a>
-
-      <a class="platform-link" 
-        href="https://tidal.com/album/581734248/u"
-
+        target="_blank" rel="noopener noreferrer">APPLE MUSIC</a> 
+      <a class="platform-link"
+        href="https://tidal.com/album/581734248/u" 
           target="_blank" rel="noopener noreferrer">TIDAL</a>
-
         <a class="platform-link"
-
-
           href="https://music.amazon.com.br/albums/B0HSQDDGL1?ref=dm_sh_4cPFP5oZ9zgR5Fs86nEyUB0XI" 
           target="_blank" rel="noopener noreferrer">AMAZON MUSIC</a>
-
         <a class="platform-link" 
           href="https://music.youtube.com/playlist?list=OLAK5uy_nOEp08drAQkkaJ0KQCvU_-i7erslQOB0Q&si=fg_3AVS6KpDjoOKs&drli=1"
-          target="_blank" rel="noopener noreferrer">YOUTUBE MUSIC</a>
-
-        <a class="platform-link" 
-          href="https://youtube.com/playlist?list=OLAK5uy_n1bmbRDsB8uWUhMEDJAQzqxCyBrkkq_BQ&si=RP3rOh8s9g_kN6He"
+          target="_blank" rel="noopener noreferrer">YOUTUBE MUSIC</a> 
+        <a class="platform-link"
+          href="https://youtube.com/playlist?list=OLAK5uy_n1bmbRDsB8uWUhMEDJAQzqxCyBrkkq_BQ&si=RP3rOh8s9g_kN6He" 
           target="_blank" rel="noopener noreferrer">YOUTUBE</a>
-
       </div>
     </div>
-
-    <div class="music-card">
-
+    <div class="music-card"> 
       <img class="album-cover"
-        src="Vita da clone.png" alt="Vita da Clone album cover">
-
+        src="Vita%20da%20clone.png" alt="Vita da Clone album cover"> 
       <h3>VITA DA CLONE</h3>
-
       <p
         data-en="Listen to VITA DA CLONE on your favourite music platform." 
         data-it="Ascolta VITA DA CLONE sulla tua piattaforma musicale preferita."> 
         Listen to VITA DA CLONE on your favourite music platform.
+
+
       </p>
-
       <div class="platform-grid">
-
-        <a class="platform-link spotify-link" 
-          href="https://open.spotify.com/intl-fr/album/1pKWV94CL9VXrTfSbKBtVy?si=TBCE7ItaT2iKLw7XLIAYrg"
+        <a class="platform-link spotify-link"
+          href="https://open.spotify.com/intl-fr/album/1pKWV94CL9VXrTfSbKBtVy?si=TBCE7ItaT2iKLw7XLIAYrg" 
           target="_blank" rel="noopener noreferrer">SPOTIFY</a>
-
         <a class="platform-link" 
           href="https://www.deezer.com/fr/album/981656351"
-          target="_blank" rel="noopener noreferrer">DEEZER</a>
-
-        <a class="platform-link
-"
+          target="_blank" rel="noopener noreferrer">DEEZER</a> 
+        <a class="platform-link"
           href="https://music.apple.com/lu/album/vita-da-clone/6769385894?l=fr-FR" 
           target="_blank" rel="noopener noreferrer">APPLE MUSIC</a>
-
         <a class="platform-link" 
           href="https://tidal.com/album/524153768/u"
-          target="_blank" rel="noopener noreferrer">TIDAL</a>
-
-        <a class="platform-link" 
-          href="https://music.youtube.com/playlist?list=OLAK5uy_mh2hQXamq8enAYxVqGiGekLFMvBq4P1_A"
+          target="_blank" rel="noopener noreferrer">TIDAL</a> 
+        <a class="platform-link"
+          href="https://music.youtube.com/playlist?list=OLAK5uy_mh2hQXamq8enAYxVqGiGekLFMvBq4P1_A" 
           target="_blank" rel="noopener noreferrer">YOUTUBE MUSIC</a>
-
       </div>
     </div>
-
-    <div class="music-card">
-
+    <div class="music-card"> 
       <img class="album-cover"
         src="Ti%20sento%20ancora.jpg" alt="Ti sento ancora single cover">
-
       <h3>TI SENTO ANCORA</h3>
-
-      <p>
+      <p data-en="Discover TI SENTO ANCORA. Listen to a 30-second preview and contact us to order the full track.">
         Discover TI SENTO ANCORA. Listen to a 30-second preview and contact us to order the full track. 
       </p>
-
       <audio class="track-preview" controls preload="none">
         <source src="Ti%20sento%20ancora%2030%20sec.mp3" type="audio/mpeg">
         Your browser does not support audio playback. 
       </audio>
-
       <a class="email-order" 
-        href="mailto:anthonydarr@hotmail.com?subject=Order%20-%20Ti%20sento%20ancora&body=Hello%2C%20I%20would%20like%20to%20order%20the%20full%20trac
+        href="mailto:anthonydarr@hotmail.com?subject=Order%20-%20Ti%20sento%20ancora&body=Hello%2C%20I%20would%20like%20to%20order%20the%20full%20track%20Ti%20sento%20ancora."
         data-en="BUY / ORDER BY EMAIL" 
         data-it="ACQUISTA / ORDINA VIA EMAIL"> 
         BUY / ORDER BY EMAIL
       </a>
-
     </div>
-
 </div>
-
-<a class="social-link" 
-  href="https://www.instagram.com/hidden_typewriter/"
+<a class="social-link"
+  href="https://www.instagram.com/hidden_typewriter/" 
   target="_blank" rel="noopener noreferrer" 
   data-en="FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM" 
   data-it="SEGUI HIDDEN TYPEWRITER SU INSTAGRAM"> 
   FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM
-</a>
-
+</a> 
 </section> 
 </main>
-
-
 <!-- NEWSLETTER / STAY INFORMED -->
 <section class="newsletter-section" id="newsletter">
-  <div class="section-label" data-en="STAY CONNECTED" data-fr="RESTEZ CONNECTÉS" data-es="MANTENTE CONECTADO" data-de="BLEIB IN KONTAKT" data-ja=" 
-  <div class="newsletter-card">
-    <h2 data-en="STAY INFORMED" data-fr="RESTEZ INFORMÉS" data-es="MANTENTE INFORMADO" data-de="BLEIB INFORMIERT" data-ja="nnnn" data-it="RESTA AGG
-    <p data-en="Be the first to discover new episodes, comics, music and announcements from Hidden Typewriter." data-fr="Soyez parmi les premiers à 
-    <form class="newsletter-form" id="newsletterForm">
-      <input type="email" id="newsletterEmail" name="email" autocomplete="email" placeholder="Your email address" aria-label="Your email address" re 
-      <button type="submit" data-en="SUBSCRIBE" data-fr="S'INSCRIRE" data-es="SUSCRIBIRSE" data-de="ABONNIEREN" data-ja="nnnn" data-it="ISCRIVITI">
-    </form>
-    <label class="newsletter-consent"><input type="checkbox" id="newsletterConsent" required><span data-en="I agree to receive news and updates from
+  <div class="section-label" 
+        data-en="STAY CONNECTED"
 
-ecevoir par email les actualités et nouveautés de Hidden Typewriter. Je peux me désinscrire à tout moment. Consultez la politique de confidentialité 
-    <p class="newsletter-note" data-en="Newsletter signup will be activated soon." data-fr="L'inscription à la newsletter sera activée prochainement
+
+        data-fr="RESTEZ CONNECTÉS" 
+        data-es="MANTENTE CONECTADO" 
+        data-de="BLEIB IN KONTAKT" 
+        data-ja="つながり続けよう" 
+        data-it="RESTA CONNESSO"> 
+        STAY CONNECTED</div>
+  <div class="newsletter-card">
+    <h2
+        data-en="STAY INFORMED"
+        data-fr="RESTEZ INFORMÉS" 
+        data-es="MANTENTE INFORMADO" 
+        data-de="BLEIB INFORMIERT" 
+        data-ja="最新情報"
+        data-it="RESTA AGGIORNATO"> 
+        STAY INFORMED</h2>
+    <p
+        data-en="Be the first to discover new episodes, comics, music and announcements from Hidden Typewriter."
+        data-fr="Soyez parmi les premiers à découvrir les nouveaux épisodes, comics, musiques et annonces de Hidden Typewriter." 
+        data-es="Sé de los primeros en descubrir los nuevos episodios, cómics, música y anuncios de Hidden Typewriter." 
+        data-de="Entdecke als Erste:r neue Episoden, Comics, Musik und Ankündigungen von Hidden Typewriter."
+        data-ja="Hidden Typewriterの新しいエピソード、コミック、⾳楽、お知らせをいち早くお届けします。"
+        data-it="Scopri per primo i nuovi episodi, i fumetti, la musica e gli annunci di Hidden Typewriter.">
+        Be the first to discover new episodes, comics, music and announcements from Hidden Typewriter.</p>
+    <form class="newsletter-form" id="newsletterForm">
+      <input type="email" id="newsletterEmail" name="email" autocomplete="email" placeholder="Your email address" aria-label="Your email address" required>
+      <button type="submit" data-en="SUBSCRIBE" data-fr="S'INSCRIRE" data-es="SUSCRIBIRSE" data-de="ABONNIEREN" data-ja="登録する" data-it="ISCRIVITI">SUBSCRIBE</button> 
+    </form>
+    <label class="newsletter-consent"><input type="checkbox" id="newsletterConsent" name="consent" form="newsletterForm" required><span 
+        data-en="I agree to receive news and updates from Hidden Typewriter by email. I can unsubscribe at any time. See the privacy policy."
+        data-fr="J'accepte de recevoir par email les actualités et nouveautés de Hidden Typewriter. Je peux me désinscrire à tout moment. Consultez la politique de confidentialité." 
+        data-es="Acepto recibir por correo electrónico las noticias y novedades de Hidden Typewriter. Puedo darme de baja en cualquier momento. Consulta la política de privacidad." 
+        data-de="Ich möchte Neuigkeiten von Hidden Typewriter per E-Mail erhalten. Ich kann mich jederzeit abmelden. Siehe Datenschutzerklärung."
+        data-ja="Hidden Typewriterのニュースや最新情報をメールで受け取ることに同意します。いつでも配信を停⽌できます。プライバシーポリシーをご確認ください。"
+        data-it="Accetto di ricevere via email notizie e novità di Hidden Typewriter. Posso annullare l'iscrizione in qualsiasi momento. Consulta l'informativa sulla privacy.">
+        I agree to receive news and updates from Hidden Typewriter by email. I can unsubscribe at any time. See the privacy policy.</span></label>
+    <p class="newsletter-note" aria-live="polite" 
+        data-en="Newsletter signup will be activated soon."
+        data-fr="L'inscription à la newsletter sera activée prochainement." 
+        data-es="La suscripción al boletín se activará próximamente." 
+        data-de="Die Newsletter-Anmeldung wird in Kürze aktiviert." 
+        data-ja="ニュースレターの登録は近⽇開始予定です。" 
+        data-it="L'iscrizione alla newsletter sarà attivata prossimamente."> 
+        Newsletter signup will be activated soon.</p>
   </div> 
 </section>
-
 <footer>
 <strong>HIDDEN TYPEWRITER</strong>
-<span>© 2026 Hidden Typewriter. All rights reserved.</span> 
-<span>Independent creative platform</span>
+<span data-en="© 2026 Hidden Typewriter. All rights reserved.">© 2026 Hidden Typewriter. All rights reserved.</span> 
+<span data-en="Independent creative platform">Independent creative platform</span>
 </footer>
-
 <script>
 let currentLanguage="en";
 
+
 const translations={
-  fr:{
-     "Home":"Accueil","Series":"Séries","Comics":"Comics","Music":"Musique",
-     "INDEPENDENT CINEMATIC STORIES":"RÉCITS CINÉMATOGRAPHIQUES INDÉPENDANTS",
-     "Discover original worlds, unforgettable characters and stories created beyond imagination.":"Découvrez des univers originaux, des personnages i 
-     "DISCOVER OUR SERIES":"DÉCOUVRIR NOS SÉRIES","OUR STORY":"NOTRE HISTOIRE",
-     "OUR VISION":"NOTRE VISION","Stories without limits.":"Des histoires sans limites.",
-     "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey b 
-     "FEATURED ORIGINAL":"CRÉATION ORIGINALE À L'AFFICHE","Discover the series":"Découvrez la série",
-     "An original action universe. Discover the characters, the story and a world created entirely from an independent imagination.":"Un univers d'ac 
-     "15 MIN APPROX. · ENGLISH SUBTITLES":"ENVIRON 15 MIN · SOUS-TITRES EN ANGLAIS",
-     "WATCH THE SERIES":"REGARDER LA SÉRIE","Episodes and secure streaming access are coming soon.":"Les épisodes et l'accès sécurisé au streaming se 
-     "HIDDEN TYPEWRITER COMICS":"LES COMICS HIDDEN TYPEWRITER","Stories beyond the page.":"Des histoires au-delà des pages.",
-     "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":"Découvrez l'univers de bande dessinée d 
-     "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidde
-n Typewriter and discover a story where realities are just another story.":"Un voyageur. Un écrivain. Un gardien. Un homme aux multiples univers. En 
-     "The first issue preview is presented here. More comic content will be added soon.":"Un aperçu du premier numéro est présenté ici. D'autres cont
-     "OFFICIAL MUSIC":"MUSIQUE OFFICIELLE","Music & Soundtracks":"Musique et bandes originales",
-     "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":"Découvrez la musique de Hidden Typewri 
-     "Listen to AMAMI on your favourite music platform.":"Écoutez AMAMI sur votre plateforme musicale préférée.",
-     "Listen to VITA DA CLONE on your favourite music platform.":"Écoutez VITA DA CLONE sur votre plateforme musicale préférée.",
-     "FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM":"SUIVEZ HIDDEN TYPEWRITER SUR INSTAGRAM"
-  },
-
-  es:{
-     "Home":"Inicio","Series":"Series","Comics":"Cómics","Music":"Música",
-     "INDEPENDENT CINEMATIC STORIES":"HISTORIAS CINEMATOGRÁFICAS INDEPENDIENTES",
-     "Discover original worlds, unforgettable characters and stories created beyond imagination.":"Descubre mundos originales, personajes inolvidable 
-     "DISCOVER OUR SERIES":"DESCUBRE NUESTRAS SERIES","OUR STORY":"NUESTRA HISTORIA",
-     "OUR VISION":"NUESTRA VISIÓN","Stories without limits.":"Historias sin límites.",
-     "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey b 
-     "FEATURED ORIGINAL":"PRODUCCIÓN ORIGINAL DESTACADA","Discover the series":"Descubre la serie",
-     "An original action universe. Discover the characters, the story and a world created entirely from an independent imagination.":"Un universo de 
-     "15 MIN APPROX. · ENGLISH SUBTITLES":"15 MIN APROX. · SUBTÍTULOS EN INGLÉS",
-     "WATCH THE SERIES":"VER LA SERIE","Episodes and secure streaming access are coming soon.":"Los episodios y el acceso seguro al streaming estarán 
-     "HIDDEN TYPEWRITER COMICS":"CÓMICS HIDDEN TYPEWRITER","Stories beyond the page.":"Historias más allá de la página.",
-     "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":"Descubre el universo de cómics de Hidde 
-     "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just anot 
-     "The first issue preview is presented here. More comic content will be added soon.":"Aquí se presenta un adelanto del primer número. Pronto habr 
-     "OFFICIAL MUSIC":"M
-ÚSICA OFICIAL","Music & Soundtracks":"Música y bandas sonoras",
-     "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":"Descubre la música de Hidden Typewrite
-     "Listen to AMAMI on your favourite music platform.":"Escucha AMAMI en tu plataforma musical favorita.",
-     "Listen to VITA DA CLONE on your favourite music platform.":"Escucha VITA DA CLONE en tu plataforma musical favorita.", 
-     "FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM":"SIGUE A HIDDEN TYPEWRITER EN INSTAGRAM"
-  },
-
-  de:{
-     "Home":"Startseite","Series":"Serien","Comics":"Comics","Music":"Musik",
-     "INDEPENDENT CINEMATIC STORIES":"UNABHÄNGIGE FILMISCHE GESCHICHTEN",
-     "Discover original worlds, unforgettable characters and stories created beyond imagination.":"Entdecke originelle Welten, unvergessliche Figuren 
-     "DISCOVER OUR SERIES":"UNSERE SERIEN ENTDECKEN","OUR STORY":"UNSERE GESCHICHTE",
-     "OUR VISION":"UNSERE VISION","Stories without limits.":"Geschichten ohne Grenzen.",
-     "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey b 
-     "FEATURED ORIGINAL":"AUSGEWÄHLTES ORIGINAL","Discover the series":"Entdecke die Serie",
-     "An original action universe. Discover the characters, the story and a world created entirely from an independent imagination.":"Ein originelles 
-     "15 MIN APPROX. · ENGLISH SUBTITLES":"CA. 15 MIN. · ENGLISCHE UNTERTITEL",
-     "WATCH THE SERIES":"SERIE ANSEHEN","Episodes and secure streaming access are coming soon.":"Episoden und sicherer Streaming-Zugang sind in Kürze 
-     "HIDDEN TYPEWRITER COMICS":"HIDDEN TYPEWRITER COMICS","Stories beyond the page.":"Geschichten jenseits der Seite.",
-     "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":"Entdecke das Comic-Universum von Hidden 
-     "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just anot 
-     "The first issue preview is presented here. More comic content will be added soon.":"Hier wird eine Vorschau der ersten Ausgabe gezeigt. Weitere 
-     "OFFICIAL MUSIC":"OFFIZIELLE MUSIK","Music & Soundtracks":"Musik und Soundtracks",
+ "fr": {
+  "Home": "Accueil",
+  "Series": "Séries", 
+  "Comics": "Comics", 
+  "Music": "Musique", 
+  "INDEPENDENT CINEMATIC STORIES": "RÉCITS CINÉMATOGRAPHIQUES INDÉPENDANTS",
+  "Discover original worlds, unforgettable characters and stories created beyond imagination.":
+    "Découvrez des univers originaux, des personnages inoubliables et des histoires nées au-delà de l'imagination.",
+  "DISCOVER OUR SERIES": "DÉCOUVRIR NOS SÉRIES",
+  "OUR STORY": "NOTRE HISTOIRE",
+  "OUR VISION": "NOTRE VISION",
+  "Stories without limits.": "Des histoires sans limites.",
+  "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins here.":
+    "Hidden Typewriter est une plateforme créative indépendante dédiée aux histoires originales, aux personnages uniques et aux expériences cinématographiques. Notre voyage commence ici.", 
+  "FEATURED ORIGINAL": "CRÉATION ORIGINALE À L'AFFICHE",
+  "Discover the series": "Découvrez la série",
+  "An original action universe. Discover the characters, the story and a world created entirely from an independent imagination.":
+    "Un univers d'action original. Découvrez les personnages, l'histoire et un monde entièrement né d'une imagination indépendante.", 
+  "15 MIN APPROX. · ENGLISH SUBTITLES": "ENVIRON 15 MIN · SOUS-TITRES EN ANGLAIS",
+  "HIDDEN TYPEWRITER COMICS": "LES COMICS HIDDEN TYPEWRITER",
+  "Stories beyond the page.": "Des histoires au-delà des pages.",
+  "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":
+    "Découvrez l'univers de bande dessinée de Hidden Typewriter. Chaque numéro ouvre une nouvelle porte vers une autre histoire.",
+  "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story.":
+    "Un voyageur. Un écrivain. Un gardien. Un homme aux multiples univers. Entrez dans le monde de Hidden Typewriter et découvrez un récit où les réalités ne sont qu'une histoire de plus.", 
+  "The first issue preview is presented here. More comic content will be added soon.":
+    "Un aperçu du premier numéro est présenté ici. D'autres contenus seront bientôt ajoutés.",
+  "OFFICIAL MUSIC": "MUSIQUE OFFICIELLE",
+  "Music & Soundtracks": "Musique et bandes originales",
+  "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":
+    "Découvrez la musique de Hidden Typewriter. Écoutez nos sorties sur vos plateformes de streaming préférées.",
+  "Listen to AMAMI on your favourite music platform.": "Écoutez AMAMI sur votre plateforme musicale préférée.",
+  "Listen to VITA DA CLONE on your favourite music platform.": "Écoutez VITA DA CLONE sur votre plateforme musicale préférée.", 
+  "FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM": "SUIVEZ HIDDEN TYPEWRITER SUR INSTAGRAM",
+  "BUY / ORDER BY EMAIL": "ACHETER / COMMANDER PAR EMAIL",
+  "Discover TI SENTO ANCORA. Listen to a 30-second preview and contact us to order the full track.":
+    "Découvrez TI SENTO ANCORA. Écoutez un extrait de 30 secondes et contactez-nous pour commander le morceau complet.", 
+  "YUIITSU · OFFICIAL SOUNDTRACK": "YUIITSU · BANDE ORIGINALE OFFICIELLE",
+  "NEW RELEASE": "NOUVEAUTÉ",
+  "YUIITSU Original Soundtrack": "Bande originale de YUIITSU",
+  "An original song from the YUIITSU universe.": "Une chanson originale issue de l'univers de YUIITSU.",
+  "ORIGINAL SERIES · ACTION": "SÉRIE ORIGINALE · ACTION",
+  "EPISODE I · FULL EPISODE": "ÉPISODE I · ÉPISODE COMPLET",
+  "COMING SOON": "BIENTÔT DISPONIBLE",
+  "FIRST ISSUE · VOL. 1": "PREMIER NUMÉRO · VOL. 1",
+  "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. Tous droits réservés.",
+  "Independent creative platform": "Plateforme créative indépendante"
+ }, 
+ "es": {
+  "Home": "Inicio", 
+  "Series": "Series",
 
 
-     "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":"Entdecke die Musik von Hidden Typewrit 
-     "Listen to AMAMI on your favourite music platform.":"Höre AMAMI auf deiner bevorzugten Musikplattform.",
-     "Listen to VITA DA CLONE on your favourite music platform.":"Höre VITA DA CLONE auf dein
-er bevorzugten Musikplattform.",
-     "FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM":"FOLGE HIDDEN TYPEWRITER AUF INSTAGRAM"
-  },
+  "Comics": "Cómics",
+  "Music": "Música",
+  "INDEPENDENT CINEMATIC STORIES": "HISTORIAS CINEMATOGRÁFICAS INDEPENDIENTES",
+  "Discover original worlds, unforgettable characters and stories created beyond imagination.":
+    "Descubre mundos originales, personajes inolvidables e historias creadas más allá de la imaginación.",
+  "DISCOVER OUR SERIES": "DESCUBRE NUESTRAS SERIES",
+  "OUR STORY": "NUESTRA HISTORIA",
+  "OUR VISION": "NUESTRA VISIÓN",
+  "Stories without limits.": "Historias sin límites.",
+  "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins here.":
+    "Hidden Typewriter es una plataforma creativa independiente dedicada a historias originales, personajes únicos y experiencias cinematográficas. Nuestro viaje comienza aquí.", 
+  "FEATURED ORIGINAL": "PRODUCCIÓN ORIGINAL DESTACADA",
+  "Discover the series": "Descubre la serie",
+  "An original action universe. Discover the characters, the story and a world created entirely from an independent imagination.":
+    "Un universo de acción original. Descubre los personajes, la historia y un mundo creado por completo desde una imaginación independiente.", 
+  "15 MIN APPROX. · ENGLISH SUBTITLES": "15 MIN APROX. · SUBTÍTULOS EN INGLÉS",
+  "HIDDEN TYPEWRITER COMICS": "CÓMICS HIDDEN TYPEWRITER",
+  "Stories beyond the page.": "Historias más allá de la página.",
+  "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":
+    "Descubre el universo de cómics de Hidden Typewriter. Cada número abre una nueva puerta a otra historia.",
+  "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story.":
+    "Un viajero. Un escritor. Un guardián. Un hombre de muchos mundos. Entra en el mundo de Hidden Typewriter y descubre una historia donde las realidades son solo otra historia.", 
+  "The first issue preview is presented here. More comic content will be added soon.": "Aquí se presenta un adelanto del primer número. Pronto habrá más contenido.",
+  "OFFICIAL MUSIC": "MÚSICA OFICIAL",
+  "Music & Soundtracks": "Música y bandas sonoras",
+  "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":
+    "Descubre la música de Hidden Typewriter. Escucha nuestros lanzamientos en tus plataformas de streaming favoritas.", 
+  "Listen to AMAMI on your favourite music platform.": "Escucha AMAMI en tu plataforma musical favorita.",
+  "Listen to VITA DA CLONE on your favourite music platform.": "Escucha VITA DA CLONE en tu plataforma musical favorita.", 
+  "FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM": "SIGUE A HIDDEN TYPEWRITER EN INSTAGRAM",
+  "BUY / ORDER BY EMAIL": "COMPRAR / PEDIR POR EMAIL",
+  "Discover TI SENTO ANCORA. Listen to a 30-second preview and contact us to order the full track.":
+    "Descubre TI SENTO ANCORA. Escucha un adelanto de 30 segundos y contáctanos para pedir la canción completa.", 
+  "YUIITSU · OFFICIAL SOUNDTRACK": "YUIITSU · BANDA SONORA OFICIAL",
+  "NEW RELEASE": "NUEVO LANZAMIENTO",
+  "YUIITSU Original Soundtrack": "Banda sonora original de YUIITSU",
+  "An original song from the YUIITSU universe.": "Una canción original del universo de YUIITSU.",
+  "ORIGINAL SERIES · ACTION": "SERIE ORIGINAL · ACCIÓN",
+  "EPISODE I · FULL EPISODE": "EPISODIO I · EPISODIO COMPLETO",
+  "COMING SOON": "PRÓXIMAMENTE",
+  "FIRST ISSUE · VOL. 1": "PRIMER NÚMERO · VOL. 1",
+  "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. Todos los derechos reservados.", 
+  "Independent creative platform": "Plataforma creativa independiente"
+ }, 
+ "de": {
+  "Home": "Startseite",
+  "Series": "Serien",
+  "Comics": "Comics",
+  "Music": "Musik",
+  "INDEPENDENT CINEMATIC STORIES": "UNABHÄNGIGE FILMISCHE GESCHICHTEN",
+  "Discover original worlds, unforgettable characters and stories created beyond imagination.":
+    "Entdecke originelle Welten, unvergessliche Figuren und Geschichten jenseits der Vorstellungskraft.",
 
-  ja:{
-    "Home":"nnn","Series":"nnnn","Comics":"nnnn","Music":"nn", 
-    "INDEPENDENT CINEMATIC STORIES":"nnnnnnnnnnnnnnnn",
-    "Discover original worlds, unforgettable characters and stories created beyond imagination.":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn
-    "DISCOVER OUR SERIES":"nnnnnnn","OUR STORY":"nnnnnnnnn",
-    "OUR VISION":"nnnnnnnn","Stories without limits.":"nnnnnnnn",
-    "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey b 
-    "FEATURED ORIGINAL":"nnnnnnnnnn","Discover the series":"nnnnnnnnn",
-    "An original action universe. Discover the characters, the story and a world created entirely from an independent imagination.":" 
-    "15 MIN APPROX. · ENGLISH SUBTITLES":"n15n · nnnn",
-    "WATCH THE SERIES":"nnnnnnn","Episodes and secure streaming access are coming soon.":"nnnnnnnnnnnnnnnnnnnnnnnnnn",
-    "HIDDEN TYPEWRITER COMICS":"HIDDEN TYPEWRITER nnnn","Stories beyond the page.":"nnnnnnnnnn",
-    "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":"Hidden Typewriternnnnnnnnnnnnnnnnnn
-    "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just anot 
-    "The first issue preview is presented here. More comic content will be added soon.":"n1nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn
-    "OFFICIAL MUSIC":"nnnn","Music & Soundtracks":"nnnnnnnnnnn",
-    "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":"Hidden Typewriternnnnnnnnnnnnnnnnn 
-    "Listen to AMAMI on your favourite music platform.":"nnnnnnnnnnnnnAMAMInnnnnnnnn",
-    "Listen to VITA DA CLONE on your favourite music platform.":"nnnnnnnnnnnnnVITA DA CLONEnnnnnnnnn",
-    "FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM":"InstagramnHIDDEN TYPEWRITERnnnnn"
 
-  } 
+  "DISCOVER OUR SERIES": "UNSERE SERIEN ENTDECKEN",
+  "OUR STORY": "UNSERE GESCHICHTE",
+  "OUR VISION": "UNSERE VISION",
+  "Stories without limits.": "Geschichten ohne Grenzen.",
+  "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins here.":
+    "Hidden Typewriter ist eine unabhängige Kreativplattform für originelle Geschichten, einzigartige Figuren und filmische Erlebnisse. Unsere Reise beginnt hier.", 
+  "FEATURED ORIGINAL": "AUSGEWÄHLTES ORIGINAL",
+  "Discover the series": "Entdecke die Serie",
+  "An original action universe. Discover the characters, the story and a world created entirely from an independent imagination.":
+    "Ein originelles Action-Universum. Entdecke die Figuren, die Geschichte und eine Welt, die ganz aus unabhängiger Fantasie entstanden ist.", 
+  "15 MIN APPROX. · ENGLISH SUBTITLES": "CA. 15 MIN. · ENGLISCHE UNTERTITEL",
+  "HIDDEN TYPEWRITER COMICS": "HIDDEN TYPEWRITER COMICS",
+  "Stories beyond the page.": "Geschichten jenseits der Seite.",
+  "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":
+    "Entdecke das Comic-Universum von Hidden Typewriter. Jede Ausgabe öffnet eine neue Tür zu einer weiteren Geschichte.",
+  "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story.":
+    "Ein Reisender. Ein Schriftsteller. Ein Wächter. Ein Mann vieler Welten. Tritt ein in die Welt von Hidden Typewriter und entdecke eine Geschichte, in der Realitäten nur eine weitere Geschichte sind.", 
+  "The first issue preview is presented here. More comic content will be added soon.":
+    "Hier wird eine Vorschau der ersten Ausgabe gezeigt. Weitere Comic-Inhalte folgen in Kürze.",
+  "OFFICIAL MUSIC": "OFFIZIELLE MUSIK",
+  "Music & Soundtracks": "Musik und Soundtracks",
+  "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":
+    "Entdecke die Musik von Hidden Typewriter. Höre unsere Veröffentlichungen auf deinen bevorzugten Streaming-Plattformen.", 
+  "Listen to AMAMI on your favourite music platform.": "Höre AMAMI auf deiner bevorzugten Musikplattform.",
+  "Listen to VITA DA CLONE on your favourite music platform.": "Höre VITA DA CLONE auf deiner bevorzugten Musikplattform.", 
+  "FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM": "FOLGE HIDDEN TYPEWRITER AUF INSTAGRAM",
+  "BUY / ORDER BY EMAIL": "PER E-MAIL KAUFEN / BESTELLEN",
+  "Discover TI SENTO ANCORA. Listen to a 30-second preview and contact us to order the full track.":
+    "Entdecke TI SENTO ANCORA. Höre eine 30-sekündige Vorschau und kontaktiere uns, um den vollständigen Titel zu bestellen.", 
+  "YUIITSU · OFFICIAL SOUNDTRACK": "YUIITSU · OFFIZIELLER SOUNDTRACK",
+  "NEW RELEASE": "NEUERSCHEINUNG",
+  "YUIITSU Original Soundtrack": "YUIITSU Original-Soundtrack",
+  "An original song from the YUIITSU universe.": "Ein Originalsong aus dem YUIITSU-Universum.",
+  "ORIGINAL SERIES · ACTION": "ORIGINALSERIE · ACTION",
+  "EPISODE I · FULL EPISODE": "EPISODE I · GANZE EPISODE",
+  "COMING SOON": "DEMNÄCHST",
+  "FIRST ISSUE · VOL. 1": "ERSTE AUSGABE · VOL. 1",
+  "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. Alle Rechte vorbehalten.",
+  "Independent creative platform": "Unabhängige Kreativplattform"
+ }, 
+ "ja": {
+  "Home": "ホーム",
+  "Series": "シリーズ",
+  "Comics": "コミック",
+  "Music": "⾳楽",
+  "INDEPENDENT CINEMATIC STORIES": "インディペンデント‧シネマティック‧ストーリー",
+  "Discover original worlds, unforgettable characters and stories created beyond imagination.": "独創的な世界、忘れられないキャラクター、想像を超えた物語を発⾒しよう。", 
+  "DISCOVER OUR SERIES": "シリーズを⾒る",
+  "OUR STORY": "私たちの物語",
+  "OUR VISION": "私たちのビジョン",
+  "Stories without limits.": "限界のない物語。",
+  "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences. Our journey begins here.":
+
+
+    "Hidden Typewriterは、オリジナルの物語、個性的なキャラクター、映画のような体験に特化した独⽴系クリエイティブプラットフォームです。私たちの旅はここから始まります。", 
+  "FEATURED ORIGINAL": "注⽬のオリジナル作品",
+  "Discover the series": "シリーズを発⾒する",
+  "An original action universe. Discover the characters, the story and a world created entirely from an independent imagination.":
+    "オリジナルのアクション‧ユニバース。キャラクター、物語、そして独⽴した想像⼒だけで⽣み出された世界をお楽しみください。", 
+  "15 MIN APPROX. · ENGLISH SUBTITLES": "約15分 · 英語字幕",
+  "HIDDEN TYPEWRITER COMICS": "HIDDEN TYPEWRITER コミック",
+  "Stories beyond the page.": "ページを超える物語。",
+  "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":
+    "Hidden Typewriterのコミックの世界へ。各号が、また別の物語への新しい扉を開きます。",
+  "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story.":
+    "旅⼈。作家。守護者。数多の世界を⽣きる男。Hidden Typewriterの世界に⼊り、現実さえもひとつの物語にすぎない物語を発⾒しよう。",
+  "The first issue preview is presented here. More comic content will be added soon.": "第1号のプレビューを公開中です。コミックの続報は近⽇追加予定です。",
+  "OFFICIAL MUSIC": "公式⾳楽",
+  "Music & Soundtracks": "⾳楽とサウンドトラック",
+  "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":
+    "Hidden Typewriterの⾳楽をご紹介します。お好みの配信サービスでお聴きください。",
+  "Listen to AMAMI on your favourite music platform.": "お好みの⾳楽配信サービスでAMAMIをお聴きください。",
+  "Listen to VITA DA CLONE on your favourite music platform.": "お好みの⾳楽配信サービスでVITA DA CLONEをお聴きください。", 
+  "FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM": "InstagramでHIDDEN TYPEWRITERをフォロー",
+  "BUY / ORDER BY EMAIL": "メールで購⼊‧注⽂",
+  "Discover TI SENTO ANCORA. Listen to a 30-second preview and contact us to order the full track.":
+    "TI SENTO ANCORAをご紹介します。30秒の試聴をお聴きいただき、フル⾳源のご注⽂はお問い合わせください。", 
+  "YUIITSU · OFFICIAL SOUNDTRACK": "YUIITSU · 公式サウンドトラック",
+  "NEW RELEASE": "新着リリース",
+  "YUIITSU Original Soundtrack": "YUIITSU オリジナル‧サウンドトラック",
+  "An original song from the YUIITSU universe.": "YUIITSUの世界から⽣まれたオリジナル楽曲。",
+  "ORIGINAL SERIES · ACTION": "オリジナルシリーズ · アクション",
+  "EPISODE I · FULL EPISODE": "エピソード I · 全編",
+  "COMING SOON": "近⽇公開",
+  "FIRST ISSUE · VOL. 1": "創刊号 · VOL. 1",
+  "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. 無断転載を禁じます。", 
+  "Independent creative platform": "独⽴系クリエイティブプラットフォーム"
+ }, 
+ "it": {
+  "Discover TI SENTO ANCORA. Listen to a 30-second preview and contact us to order the full track.":
+    "Scopri TI SENTO ANCORA. Ascolta un'anteprima di 30 secondi e contattaci per ordinare il brano completo.",
+  "YUIITSU · OFFICIAL SOUNDTRACK": "YUIITSU · COLONNA SONORA UFFICIALE",
+  "NEW RELEASE": "NUOVA USCITA",
+  "YUIITSU Original Soundtrack": "Colonna sonora originale di YUIITSU",
+  "An original song from the YUIITSU universe.": "Una canzone originale dall'universo di YUIITSU.",
+  "ORIGINAL SERIES · ACTION": "SERIE ORIGINALE · AZIONE",
+  "EPISODE I · FULL EPISODE": "EPISODIO I · EPISODIO COMPLETO",
+  "COMING SOON": "PROSSIMAMENTE",
+  "FIRST ISSUE · VOL. 1": "PRIMO NUMERO · VOL. 1",
+  "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. Tutti i diritti riservati.", 
+  "Independent creative platform": "Piattaforma creativa indipendente"
+ }
 };
+const newsletterText={
+ "placeholder": {
+  "en": "Your email address",
 
+
+  "fr": "Votre adresse email", 
+  "es": "Tu correo electrónico", 
+  "de": "Deine E-Mail-Adresse", 
+  "ja": "メールアドレス",
+  "it": "Il tuo indirizzo email"
+ }, 
+ "pending": {
+  "en": "The form will be activated once the newsletter service is connected. No address has been saved.",
+  "fr": "Le formulaire sera activé après la connexion du service newsletter. Aucune adresse n'est enregistrée.",
+  "es": "El formulario se activará cuando se conecte el servicio de boletín. No se ha guardado ninguna dirección.", 
+  "de": "Das Formular wird aktiviert, sobald der Newsletter-Dienst verbunden ist. Es wurde keine Adresse gespeichert.", 
+  "ja": "ニュースレターサービスの接続後に有効になります。アドレスは保存されていません。",
+  "it": "Il modulo sarà attivato dopo il collegamento del servizio newsletter. Nessun indirizzo è stato salvato."
+ }
+};
 function changeLanguage(language){
-  currentLanguage = language;
-  document.documentElement.lang = language;
-  const languageSelect = document.getElementById("languageSelect"); 
-  if (languageSelect) languageSelect.value = language;
-
-  document.querySelectorAll("[data-en]").forEach(element => { 
-    const englishText = element.getAttribute("data-en") || "";
-    const italianText = element.getAttribute("data-it"); 
-    let translatedText = englishText;
-
-      if (language === "it") {
-        translatedText = italianText || englishText;
-      } else if (language !== "en") {
-        translatedText = (translations[language] && translations[language][englishText]) || englishText;
-      }
-
+  currentLanguage=language; 
+  document.documentElement.lang=language;
+  const languageSelect=document.getElementById("languageSelect"); 
+  if(languageSelect) languageSelect.value=language;
+  document.querySelectorAll("[data-en]").forEach(element=>{
+    const englishText=element.getAttribute("data-en")||"";
+    // 1) data-xx attribute on the element, 2) translations table, 3) English 
+    const translatedText=element.getAttribute("data-"+language)
+      ||(translations[language]&&translations[language][englishText]) 
+      ||englishText;
     // Only update a dedicated text node; preserve icons, spans, buttons and embedded media. 
-    const textNodes = Array.from(element.childNodes).filter(
-      node => node.nodeType === Node.TEXT_NODE && node.textContent.trim().length 
+    const textNodes=Array.from(element.childNodes).filter(
+      node=>node.nodeType===Node.TEXT_NODE&&node.textContent.trim().length
     );
-    if (textNodes.length) {
-      textNodes[textNodes.length - 1].textContent = translatedText;
-    }
+    if(textNodes.length) textNodes[textNodes.length-1].textContent=translatedText;
   });
-
-  const messages = {
-     en:"Secure streaming will be available soon. Stay tuned!",
-     fr:"Le stream
-ing sécurisé sera bientôt disponible. Restez à l'écoute !",
-     es:"El streaming seguro estará disponible próximamente. ¡Mantente al tanto!",
-     de:"Sicheres Streaming ist bald verfügbar. Bleib dran!", 
-     ja:"nnnnnnnnnnnnnnnnnnnnnnnnnn",
-     it:"Lo streaming sicuro sarà disponibile prossimamente. Resta aggiornato!" 
-  };
-  window.comingSoonMessage = messages[language] || messages.en;
+  const email=document.getElementById("newsletterEmail"); 
+  if(email){
+    email.placeholder=newsletterText.placeholder[language]||newsletterText.placeholder.en; 
+    email.setAttribute("aria-label",email.placeholder);
+  }
 }
-
-function comingSoon(){
-  alert(window.comingSoonMessage||"Secure streaming will be available soon. Stay tuned!");
-}
-
 /* Native HTML audio controls use the existing repository MP3 directly.
    Browser handles play, pause, seek and volume without custom button scripts. */
 const audio=document.getElementById("yuitsuAudio"); 
 if(audio){
-  audio.addEventListener("error",()=>console.warn("Audio failed to load:", audio.currentSrc));
+  audio.addEventListener("error",()=>console.warn("Audio failed to load:",audio.currentSrc),true);
 }
-changeLanguage("en");
+// Mobile menu
+const mainNav=document.getElementById("mainNav");
+const menuToggle=document.getElementById("menuToggle"); 
+function setMenu(open){
 
+
+  mainNav.classList.toggle("open",open); 
+  menuToggle.setAttribute("aria-expanded",String(open)); 
+  menuToggle.textContent=open?"\u2715":"\u2630";
+}
+menuToggle.addEventListener("click",()=>setMenu(!mainNav.classList.contains("open"))); 
+mainNav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>setMenu(false)));
+changeLanguage("en");
 // Newsletter layout placeholder: no email is stored or sent until a provider is connected. 
 document.getElementById("newsletterForm")?.addEventListener("submit",function(event){
   event.preventDefault();
   const note=document.querySelector(".newsletter-note");
-  if(note){note.textContent=currentLanguage==="fr"?"Le formulaire sera activé après la connexion du service newsletter. Aucune adresse n'est enregis
-});
-
+  if(note) note.textContent=newsletterText.pending[currentLanguage]||newsletterText.pending.en;
+}); 
 </script> 
-</body>
-
-
+</body> 
 </html>
