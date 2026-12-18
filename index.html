@@ -99,16 +99,15 @@ nav a:hover{color:#fff}
   justify-content:center; 
   width:17px;
   height:17px; 
-  border-radius:50%;
-
-
+  border-radius:50%; 
   background:#292929; 
   color:white; 
   font-size:10px; 
   font-weight:bold;
 }
+.spotify-icon{background:#1b9b50}
 
-.spotify-icon{background:#1b9b50} 
+
 .deezer-icon{background:#7446d8} 
 .apple-icon{background:#555} 
 .tidal-icon{background:#245caa} 
@@ -203,9 +202,7 @@ h1 span{color:#d64b55}
 
 /* HERO VIDEO */
 
-.hero-video-wrap{
-
-
+.hero-video-wrap{ 
   position:relative;
   z-index:2;
   flex:0 1 47%;
@@ -218,9 +215,10 @@ h1 span{color:#d64b55}
   background:#080808;
   box-shadow:0 15px 50px rgba(0,0,0,.55);
 }
+.hero-video{
 
-.hero-video{ 
-  display:block;
+
+  display:block; 
   width:100%; 
   height:100%; 
   object-fit:cover;
@@ -307,12 +305,11 @@ h1 span{color:#d64b55}
   font-variant-numeric:tabular-nums; 
   margin-bottom:9px;
 }
-.seek-bar{
 
-
-  width:100%; 
+.seek-bar{ 
+  width:100%;
   height:5px; 
-  accent-color:#c52d35;
+  accent-color:#c52d35; 
   cursor:pointer; 
   display:block;
 }
@@ -327,8 +324,10 @@ h1 span{color:#d64b55}
 .play-button{ 
   width:58px; 
   height:58px;
-  border:0;
+  border:0; 
   border-radius:50%;
+
+
   background:#bd2935;
   color:#fff;
   font-size:23px;
@@ -412,8 +411,6 @@ h2{
   justify-content:center; 
   overflow:hidden; 
   padding:0;
-
-
 }
 
 .poster img{ 
@@ -439,6 +436,8 @@ h2{
   align-items:center; 
   margin:0 auto 25px; 
   padding:5px 0;
+
+
 }
 
 .yuitsu-logo{ 
@@ -515,10 +514,8 @@ h2{
 }
 
 .episode-number{ 
-  color:#d64b55;
-
-
-  font-size:13px; 
+  color:#d64b55; 
+  font-size:13px;
   font-weight:bold; 
   letter-spacing:1.5px; 
   margin-bottom:9px;
@@ -549,6 +546,7 @@ h2{
   border:1px solid #303030;
   border-radius:8px;
 }
+
 
 .comic-cover-wrap{
   display:flex; 
@@ -620,11 +618,9 @@ h2{
 
 .music-card{ 
   background:#171717;
-
-
   border:1px solid #303030; 
   border-radius:8px; 
-  padding:25px; 
+  padding:25px;
   min-width:0;
 }
 
@@ -659,7 +655,9 @@ h2{
 .track-preview{ 
   display:block;
   width:100%; 
-  margin:18px 0 22px; 
+  margin:18px 0 22px;
+
+
   accent-color:#bd2935;
 }
 
@@ -723,17 +721,15 @@ h2{
   margin-top:30px;
   color:#fff;
   text-decoration:none; 
-  border-bottom:1px solid #bd2935;
-
-
+  border-bottom:1px solid #bd2935; 
   padding-bottom:6px; 
-  font-size:13px; 
+  font-size:13px;
   font-weight:bold; 
   letter-spacing:1px;
 }
 
 footer{
-  padding:35px 9%;
+  padding:35px 9%; 
   border-top:1px solid #292929; 
   display:flex; 
   justify-content:space-between; 
@@ -770,6 +766,8 @@ footer strong{
 
   .header-platforms{ 
     justify-content:flex-start;
+
+
     flex-wrap:nowrap; 
     overflow-x:auto; 
     padding-bottom:5px; 
@@ -825,11 +823,10 @@ footer strong{
   .player-card{ 
     grid-template-columns:1fr;
     gap:25px;
-    padding:18px;
-  } 
+    padding:18px; 
+  }
+
   .track-cover-wrap{
-
-
     width:100%;
     max-width:340px; 
     margin:auto;
@@ -876,10 +873,10 @@ footer strong{
   .comics-card{ 
     grid-template-columns:1fr;
     gap:25px;
-    padding:18px; 
-  }
-
+    padding:18px;
+  } 
   .comic-cover{max-width:380px}
+
 
   .album-grid{grid-template-columns:1fr} 
   .music-card{padding:20px} 
@@ -917,8 +914,8 @@ footer strong{
 
 <div class="header-platforms">
 
-  <a href="https://open.spotify.com/intl-fr/artist/7mUstDsziSumzBdNYYVyJI?si=uAX8jVBpQ5a02VrLUbrqsw" 
-target="_blank" rel="noopener noreferrer">
+  <a href="https://open.spotify.com/intl-fr/artist/7mUstDsziSumzBdNYYVyJI?si=uAX8jVBpQ5a02VrLUbrqsw" target="_blank" 
+rel="noopener noreferrer">
     <span class="mini-icon spotify-icon">S</span> SPOTIFY 
   </a>
 
@@ -931,9 +928,7 @@ target="_blank" rel="noopener noreferrer">
   </a>
 
   <a href="https://tidal.com/album/524153768/u" target="_blank" rel="noopener noreferrer">
-    <span class="mini-icon tidal-icon">T</span> TIDAL
-
-
+    <span class="mini-icon tidal-icon">T</span> TIDAL 
   </a>
 
   <a href="https://music.youtube.com/playlist?list=OLAK5uy_mh2hQXamq8enAYxVqGiGekLFMvBq4P1_A" target="_blank" 
@@ -990,7 +985,9 @@ rel="noopener noreferrer">
 
   <div class="hero-video-wrap">
     <video
-      class="hero-video" 
+      class="hero-video"
+
+
       autoplay
       muted
       loop
@@ -1034,12 +1031,11 @@ rel="noopener noreferrer">
       Your browser does not support audio playback. 
     </audio>
 
-    <div class="audio-player"> 
+    <div class="audio-player">
+
       <div class="time-row">
-
-
-        <span id="currentTime">00:00</span> 
-        <span id="duration">00:00</span>
+        <span id="currentTime">00:00</span>
+        <span id="duration">00:00</span> 
       </div>
 
       <input class="seek-bar" id="seekBar"
@@ -1059,7 +1055,7 @@ rel="noopener noreferrer">
 
         <div class="volume-control">
           <span>n</span>
-          <input id="volumeBar" type="range"
+          <input id="volumeBar" type="range" 
             min="0" max="1" step="0.05" value="0.8"
             aria-label="Volume">
         </div>
@@ -1092,15 +1088,15 @@ rel="noopener noreferrer">
 </h2>
 
 <p class="intro"
-  data-en="Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters 
-and cinematic experiences. Our journey begins with one original action series."
-  data-it="Hidden Typewriter è una piattaforma creativa indipendente dedicata a storie originali, personaggi unici 
-ed esperienze cinematografiche. Il nostro viaggio inizia con una serie d'azione originale.">
-  Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and 
-cinematic experiences. Our journey begins with one original action series. 
+  data-en="Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and 
+cinematic experiences. Our journey begins with one original action series."
+  data-it="Hidden Typewriter è una piattaforma creativa indipendente dedicata a storie originali, personaggi unici ed 
+esperienze cinematografiche. Il nostro viaggio inizia con una serie d'azione originale.">
+  Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic 
+experiences. Our journey begins with one original action series. 
 </p>
-
 </section>
+
 
 <!-- SERIES -->
 
@@ -1140,14 +1136,12 @@ cinematic experiences. Our journey begins with one original action series.
     <h3>YUIITSU</h3>
 
     <p
-
-
-      data-en="An original action universe. Discover the characters, the story and a world created entirely from 
-an independent imagination."
+      data-en="An original action universe. Discover the characters, the story and a world created entirely from an 
+independent imagination."
       data-it="Un universo d'azione originale. Scopri i personaggi, la storia e un mondo creato interamente da 
 un'immaginazione indipendente.">
-      An original action universe. Discover the characters, the story and a world created entirely from an 
-independent imagination.
+      An original action universe. Discover the characters, the story and a world created entirely from an independent 
+imagination.
     </p>
 
     <div class="meta"
@@ -1206,14 +1200,14 @@ loop=false&amp;muted=false&amp;preload=false&amp;responsive=true"
 
 <p class="music-intro"
   data-en="Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story."
-  data-it="Scopri l'universo a fumetti di Hidden Typewriter. Ogni numero apre una nuova porta verso un'altra 
-storia.">
-  Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story. 
+  data-it="Scopri l'universo a fumetti di Hidden Typewriter. Ogni numero apre una nuova porta verso un'altra storia."> 
+  Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.
 </p>
 
 <div class="comics-card">
-
   <div class="comic-cover-wrap">
+
+
     <img
       class="comic-cover" 
       src="Cover%20Hidden%20comic.png"
@@ -1231,8 +1225,8 @@ storia.">
 discover a story where realities are just another story."
       data-it="Un viaggiatore. Uno scrittore. Un guardiano. Un uomo di molti mondi. Entra nell'universo di Hidden 
 Typewriter e scopri una storia in cui le realtà sono solo un'altra storia.">
-      A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a 
-story where realities are just another story.
+      A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story 
+where realities are just another story.
     </p>
 
     <div class="comic-quote">
@@ -1241,11 +1235,9 @@ story where realities are just another story.
 
     <div class="notice"
       data-en="The first issue preview is presented here. More comic content will be added soon."
-      data-it="L'anteprima del primo numero è presentata qui. Altri contenuti a fumetti saranno aggiunti 
-prossimamente.">
-      The first issue preview is presented here. More comic content will be added soon.
-
-
+      data-it="L'anteprima del primo numero è presentata qui. Altri contenuti a fumetti saranno aggiunti prossimamente. 
+">
+      The first issue preview is presented here. More comic content will be added soon. 
     </div>
 
   </div> 
@@ -1270,8 +1262,8 @@ prossimamente.">
 
 <p class="music-intro"
   data-en="Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms."
-  data-it="Scopri la musica di Hidden Typewriter. Ascolta le nostre pubblicazioni sulle tue piattaforme di 
-streaming preferite.">
+  data-it="Scopri la musica di Hidden Typewriter. Ascolta le nostre pubblicazioni sulle tue piattaforme di streaming 
+preferite.">
   Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms. 
 </p>
 
@@ -1323,8 +1315,8 @@ i7erslQOB0Q&si=fg_3AVS6KpDjoOKs&drli=1"
 
     </div>
   </div>
-
   <div class="music-card">
+
 
     <img class="album-cover"
       src="Vita da clone.png" alt="Vita da Clone album cover">
@@ -1347,10 +1339,8 @@ i7erslQOB0Q&si=fg_3AVS6KpDjoOKs&drli=1"
         href="https://www.deezer.com/fr/album/981656351"
         target="_blank" rel="noopener noreferrer">DEEZER</a>
 
-      <a class="platform-link"
-
-
-        href="https://music.apple.com/lu/album/vita-da-clone/6769385894?l=fr-FR" 
+      <a class="platform-link" 
+        href="https://music.apple.com/lu/album/vita-da-clone/6769385894?l=fr-FR"
         target="_blank" rel="noopener noreferrer">APPLE MUSIC</a>
 
       <a class="platform-link" 
@@ -1417,43 +1407,42 @@ const translations={
   fr:{
     "Home":"Accueil","Series":"Séries","Comics":"Comics","Music":"Musique",
     "INDEPENDENT CINEMATIC STORIES":"RÉCITS CINÉMATOGRAPHIQUES INDÉPENDANTS",
-    "Discover original worlds, unforgettable characters and stories created beyond imagination.":"Découvrez des 
-univers originaux, des personnages inoubliables et des histoires qui dépassent l'imagination.",
+    "Discover original worlds, unforgettable characters and stories created beyond imagination.":"Découvrez des univers 
+originaux, des personnages inoubliables et des histoires qui dépassent l'imagination.",
     "DISCOVER OUR SERIES":"DÉCOUVRIR NOS SÉRIES","OUR STORY":"NOTRE HISTOIRE",
     "OUR VISION":"NOTRE VISION","Stories without limits.":"Des histoires sans limites.",
     "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and 
 cinematic experiences. Our journey begins with one original action series.":"Hidden Typewriter est une plateforme 
-créative indépendante consacrée aux histoires originales, aux personnages uniques et aux expériences 
-cinématographiques. Notre aventure commence avec une série d'action originale.",
+créative indépendante consacrée aux histoires originales, aux personnages uniques et aux expériences cinématographiques.
+ Notre aventure commence avec une série d'action originale.",
     "FEATURED ORIGINAL":"CRÉATION ORIGINALE À L'AFFICHE","Discover the series":"Découvrez la série",
-    "An original action universe. Discover the characters, the story and a world created entirely from an 
-independent imagination.":"Un univers d'action original. Découvrez les personnages, l'histoire et un monde né 
-d'une imagination indépendante.",
+    "An original action universe. Discover the characters, the story and a world created entirely from an independent 
+imagination.":"Un univers d'action original. Découvrez les personnages, l'histoire et un monde né d'une imagination 
+indépendante.",
     "15 MIN APPROX. · ENGLISH SUBTITLES":"ENVIRON 15 MIN · SOUS-TITRES EN ANGLAIS",
-    "WATCH THE SERIES":"REGARDER LA SÉRIE","Episodes and secure streaming access are coming soon.":"Les épisodes 
-et l'accès sécurisé au streaming seront bientôt disponibles.",
-    "HIDDEN TYPEWRITER COMICS":"LES COMICS HIDDEN TYPEWRITER","Stories beyond the page.":"Des histoires au-delà 
-des pages.",
-    "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":
-"Découvrez l'univers de bande dessinée de Hidden Typewriter. Chaque numéro ouvre une nouvelle porte vers une autre 
-histoire.",
-    "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a 
-story where realities are just another story.":"Un voyageur. Un écrivain. Un gardien. Un homme aux multiples 
-univers. Entrez dans le monde de Hidden Typewriter et découvrez une histoire où les réalités ne sont qu'une autre 
-histoire.",
-    "The first issue preview is presented here. More comic content will be added soon.":"Un aperçu du premier 
-numéro est présenté ici. D'autres contenus seront bientôt ajoutés.",
+    "WATCH THE SERIES":"REGARDER LA SÉRIE","Episodes and secure streaming access are coming soon.":"Les épisodes et 
+l'accès sécurisé au streaming seront bientôt disponibles.",
+    "HIDDEN TYPEWRITER COMICS":"LES COMICS HIDDEN TYPEWRITER","Stories beyond the page.":"Des histoires au-delà des 
+pages.",
+    "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":"Découvrez 
+l'univers de bande dessinée de Hidden Typewriter. Chaque numéro ouvre une nouvelle porte vers une autre histoire.",
+
+
+    "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story 
+where realities are just another story.":"Un voyageur. Un écrivain. Un gardien. Un homme aux multiples univers. Entrez 
+dans le monde de Hidden Typewriter et découvrez une histoire où les réalités ne sont qu'une autre histoire.",
+    "The first issue preview is presented here. More comic content will be added soon.":"Un aperçu du premier numéro 
+est présenté ici. D'autres contenus seront bientôt ajoutés.",
     "OFFICIAL MUSIC":"MUSIQUE OFFICIELLE","Music & Soundtracks":"Musique et bandes originales",
-    "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":
-"Découvrez la musique de Hidden Typewriter. Écoutez nos sorties sur vos plateformes de streaming préférées.", 
+    "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":"Découvrez 
+la musique de Hidden Typewriter. Écoutez nos sorties sur vos plateformes de streaming préférées.",
     "Listen to AMAMI on your favourite music platform.":"Écoutez AMAMI sur votre plateforme musicale préférée.",
-    "Listen to VITA DA CLONE on your favourite music platform.":"Écoutez VITA DA CLONE sur votre plateforme 
-musicale préférée.",
+    "Listen to VITA DA CLONE on your favourite music platform.":"Écoutez VITA DA CLONE sur votre plateforme musicale 
+préférée.",
     "FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM":"SUIVEZ HIDDEN TYPEWRITER SUR INSTAGRAM" 
   },
+
   es:{
-
-
     "Home":"Inicio","Series":"Series","Comics":"Cómics","Music":"Música",
     "INDEPENDENT CINEMATIC STORIES":"HISTORIAS CINEMATOGRÁFICAS INDEPENDIENTES",
     "Discover original worlds, unforgettable characters and stories created beyond imagination.":"Descubre mundos 
@@ -1465,25 +1454,23 @@ cinematic experiences. Our journey begins with one original action series.":"Hid
 creativa independiente dedicada a historias originales, personajes únicos y experiencias cinematográficas. Nuestro 
 viaje comienza con una serie de acción original.",
     "FEATURED ORIGINAL":"PRODUCCIÓN ORIGINAL DESTACADA","Discover the series":"Descubre la serie",
-    "An original action universe. Discover the characters, the story and a world created entirely from an 
-independent imagination.":"Un universo de acción original. Descubre los personajes, la historia y un mundo creado 
-desde una imaginación independiente.",
+    "An original action universe. Discover the characters, the story and a world created entirely from an independent 
+imagination.":"Un universo de acción original. Descubre los personajes, la historia y un mundo creado desde una 
+imaginación independiente.",
     "15 MIN APPROX. · ENGLISH SUBTITLES":"15 MIN APROX. · SUBTÍTULOS EN INGLÉS",
     "WATCH THE SERIES":"VER LA SERIE","Episodes and secure streaming access are coming soon.":"Los episodios y el 
 acceso seguro al streaming estarán disponibles próximamente.",
-    "HIDDEN TYPEWRITER COMICS":"CÓMICS HIDDEN TYPEWRITER","Stories beyond the page.":"Historias más allá de la 
-página.",
-    "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":
-"Descubre el universo de cómics de Hidden Typewriter. Cada número abre una nueva puerta a otra historia.",
-    "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a 
-story where realities are just another story.":"Un viajero. Un escritor. Un guardián. Un hombre de muchos mundos. 
-Entra en el universo de Hidden Typewriter y descubre una historia donde las realidades son otra historia.",
-    "The first issue preview is presented here. More comic content will be added soon.":"Aquí se presenta un 
-adelanto del primer número. Pronto habrá más contenido de cómic.",
+    "HIDDEN TYPEWRITER COMICS":"CÓMICS HIDDEN TYPEWRITER","Stories beyond the page.":"Historias más allá de la página.",
+    "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":"Descubre 
+el universo de cómics de Hidden Typewriter. Cada número abre una nueva puerta a otra historia.",
+    "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story 
+where realities are just another story.":"Un viajero. Un escritor. Un guardián. Un hombre de muchos mundos. Entra en el 
+universo de Hidden Typewriter y descubre una historia donde las realidades son otra historia.",
+    "The first issue preview is presented here. More comic content will be added soon.":"Aquí se presenta un adelanto 
+del primer número. Pronto habrá más contenido de cómic.",
     "OFFICIAL MUSIC":"MÚSICA OFICIAL","Music & Soundtracks":"Música y bandas sonoras",
-    "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":
-"Descubre la música de Hidden Typewriter. Escucha nuestros lanzamientos en tus plataformas de streaming favoritas. 
-",
+    "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":"Descubre 
+la música de Hidden Typewriter. Escucha nuestros lanzamientos en tus plataformas de streaming favoritas.",
     "Listen to AMAMI on your favourite music platform.":"Escucha AMAMI en tu plataforma musical favorita.", 
     "Listen to VITA DA CLONE on your favourite music platform.":"Escucha VITA DA CLONE en tu plataforma musical 
 favorita.",
@@ -1493,36 +1480,32 @@ favorita.",
   de:{
     "Home":"Startseite","Series":"Serien","Comics":"Comics","Music":"Musik",
     "INDEPENDENT CINEMATIC STORIES":"UNABHÄNGIGE FILMISCHE GESCHICHTEN",
-    "Discover original worlds, unforgettable characters and stories created beyond imagination.":"Entdecke 
-originelle Welten, unvergessliche Figuren und Geschichten jenseits der Vorstellungskraft.",
+    "Discover original worlds, unforgettable characters and stories created beyond imagination.":"Entdecke originelle 
+Welten, unvergessliche Figuren und Geschichten jenseits der Vorstellungskraft.", 
     "DISCOVER OUR SERIES":"UNSERE SERIEN ENTDECKEN","OUR STORY":"UNSERE GESCHICHTE",
     "OUR VISION":"UNSERE VISION","Stories without limits.":"Geschichten ohne Grenzen.",
     "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and 
-cinematic experiences. Our journey begins with one original action series.":"Hidden Typewriter ist eine 
-unabhängige Kreativplattform für originelle Geschichten, einzigartige Figuren und filmische Erlebnisse. Unsere 
-Reise beginnt mit einer eigenen Actionserie.",
+cinematic experiences. Our journey begins with one original action series.":"Hidden Typewriter ist eine unabhängige 
+Kreativplattform für originelle Geschichten, einzigartige Figuren und filmische Erlebnisse. Unsere Reise beginnt mit 
+einer eigenen Actionserie.",
     "FEATURED ORIGINAL":"AUSGEWÄHLTES ORIGINAL","Discover the series":"Entdecke die Serie",
-    "An original action universe. Discover the characters, the story and a world created entirely from an 
-independent imagination.":"Ein originelles Action-Universum. Entdecke die Figuren, die Geschichte und eine Welt 
-aus unabhängiger Vorstellungskraft.",
+    "An original action universe. Discover the characters, the story and a world created entirely from an independent 
+imagination.":"Ein originelles Action-Universum. Entdecke die Figuren, die Geschichte und eine Welt aus unabhängiger 
+Vorstellungskraft.",
     "15 MIN APPROX. · ENGLISH SUBTITLES":"CA. 15 MIN. · ENGLISCHE UNTERTITEL",
-    "WATCH THE SERIES":"SERIE ANSEHEN","Episodes and secure streaming access are coming soon.":"Episoden und 
-sicherer Streaming-Zugang sind in Kürze verfügbar.",
-    "HIDDEN TYPEWRITER COMICS":"HIDDEN TYPEWRITER COMICS","Stories beyond the page.":"Geschichten jenseits der 
-Seite.",
-    "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":
-"Entdecke das Comic-Universum von Hidden Typewriter. Jede Ausgabe öffnet eine neue Tür zu einer weiteren 
-Geschichte.",
-    "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a 
-story where realities are just another story.":"Ein Reisender. Ein Schriftsteller. Ein Wächter. Ein Mann aus 
-vielen Welten. Betritt die Welt von Hidden Typewriter und entdecke eine Geschichte, in der Realitäten selbst 
-Geschichten sind.",
-    "The first issue preview is presented here. More comic content will be added soon.":"Hier wird eine Vorschau 
-der ersten Ausgabe gezeigt. Weitere Comic-Inhalte folgen bald.",
+    "WATCH THE SERIES":"SERIE ANSEHEN","Episodes and secure streaming access are coming soon.":"Episoden und sicherer 
+Streaming-Zugang sind in Kürze verfügbar.",
+    "HIDDEN TYPEWRITER COMICS":"HIDDEN TYPEWRITER COMICS","Stories beyond the page.":"Geschichten jenseits der Seite.",
+    "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":"Entdecke 
+das Comic-Universum von Hidden Typewriter. Jede Ausgabe öffnet eine neue Tür zu einer weiteren Geschichte.",
+    "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story 
+where realities are just another story.":"Ein Reisender. Ein Schriftsteller. Ein Wächter. Ein Mann aus vielen Welten. 
+Betritt die Welt von Hidden Typewriter und entdecke eine Geschichte, in der Realitäten selbst Geschichten sind.",
+    "The first issue preview is presented here. More comic content will be added soon.":"Hier wird eine Vorschau der 
+ersten Ausgabe gezeigt. Weitere Comic-Inhalte folgen bald.",
     "OFFICIAL MUSIC":"OFFIZIELLE MUSIK","Music & Soundtracks":"Musik und Soundtracks",
-    "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":
-"Entdecke die Musik von Hidden Typewriter. Höre unsere Veröffentlichungen auf deinen bevorzugten Streaming-
-Plattformen.",
+    "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":"Entdecke 
+die Musik von Hidden Typewriter. Höre unsere Veröffentlichungen auf deinen bevorzugten Streaming-Plattformen.",
     "Listen to AMAMI on your favourite music platform.":"Höre AMAMI auf deiner bevorzugten Musikplattform.", 
     "Listen to VITA DA CLONE on your favourite music platform.":"Höre VITA DA CLONE auf deiner bevorzugten 
 Musikplattform.",
@@ -1540,24 +1523,22 @@ Musikplattform.",
 cinematic experiences. Our journey begins with one original action series.":"Hidden 
 Typewriternnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
     "FEATURED ORIGINAL":"nnnnnnnnnn","Discover the series":"nnnnnnnnn",
-    "An original action universe. Discover the characters, the story and a world created entirely from an 
-independent imagination.":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+    "An original action universe. Discover the characters, the story and a world created entirely from an independent 
+imagination.":"nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
     "15 MIN APPROX. · ENGLISH SUBTITLES":"n15n · nnnn",
-    "WATCH THE SERIES":"nnnnnnn","Episodes and secure streaming access are coming soon.":
-"nnnnnnnnnnnnnnnnnnnnnnnnnn",
+    "WATCH THE SERIES":"nnnnnnn","Episodes and secure streaming access are coming soon.":"nnnnnnnnnnnnnnnnnnnnnnnnnn",
     "HIDDEN TYPEWRITER COMICS":"HIDDEN TYPEWRITER nnnn","Stories beyond the page.":"nnnnnnnnnn",
-    "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.": 
-"Hidden Typewriternnnnnnnnnnnnnnnnnnnnnnnnnnn",
-    "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a 
-story where realities are just another story.":"nnnnnnnnnnnnnnnnnnnnnHidden 
-Typewriternnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+    "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":"Hidden 
+Typewriternnnnnnnnnnnnnnnnnnnnnnnnnnn",
+    "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story 
+where realities are just another story.":"nnnnnnnnnnnnnnnnnnnnnHidden Typewriternnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
     "The first issue preview is presented here. More comic content will be added soon.": 
 "n1nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
     "OFFICIAL MUSIC":"nnnn","Music & Soundtracks":"nnnnnnnnnnn",
-    "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.": 
-"Hidden Typewriternnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+    "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":"Hidden 
 
 
+Typewriternnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
     "Listen to AMAMI on your favourite music platform.":"nnnnnnnnnnnnnAMAMInnnnnnnnn",
     "Listen to VITA DA CLONE on your favourite music platform.":"nnnnnnnnnnnnnVITA DA CLONEnnnnnnnnn", 
     "FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM":"InstagramnHIDDEN TYPEWRITERnnnnn"
@@ -1569,14 +1550,24 @@ function changeLanguage(language){
   document.documentElement.lang=language;
 
   document.querySelectorAll("[data-en]").forEach(element=>{
-    const englishText=element.getAttribute("data-en");
+    const englishText=element.getAttribute("data-en"); 
+    let translatedText=englishText;
 
     if(language==="it"){ 
-      element.textContent=element.getAttribute("data-it")||englishText;
+      translatedText=element.getAttribute("data-it")||englishText;
     }else if(language==="en"){ 
-      element.textContent=englishText;
+      translatedText=englishText;
     }else{
-      element.textContent=(translations[language]&&translations[language][englishText])||englishText; 
+      translatedText=(translations[language]&&translations[language][englishText])||englishText; 
+    }
+
+    // Change only the text of the element, preserving any nested icons/markup.
+    const textNode=Array.from(element.childNodes).find(node=>node.nodeType===Node.TEXT_NODE && node.textContent.trim().
+length); 
+    if(textNode){
+      textNode.textContent=translatedText; 
+    }else{
+      element.textContent=translatedText; 
     }
   });
 
@@ -1604,8 +1595,27 @@ const seekBar=document.getElementById("seekBar");
 const volumeBar=document.getElementById("volumeBar");
 const currentTimeDisplay=document.getElementById("currentTime"); 
 const durationDisplay=document.getElementById("duration");
-const playerStatus=document.getElementById("playerStatus"); 
+const playerStatus=document.getElementById("playerStatus");
 const trackError=document.getElementById("trackError");
+
+const playerLabels={
+  en:{play:"Play",pause:"Pause",ready:"READY TO PLAY",playing:"NOW PLAYING",paused:"PAUSED",finished:"TRACK FINISHED",
+error:"AUDIO UNAVAILABLE"},
+  fr:{play:"Lire",pause:"Pause",ready:"PRÊT À LIRE",playing:"EN COURS",paused:"EN PAUSE",finished:"PISTE TERMINÉE",
+error:"AUDIO INDISPONIBLE"},
+  es:{play:"Reproducir",pause:"Pausa",ready:"LISTO PARA REPRODUCIR",playing:"REPRODUCIENDO",paused:"EN PAUSA",finished:
+"PISTA TERMINADA",error:"AUDIO NO DISPONIBLE"}, 
+  de:{play:"Abspielen",pause:"Pause",ready:"BEREIT",playing:"WIEDERGABE",paused:"PAUSIERT",finished:"TITEL BEENDET",
+error:"AUDIO NICHT VERFÜGBAR"}, 
+  ja:{play:"nn",pause:"nnnn",ready:"nnnnnn",playing:"nnn",paused:"nnnnn",finished:"nnnn",error:"nnnnnnnnnn"},
+  it:{play:"Riproduci",pause:"Pausa",ready:"PRONTO PER LA RIPRODUZIONE",playing:"IN RIPRODUZIONE",paused:"IN PAUSA", 
+finished:"BRANO TERMINATO",error:"AUDIO NON DISPONIBILE"}
+};
+function setPlayerText(key){
+  const labels=playerLabels[currentLanguage]||playerLabels.en; 
+  playerStatus.textContent=labels[key];
+  if(key==="play"||key==="pause") playButton.setAttribute("aria-label",labels[key]);
+}
 
 function formatTime(seconds){ 
   if(!Number.isFinite(seconds)) return "00:00";
@@ -1621,8 +1631,8 @@ playButton.addEventListener("click",async()=>{
     try{
       await audio.play(); 
       trackError.style.display="none";
-    }catch(error){
-      playerStatus.textContent="AUDIO UNAVAILABLE";
+    }catch(error){ 
+      setPlayerText("error");
       trackError.style.display="block"; 
     }
   }else{ 
@@ -1632,16 +1642,17 @@ playButton.addEventListener("click",async()=>{
 
 audio.addEventListener("play",()=>{
   playButton.textContent="n";
-  playButton.setAttribute("aria-label","Pause"); 
-  playerStatus.textContent="NOW PLAYING";
-});
-
+  setPlayerText("pause"); 
+  setPlayerText("playing");
+}); 
 audio.addEventListener("pause",()=>{
+
+
   playButton.textContent="n";
-  playButton.setAttribute("aria-label","Play");
+  setPlayerText("play");
 
   if(!audio.ended){ 
-    playerStatus.textContent="PAUSED";
+    setPlayerText("paused");
   } 
 });
 
@@ -1659,10 +1670,8 @@ audio.addEventListener("timeupdate",()=>{
 
 seekBar.addEventListener("input",()=>{ 
   if(Number.isFinite(audio.duration)&&audio.duration>0){
-    audio.currentTime=(seekBar.value/100)*audio.duration;
-
-
-  } 
+    audio.currentTime=(seekBar.value/100)*audio.duration; 
+  }
 });
 
 volumeBar.addEventListener("input",()=>{
@@ -1671,18 +1680,19 @@ volumeBar.addEventListener("input",()=>{
 
 audio.addEventListener("ended",()=>{
   playButton.textContent="n";
-  playButton.setAttribute("aria-label","Play"); 
-  playerStatus.textContent="TRACK FINISHED"; 
+  setPlayerText("play"); 
+  setPlayerText("finished"); 
   seekBar.value=0;
 });
 
-audio.addEventListener("error",()=>{ 
-  playerStatus.textContent="AUDIO UNAVAILABLE";
-  trackError.style.display="block"; 
+audio.addEventListener("error",()=>{
+  setPlayerText("error"); 
+  trackError.style.display="block";
 });
 
 audio.volume=0.8; 
 changeLanguage("en"); 
+setPlayerText("ready"); 
 </script>
 
 </body> 
