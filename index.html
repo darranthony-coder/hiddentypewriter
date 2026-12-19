@@ -463,8 +463,21 @@ h2{
   object-fit:contain; 
   object-position:center;
 }
-.details h3{ 
-  font-size:30px;
+/* YUIITSU LOGO: red glow that breathes slowly */ 
+.yuitsu-logo-wrap{position:relative;isolation:isolate} 
+.yuitsu-logo-wrap::before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:0;
+  background:url("a_clean_graphic_png_logo_on_a_transparent_checkerb.png") center/contain no-repeat; 
+  filter:blur(20px) saturate(1.5) brightness(1.4);
+  animation:logoGlow 3.2s ease-in-out infinite alternate;
+}
+.yuitsu-logo{filter:drop-shadow(0 0 5px rgba(255,20,20,.75)) drop-shadow(0 0 16px rgba(255,0,0,.45))} 
+@keyframes logoGlow{from{opacity:.4}to{opacity:1}}
+.details h3{
+  font-size:30px; 
   letter-spacing:3px;
 
   margin-bottom:14px;
@@ -485,6 +498,8 @@ h2{
   font-size:12px; 
   margin-top:15px; 
   line-height:1.6;
+
+
 }
 /* YUIITSU EPISODE PLAYER + UPCOMING EPISODES */ 
 .yuitsu-player{
@@ -497,10 +512,8 @@ h2{
   border:1px solid #343434; 
   border-radius:6px;
 }
-.yuitsu-player iframe{
-
-
-  position:absolute; 
+.yuitsu-player iframe{ 
+  position:absolute;
   inset:0; 
   width:100%; 
   height:100%; 
@@ -547,7 +560,9 @@ h2{
   padding:28px;
   background:#141414;
 
-  border:1px solid #303030; 
+  border:1px solid #303030;
+
+
   border-radius:8px;
 }
 .comic-cover-wrap{
@@ -561,8 +576,6 @@ h2{
 }
 .comic-cover{ 
   display:block;
-
-
   width:100%; 
   max-width:440px; 
   height:auto; 
@@ -610,8 +623,10 @@ h2{
   gap:25px;
   margin-top:30px;
 }
-.music-card{ 
-  background:#171717;
+.music-card{
+
+
+  background:#171717; 
   border:1px solid #303030; 
   border-radius:8px; 
   padding:25px; 
@@ -624,8 +639,6 @@ h2{
     aspect-ratio:1/1; 
     object-fit:cover; 
     border-radius:5px;
-
-
     margin:0 auto 24px;
     box-shadow:0 8px 25px rgba(0,0,0,.4);
 }
@@ -672,22 +685,22 @@ h2{
   gap:11px;
 }
 .platform-link{ 
-  display:flex; 
+  display:flex;
+
+
   align-items:center;
-  justify-content:center; 
-  min-height:52px; 
-  padding:12px 8px; 
-  background:#1d1d1d; 
+  justify-content:center;
+  min-height:52px;
+  padding:12px 8px;
+  background:#1d1d1d;
   border:1px solid #393939; 
-  border-radius:5px; 
-  color:white; 
-  text-decoration:none; 
-  font-size:11px; 
-  font-weight:bold; 
-  letter-spacing:.5px; 
+  border-radius:5px;
+  color:white;
+  text-decoration:none;
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:.5px;
   text-align:center;
-
-
   transition:background .2s,border-color .2s;
 }
 .platform-link:hover{ 
@@ -734,7 +747,9 @@ footer strong{
     }
     nav{gap:10px} 
     .header-top{flex-wrap:wrap}
-  .logo{margin-right:auto} 
+  .logo{margin-right:auto}
+
+
   nav{display:contents} 
   .menu-toggle{display:block} 
   .header-platforms a{white-space:nowrap} 
@@ -748,8 +763,6 @@ footer strong{
     border-top:1px solid #252525;
   }
     .lang{
-
-
       padding:9px 10px;
       font-size:11px;
     } 
@@ -795,8 +808,10 @@ footer strong{
       width:100%;
       max-width:100%;
       flex:none;
-      aspect-ratio:16/9;
+      aspect-ratio:16/9; 
     }
+
+
     .featured-track{padding:48px 7%} 
     .player-card{
       grid-template-columns:1fr; 
@@ -809,9 +824,7 @@ footer strong{
       margin:auto;
     }
     .track-info h2{font-size:30px} 
-    .player-controls{gap:13px}
-
-
+    .player-controls{gap:13px} 
     .volume-control input{width:65px} 
     .section{padding:55px 7%} 
     .series-card{grid-template-columns:1fr}
@@ -859,7 +872,9 @@ footer strong{
 .newsletter-form input[type=email]{flex:1 1 260px;min-width:0;padding:15px 16px;background:#090909;color:#fff;border:1px solid #444;border-radius:4px} 
 .newsletter-form button{padding:15px 24px;
   background:#bd2935; 
-  border:1px solid #bd2935; 
+  border:1px solid #bd2935;
+
+
   border-radius:4px; 
   color:#fff; 
   font-weight:bold; 
@@ -873,10 +888,8 @@ footer strong{
 @media(max-width:350px){.logo{font-size:13px;letter-spacing:.5px}.lang{padding:9px 6px}}
 .intro + .intro{margin-top:16px}
 .intro-call{color:#fff;font-size:18px;font-weight:bold}
-
-
 /* EPISODE PLAYER START IMAGE, STORY */
-.details .story-hook{color:#fff;font-size:20px;font-weight:bold;line-height:1.4} 
+.details .story-hook{color:#fff;font-size:20px;font-weight:bold;line-height:1.4}
 .player-start{
   position:absolute; 
   inset:0; 
@@ -914,13 +927,37 @@ footer strong{
 .player-text{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap} 
 .episode-list{grid-template-columns:repeat(4,minmax(0,1fr))}
 .episode-date{color:#fff;font-size:12px} 
-@media(max-width:700px){.episode-list{grid-template-columns:repeat(2,minmax(0,1fr))}.episode-date{font-size:11px}} 
+@media(max-width:700px){.episode-list{grid-template-columns:repeat(2,minmax(0,1fr))}.episode-date{font-size:11px}}
 /* EPISODE SHARING, NEWSLETTER LINKS, PRIVACY */
-html{scroll-behavior:smooth}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html{scroll-behavior:smooth} 
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.yuitsu-logo-wrap::before{animation:none;opacity:.8}}
+/* CHARACTERS: all the portraits are in one image (5 columns, 2 rows) */ 
+.characters-section{padding-left:6%;padding-right:6%;border-top:1px solid #222}
+nav a[hidden],.characters-section[hidden]{display:none!important} 
+.character-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:32px} 
+.character-card{background:#141414;border:1px solid #292929;border-radius:7px;overflow:hidden;transition:border-color .3s,box-shadow .3s}
+
+
+.character-card:hover{border-color:#d64b55;box-shadow:0 0 24px rgba(214,40,50,.3)} 
+.character-photo{aspect-ratio:2/3;background:#ededf0 var(--characters-image,none) 0 0/500% 200% no-repeat} 
+.character-text{padding:17px 16px 20px}
+.character-text h3{font-size:19px;letter-spacing:1.5px;line-height:1.25} 
+.character-jp{display:block;color:#d64b55;font-size:13px;letter-spacing:2px;margin:5px 0 12px} 
+.character-line{font-weight:bold;font-size:14px;line-height:1.45;margin-bottom:8px}
+.character-text p:last-child{color:#aaa;font-size:13px;line-height:1.6}
+@media(max-width:1000px){
+  .character-grid{grid-template-columns:none; 
+  grid-auto-flow:column; 
+  grid-auto-columns:min(74%,290px); 
+  overflow-x:auto;
+  scroll-snap-type:x proximity; 
+  padding-bottom:14px; 
+  scrollbar-color:#bd2935 #1a1a1a} 
+  .character-card{scroll-snap-align:start}
+}
 #episode{scroll-margin-top:20px} 
 .share-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px} 
-.share-label{color:#999;font-size:11px;font-weight:bold;letter-spacing:1.5px;margin-right:4px}
+.share-label{color:#999;font-size:11px;font-weight:bold;letter-spacing:1.5px;margin-right:4px} 
 .share-row a,.share-row button{
   padding:10px 13px;
   background:#1d1d1d;
@@ -935,9 +972,7 @@ html{scroll-behavior:smooth}
 .notify-link{
   display:block; 
   margin-top:14px; 
-  padding:15px 18px;
-
-
+  padding:15px 18px; 
   background:#bd2935; 
   color:#fff; 
   border-radius:5px; 
@@ -963,7 +998,9 @@ footer a{color:#aaa}
   border:1px solid #444; 
   border-radius:9px;
 }
-.privacy-dialog::backdrop{background:rgba(0,0,0,.75)} 
+.privacy-dialog::backdrop{background:rgba(0,0,0,.75)}
+
+
 .privacy-dialog h2{color:#fff;font-size:24px}
 .privacy-dialog p{font-size:14px;line-height:1.7;margin-bottom:14px} 
 .privacy-dialog a{color:#fff}
@@ -976,6 +1013,7 @@ footer a{color:#aaa}
   <nav id="mainNav">
     <a href="#home" data-en="Home" data-it="Home">Home</a>
     <a href="#series" data-en="Series" data-it="Serie">Series</a>
+    <a href="#characters" id="charactersLink" data-en="Characters" hidden>Characters</a>
     <a href="#comics" data-en="Comics" data-it="Fumetti">Comics</a>
     <a href="#music" data-en="Music" data-it="Musica">Music</a>
     <a href="#newsletter" data-en="Newsletter">Newsletter</a>
@@ -998,8 +1036,6 @@ footer a{color:#aaa}
     <span class="mini-icon deezer-icon">D</span> DEEZER
   </a>
   <a href="https://music.apple.com/lu/artist/hidden-typewriter/1857746781?l=fr-FR" target="_blank" rel="noopener noreferrer">
-
-
     <span class="mini-icon apple-icon">A</span> APPLE MUSIC
   </a>
   <a href="https://tidal.com/album/524153768/u" target="_blank" rel="noopener noreferrer">
@@ -1024,7 +1060,9 @@ footer a{color:#aaa}
     </div>
     <h1>HIDDEN<br><span>TYPEWRITER</span></h1> 
     <p
-      data-en="Discover original worlds, unforgettable characters and stories created beyond imagination." 
+      data-en="Discover original worlds, unforgettable characters and stories created beyond imagination."
+
+
       data-it="Scopri mondi originali, personaggi indimenticabili e storie nate oltre ogni immaginazione."> 
       Discover original worlds, unforgettable characters and stories created beyond imagination.
     </p>
@@ -1061,8 +1099,6 @@ footer a{color:#aaa}
 <section class="featured-track">
 <div class="track-label" data-en="YUIITSU · OFFICIAL SOUNDTRACK">YUIITSU · OFFICIAL SOUNDTRACK</div> 
 <div class="player-card">
-
-
   <div class="track-cover-wrap">
     <img class="track-cover" 
       src="AME%20NO%20YAIBA.png"
@@ -1087,9 +1123,11 @@ footer a{color:#aaa}
 <section class="section" id="about"> 
 <div class="section-label"
   data-en="OUR VISION" 
-  data-it="LA NOSTRA VISIONE"> 
-  OUR VISION
-</div> 
+  data-it="LA NOSTRA VISIONE">
+
+
+  OUR VISION 
+</div>
 <h2
   data-en="Stories without limits" 
   data-it="Storie senza limiti"> 
@@ -1100,6 +1138,7 @@ footer a{color:#aaa}
   Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences.
 </p>
 <p class="intro"
+
         data-en="At its heart lies the phenomenal story of the Hidden Typewriter Universe. Hidden, Daria and Nayami form a trio with Italian and Japanese roots, at the centre of captivating stories driven by music and cinematic production."> 
   At its heart lies the phenomenal story of the Hidden Typewriter Universe. Hidden, Daria and Nayami form a trio with Italian and Japanese roots, at the centre of captivating stories driven by music and cinematic production.
 </p>
@@ -1123,10 +1162,7 @@ footer a{color:#aaa}
   data-en="Discover the series" 
   data-it="Scopri la serie"> 
   Discover the series
-
-
 </h2>
-
 <div class="series-card">
   <div class="poster">
     <img 
@@ -1150,13 +1186,14 @@ footer a{color:#aaa}
     <div class="meta" data-en="16 MIN · JAPANESE AUDIO · SUBTITLES IN 6 LANGUAGES">16 MIN · JAPANESE AUDIO · SUBTITLES IN 6 LANGUAGES</div> 
     <div class="meta" data-en="EPISODE I · FULL EPISODE">EPISODE I · FULL EPISODE</div>
     <div class="yuitsu-player" id="episode" aria-label="YUIITSU Episode I video player">
+
+
       <button type="button" class="player-start" id="playEpisode">
         <img id="playerImage" src="https://i.ytimg.com/vi/P6cd-BklPjM/maxresdefault.jpg" alt="" width="1280" height="720">
         <span class="player-icon" aria-hidden="true"></span>
         <span class="player-text" data-en="PLAY EPISODE I">PLAY EPISODE I</span>
       </button>
     </div>
-
     <div class="share-row">
       <span class="share-label" data-en="SHARE">SHARE</span>
       <a id="shareWhatsapp" href="#episode" target="_blank" rel="noopener noreferrer">WhatsApp</a> 
@@ -1184,10 +1221,112 @@ footer a{color:#aaa}
         <div class="episode-status" data-en="COMING SOON">COMING SOON</div> 
       </div>
     </div>
-  </div> 
+  </div>
 </div>
+</section>
+<!-- CHARACTERS (appears on its own once the portraits image is in the repository) --> 
+<section class="section characters-section" id="characters" hidden>
+<div class="section-label" data-en="CHARACTERS">CHARACTERS</div>
+<h2 data-en="Everyone has something to lose.">Everyone has something to lose.</h2> 
+<div class="character-grid" tabindex="0" role="group" aria-label="YUIITSU characters">
+  <article class="character-card">
+    <div class="character-photo" role="img" aria-label="Yurika" style="background-position:0% 0%"></div>
+    <div class="character-text">
+      <h3>YURIKA</h3>
+      <span class="character-jp" lang="ja">ユリカ</span>
+      <p class="character-line" data-en="She left that world behind. It never left her.">She left that world behind. It never left her.</p> 
+      <p
+        data-en="Daughter of a clan leader and a flawless fighter. Then the man she loves disappeared.">Daughter of a clan leader and a flawless fighter. Then the man she loves disappeared.</p> 
+    </div>
+  </article>
+  <article class="character-card">
+    <div class="character-photo" role="img" aria-label="Kenji Yamazaki" style="background-position:25% 0%"></div> 
+    <div class="character-text">
+      <h3>KENJI YAMAZAKI</h3>
+      <span class="character-jp" lang="ja">ヤマザキ・ケンジ</span>
+      <p class="character-line" data-en="His power is fading.">His power is fading.</p> 
+      <p
+        data-en="Yurika's father, head of the Golden Dragon clan. He needs the daughter he lost.">Yurika's father, head of the Golden Dragon clan. He needs the daughter he lost.</p> 
+    </div>
 
 
+  </article>
+  <article class="character-card">
+    <div class="character-photo" role="img" aria-label="Kazuyo Matsuda" style="background-position:50% 0%"></div> 
+    <div class="character-text">
+      <h3>KAZUYO MATSUDA</h3>
+      <span class="character-jp" lang="ja">松田 和代</span>
+      <p class="character-line" data-en="She says little, and sees everything.">She says little, and sees everything.</p> 
+      <p data-en="Kenji's right hand, and a former spy.">Kenji's right hand, and a former spy.</p>
+    </div>
+  </article>
+  <article class="character-card">
+    <div class="character-photo" role="img" aria-label="Raiken" style="background-position:75% 0%"></div> 
+    <div class="character-text">
+      <h3>RAIKEN</h3>
+      <span class="character-jp" lang="ja">雷剣</span>
+      <p class="character-line" data-en="Cold as her blade. She never smiles.">Cold as her blade. She never smiles.</p> 
+      <p
+        data-en="A master of the katana. Only one woman dares to call herself her rival: Kazuhime.">A master of the katana. Only one woman dares to call herself her rival: Kazuhime.</p> 
+    </div>
+  </article>
+  <article class="character-card">
+    <div class="character-photo" role="img" aria-label="Kazuhime" style="background-position:100% 0%"></div> 
+    <div class="character-text">
+      <h3>KAZUHIME</h3>
+      <span class="character-jp" lang="ja">和姫</span>
+      <p class="character-line" data-en="Arrogance is her first weapon.">Arrogance is her first weapon.</p>
+      <p data-en="The katana is her second. One name still stands in her way: Raiken.">The katana is her second. One name still stands in her way: Raiken.</p>
+    </div>
+  </article>
+  <article class="character-card">
+    <div class="character-photo" role="img" aria-label="Makoto Kirisaki" style="background-position:0% 100%"></div> 
+    <div class="character-text">
+      <h3>MAKOTO KIRISAKI</h3>
+      <span class="character-jp" lang="ja">キリサキ・マコト</span>
+      <p class="character-line" data-en="He never raises his voice. He never has to.">He never raises his voice. He never has to.</p> 
+      <p data-en="Head of his clan, and the father of Ryūzan.">Head of his clan, and the father of Ryūzan.</p>
+    </div>
+  </article>
+  <article class="character-card">
+    <div class="character-photo" role="img" aria-label="Ryūzan" style="background-position:25% 100%"></div> 
+    <div class="character-text">
+      <h3>RYŪZAN</h3>
+      <span class="character-jp" lang="ja">龍山</span>
+      <p class="character-line" data-en="He laughs. Everyone else looks down.">He laughs. Everyone else looks down.</p>
+      <p data-en="The son of Makoto Kirisaki. Spoiled, unpredictable, untouchable.">The son of Makoto Kirisaki. Spoiled, unpredictable, untouchable.</p>
+    </div>
+  </article>
+  <article class="character-card">
+    <div class="character-photo" role="img" aria-label="Seiran" style="background-position:50% 100%"></div> 
+    <div class="character-text">
+      <h3>SEIRAN</h3>
+      <span class="character-jp" lang="ja">晴嵐</span>
+      <p class="character-line" data-en="To reach Ryūzan, you go through her.">To reach Ryūzan, you go through her.</p> 
+      <p data-en="His bodyguard. She is never far behind him.">His bodyguard. She is never far behind him.</p>
+    </div>
+  </article>
+  <article class="character-card">
+    <div class="character-photo" role="img" aria-label="Kazehiro" style="background-position:75% 100%"></div> 
+    <div class="character-text">
+      <h3>KAZEHIRO</h3>
+      <span class="character-jp" lang="ja">風広</span>
+
+
+      <p class="character-line" data-en="Power taught him patience.">Power taught him patience.</p>
+      <p data-en="A clan leader, and the owner of the Yozakura.">A clan leader, and the owner of the Yozakura.</p>
+    </div>
+  </article>
+  <article class="character-card">
+    <div class="character-photo" role="img" aria-label="Kurohana" style="background-position:100% 100%"></div> 
+    <div class="character-text">
+      <h3>KUROHANA</h3>
+      <span class="character-jp" lang="ja">黒花</span>
+      <p class="character-line" data-en="Her name means black flower. She wears only white.">Her name means black flower. She wears only white.</p> 
+      <p data-en="Kazehiro's wife.">Kazehiro's wife.</p>
+    </div>
+  </article>
+</div>
 </section>
 <!-- COMICS -->
 <section class="section comics-section" id="comics"> 
@@ -1208,6 +1347,7 @@ footer a{color:#aaa}
 </p>
 <div class="comics-card">
   <div class="comic-cover-wrap">
+
     <img 
       class="comic-cover"
       src="Cover%20Hidden%20comic.png"
@@ -1217,7 +1357,6 @@ footer a{color:#aaa}
     <div class="comic-label" data-en="FIRST ISSUE · VOL. 1">FIRST ISSUE · VOL. 1</div> 
     <h3>HIDDEN TYPEWRITER — ISSUE #1</h3>
     <p
-
         data-en="A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story."
         data-it="Un viaggiatore. Uno scrittore. Un guardiano. Un uomo di molti mondi. Entra nell'universo di Hidden Typewriter e scopri una storia in cui le realtà sono solo un'altra storia."> 
       A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story.
@@ -1230,9 +1369,11 @@ footer a{color:#aaa}
       data-it="L'anteprima del primo numero è presentata qui. Altri contenuti a fumetti saranno aggiunti prossimamente."> 
       The first issue preview is presented here. More comic content will be added soon.
     </div>
-  </div>
-</div>
+  </div> 
+</div> 
 </section>
+
+
 <!-- MUSIC -->
 <section class="section music-section" id="music"> 
 <div class="section-label"
@@ -1246,9 +1387,7 @@ footer a{color:#aaa}
   Music & Soundtracks
 </h2>
 <p class="music-intro"
-  data-en="Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms."
-
-
+  data-en="Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms." 
   data-it="Scopri la musica di Hidden Typewriter. Ascolta le nostre pubblicazioni sulle tue piattaforme di streaming preferite."> 
   Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.
 </p>
@@ -1295,6 +1434,8 @@ footer a{color:#aaa}
         data-it="Ascolta VITA DA CLONE sulla tua piattaforma musicale preferita."> 
         Listen to VITA DA CLONE on your favourite music platform.
       </p>
+
+
       <div class="platform-grid">
         <a class="platform-link spotify-link"
           href="https://open.spotify.com/intl-fr/album/1pKWV94CL9VXrTfSbKBtVy?si=TBCE7ItaT2iKLw7XLIAYrg" 
@@ -1309,8 +1450,6 @@ footer a{color:#aaa}
           href="https://tidal.com/album/524153768/u"
           target="_blank" rel="noopener noreferrer">TIDAL</a> 
         <a class="platform-link"
-
-
           href="https://music.amazon.com.br/albums/B0H1L4MY32" 
           target="_blank" rel="noopener noreferrer">AMAZON MUSIC</a>
         <a class="platform-link" 
@@ -1346,7 +1485,6 @@ footer a{color:#aaa}
 </a> 
 </section> 
 </main>
-
 <!-- NEWSLETTER / STAY INFORMED -->
 <section class="newsletter-section" id="newsletter">
   <div class="section-label" 
@@ -1358,6 +1496,8 @@ footer a{color:#aaa}
         data-it="RESTA CONNESSO"> 
         STAY CONNECTED</div>
   <div class="newsletter-card">
+
+
     <h2
         data-en="STAY INFORMED"
         data-fr="RESTEZ INFORMÉS" 
@@ -1372,9 +1512,7 @@ footer a{color:#aaa}
         data-es="Sé de los primeros en descubrir los nuevos episodios, cómics, música y anuncios de Hidden Typewriter." 
         data-de="Entdecke als Erste:r neue Episoden, Comics, Musik und Ankündigungen von Hidden Typewriter."
         data-ja="Hidden Typewriterの新しいエピソード、コミック、音楽、お知らせをいち早くお届けします。"
-
-
-        data-it="Scopri per primo i nuovi episodi, i fumetti, la musica e gli annunci di Hidden Typewriter."> 
+        data-it="Scopri per primo i nuovi episodi, i fumetti, la musica e gli annunci di Hidden Typewriter.">
         Be the first to discover new episodes, comics, music and announcements from Hidden Typewriter.</p>
     <form class="newsletter-form" id="newsletterForm" method="POST">
       <input type="hidden" name="locale" id="newsletterLanguage" value="en">
@@ -1407,6 +1545,7 @@ footer a{color:#aaa}
 <span data-en="Independent creative platform">Independent creative platform</span>
 <a href="#privacy" class="privacy-open" data-en="Privacy policy">Privacy policy</a>
 </footer>
+
 <dialog class="privacy-dialog" id="privacyDialog" aria-labelledby="privacyTitle">
   <h2 id="privacyTitle" data-en="Privacy policy">Privacy policy</h2>
   <div id="privacyText"></div>
@@ -1417,13 +1556,40 @@ footer a{color:#aaa}
 let currentLanguage="en"; 
 const translations={
  "fr": {
+  "CHARACTERS": "PERSONNAGES",
+  "Everyone has something to lose.": "Chacun a quelque chose à perdre.",
+
+
+  "She left that world behind. It never left her.": "Elle a quitté ce monde. Lui ne l'a jamais quittée.", 
+  "Daughter of a clan leader and a flawless fighter. Then the man she loves disappeared.":
+    "Fille d'un chef de clan et combattante hors pair. Puis l'homme qu'elle aime a disparu.", 
+  "His power is fading.": "Son pouvoir s'affaiblit.",
+  "Yurika's father, head of the Golden Dragon clan. He needs the daughter he lost.":
+    "Le père de Yurika, chef du clan du Dragon Doré. Il a besoin de la fille qu'il a perdue.",
+  "She says little, and sees everything.": "Elle parle peu et voit tout.",
+  "Kenji's right hand, and a former spy.": "Le bras droit de Kenji, et une ancienne espionne.",
+  "Cold as her blade. She never smiles.": "Froide comme sa lame. Elle ne sourit jamais.",
+  "A master of the katana. Only one woman dares to call herself her rival: Kazuhime.": "Maîtresse du katana. Une seule femme ose se dire sa rivale : Kazuhime.", 
+  "Arrogance is her first weapon.": "L'arrogance est sa première arme.",
+  "The katana is her second. One name still stands in her way: Raiken.": "Le katana est la deuxième. Un seul nom lui barre encore la route : Raiken.",
+  "He never raises his voice. He never has to.": "Il n'élève jamais la voix. Il n'en a pas besoin.",
+  "Head of his clan, and the father of Ryūzan.": "Chef de son clan, et père de Ryūzan.",
+  "He laughs. Everyone else looks down.": "Il rit. Tous les autres baissent les yeux.",
+  "The son of Makoto Kirisaki. Spoiled, unpredictable, untouchable.": "Le fils de Makoto Kirisaki. Gâté, imprévisible, intouchable.",
+  "To reach Ryūzan, you go through her.": "Pour atteindre Ryūzan, il faut passer par elle.",
+  "His bodyguard. She is never far behind him.": "Sa garde du corps. Elle n'est jamais loin derrière lui.",
+  "Power taught him patience.": "Le pouvoir lui a appris la patience.",
+  "A clan leader, and the owner of the Yozakura.": "Chef de clan et propriétaire du Yozakura.",
+  "Her name means black flower. She wears only white.": "Son nom signifie fleur noire. Elle ne porte que du blanc.",
+  "Kazehiro's wife.": "L'épouse de Kazehiro.",
+  "Characters": "Personnages",
   "Home": "Accueil",
-  "Series": "Séries", 
-  "Comics": "Comics", 
-  "Music": "Musique", 
+  "Series": "Séries",
+  "Comics": "Comics",
+  "Music": "Musique",
   "INDEPENDENT CINEMATIC STORIES": "RÉCITS CINÉMATOGRAPHIQUES INDÉPENDANTS",
   "Discover original worlds, unforgettable characters and stories created beyond imagination.":
-    "Découvrez des univers originaux, des personnages inoubliables et des histoires qui dépassent l'imagination.",
+    "Découvrez des univers originaux, des personnages inoubliables et des histoires qui dépassent l'imagination.", 
   "DISCOVER OUR SERIES": "DÉCOUVRIR NOS SÉRIES",
   "OUR STORY": "NOTRE HISTOIRE",
   "OUR VISION": "NOTRE VISION",
@@ -1433,8 +1599,6 @@ const translations={
   "HIDDEN TYPEWRITER COMICS": "LES COMICS HIDDEN TYPEWRITER",
   "Stories beyond the page.": "Des histoires au-delà des pages.",
   "Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.":
-
-
     "Découvrez l'univers de bande dessinée de Hidden Typewriter. Chaque numéro ouvre une nouvelle porte vers une autre histoire.",
   "A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story.":
     "Un voyageur. Un écrivain. Un gardien. Un homme aux multiples univers. Entrez dans le monde de Hidden Typewriter et découvrez une histoire où les "+ 
@@ -1450,13 +1614,15 @@ const translations={
   "FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM": "SUIVEZ HIDDEN TYPEWRITER SUR INSTAGRAM",
   "BUY / ORDER BY EMAIL": "ACHETER / COMMANDER PAR EMAIL",
   "Discover TI SENTO ANCORA. Listen to a 30-second preview and contact us to order the full track.":
-    "Découvrez TI SENTO ANCORA. Écoutez un extrait de 30 secondes et contactez-nous pour commander le morceau complet.",
+    "Découvrez TI SENTO ANCORA. Écoutez un extrait de 30 secondes et contactez-nous pour commander le morceau complet.", 
   "YUIITSU · OFFICIAL SOUNDTRACK": "YUIITSU · BANDE ORIGINALE OFFICIELLE",
   "NEW RELEASE": "NOUVEAUTÉ",
   "YUIITSU Original Soundtrack": "Bande originale de YUIITSU",
   "An original song from the YUIITSU universe.": "Une chanson originale issue de l'univers de YUIITSU.",
   "ORIGINAL SERIES · ACTION": "SÉRIE ORIGINALE · ACTION",
   "EPISODE I · FULL EPISODE": "ÉPISODE I · ÉPISODE COMPLET",
+
+
   "COMING SOON": "BIENTÔT DISPONIBLE",
   "FIRST ISSUE · VOL. 1": "PREMIER NUMÉRO · VOL. 1",
   "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. Tous droits réservés.",
@@ -1485,19 +1651,45 @@ const translations={
   "WATCH EPISODE II ONE WEEK EARLY: SUBSCRIBE": "VOIR L'ÉPISODE II UNE SEMAINE AVANT : S'INSCRIRE"
  }, 
  "es": {
+  "CHARACTERS": "PERSONAJES",
+  "Everyone has something to lose.": "Todos tienen algo que perder.",
+  "She left that world behind. It never left her.": "Ella dejó atrás ese mundo. Ese mundo nunca la dejó a ella.", 
+  "Daughter of a clan leader and a flawless fighter. Then the man she loves disappeared.":
+    "Hija de un jefe de clan y luchadora impecable. Entonces el hombre que ama desapareció.", 
+  "His power is fading.": "Su poder se desvanece.",
+  "Yurika's father, head of the Golden Dragon clan. He needs the daughter he lost.":
+    "El padre de Yurika, jefe del clan del Dragón Dorado. Necesita a la hija que perdió.", 
+  "She says little, and sees everything.": "Habla poco y lo ve todo.",
+  "Kenji's right hand, and a former spy.": "La mano derecha de Kenji y antigua espía.", 
+  "Cold as her blade. She never smiles.": "Fría como su espada. Nunca sonríe.",
+  "A master of the katana. Only one woman dares to call herself her rival: Kazuhime.":
+    "Maestra de la katana. Solo una mujer se atreve a llamarse su rival: Kazuhime.",
+  "Arrogance is her first weapon.": "La arrogancia es su primera arma.",
+  "The katana is her second. One name still stands in her way: Raiken.": "La katana es la segunda. Un solo nombre se interpone en su camino: Raiken.", 
+  "He never raises his voice. He never has to.": "Nunca levanta la voz. Nunca lo necesita.",
+  "Head of his clan, and the father of Ryūzan.": "Jefe de su clan y padre de Ryūzan.",
+  "He laughs. Everyone else looks down.": "Él ríe. Todos los demás bajan la mirada.",
+  "The son of Makoto Kirisaki. Spoiled, unpredictable, untouchable.": "El hijo de Makoto Kirisaki. Consentido, imprevisible, intocable.",
+  "To reach Ryūzan, you go through her.": "Para llegar a Ryūzan, hay que pasar por ella.",
+  "His bodyguard. She is never far behind him.": "Su guardaespaldas. Nunca está lejos de él.",
+  "Power taught him patience.": "El poder le enseñó a ser paciente.",
+  "A clan leader, and the owner of the Yozakura.": "Jefe de clan y dueño del Yozakura.",
+  "Her name means black flower. She wears only white.": "Su nombre significa flor negra. Solo viste de blanco.",
+  "Kazehiro's wife.": "La esposa de Kazehiro.",
+  "Characters": "Personajes",
   "Home": "Inicio",
   "Series": "Series",
   "Comics": "Cómics",
   "Music": "Música",
   "INDEPENDENT CINEMATIC STORIES": "HISTORIAS CINEMATOGRÁFICAS INDEPENDIENTES",
   "Discover original worlds, unforgettable characters and stories created beyond imagination.":
-    "Descubre mundos originales, personajes inolvidables e historias que van más allá de la imaginación.", 
+    "Descubre mundos originales, personajes inolvidables e historias que van más allá de la imaginación.",
+
+
   "DISCOVER OUR SERIES": "DESCUBRE NUESTRAS SERIES",
   "OUR STORY": "NUESTRA HISTORIA",
   "OUR VISION": "NUESTRA VISIÓN",
   "Stories without limits": "Historias sin límites",
-
-
   "FEATURED ORIGINAL": "PRODUCCIÓN ORIGINAL DESTACADA",
   "Discover the series": "Descubre la serie",
   "HIDDEN TYPEWRITER COMICS": "CÓMICS HIDDEN TYPEWRITER",
@@ -1553,14 +1745,40 @@ const translations={
   "WATCH EPISODE II ONE WEEK EARLY: SUBSCRIBE": "VER EL EPISODIO II UNA SEMANA ANTES: SUSCRIBIRSE"
  }, 
  "de": {
+  "CHARACTERS": "FIGUREN",
+  "Everyone has something to lose.": "Jeder hat etwas zu verlieren.",
+
+
+  "She left that world behind. It never left her.": "Sie ließ diese Welt hinter sich. Doch diese Welt ließ sie nie los.", 
+  "Daughter of a clan leader and a flawless fighter. Then the man she loves disappeared.":
+    "Tochter eines Clanchefs und eine makellose Kämpferin. Dann verschwand der Mann, den sie liebt.", 
+  "His power is fading.": "Seine Macht schwindet.",
+  "Yurika's father, head of the Golden Dragon clan. He needs the daughter he lost.":
+    "Yurikas Vater, Oberhaupt des Clans des Goldenen Drachen. Er braucht die Tochter, die er verloren hat.", 
+  "She says little, and sees everything.": "Sie sagt wenig und sieht alles.",
+  "Kenji's right hand, and a former spy.": "Kenjis rechte Hand und eine ehemalige Spionin.",
+  "Cold as her blade. She never smiles.": "Kalt wie ihre Klinge. Sie lächelt nie.",
+  "A master of the katana. Only one woman dares to call herself her rival: Kazuhime.":
+    "Eine Meisterin des Katana. Nur eine Frau wagt es, sich ihre Rivalin zu nennen: Kazuhime.",
+  "Arrogance is her first weapon.": "Arroganz ist ihre erste Waffe.",
+  "The katana is her second. One name still stands in her way: Raiken.": "Das Katana ist ihre zweite. Nur ein Name steht ihr noch im Weg: Raiken.", 
+  "He never raises his voice. He never has to.": "Er erhebt nie die Stimme. Er muss es nie.",
+  "Head of his clan, and the father of Ryūzan.": "Oberhaupt seines Clans und Vater von Ryūzan.",
+  "He laughs. Everyone else looks down.": "Er lacht. Alle anderen senken den Blick.",
+  "The son of Makoto Kirisaki. Spoiled, unpredictable, untouchable.": "Der Sohn von Makoto Kirisaki. Verwöhnt, unberechenbar, unantastbar.",
+  "To reach Ryūzan, you go through her.": "Wer zu Ryūzan will, muss an ihr vorbei.",
+  "His bodyguard. She is never far behind him.": "Seine Leibwächterin. Sie ist nie weit hinter ihm.",
+  "Power taught him patience.": "Die Macht lehrte ihn Geduld.",
+  "A clan leader, and the owner of the Yozakura.": "Clanchef und Besitzer des Yozakura.",
+  "Her name means black flower. She wears only white.": "Ihr Name bedeutet schwarze Blume. Sie trägt nur Weiß.",
+  "Kazehiro's wife.": "Die Ehefrau von Kazehiro.",
+  "Characters": "Figuren",
   "Home": "Startseite",
   "Series": "Serien",
   "Comics": "Comics",
   "Music": "Musik",
   "INDEPENDENT CINEMATIC STORIES": "UNABHÄNGIGE FILMISCHE GESCHICHTEN",
   "Discover original worlds, unforgettable characters and stories created beyond imagination.":
-
-
     "Entdecke originelle Welten, unvergessliche Figuren und Geschichten jenseits der Vorstellungskraft.", 
   "DISCOVER OUR SERIES": "UNSERE SERIEN ENTDECKEN",
   "OUR STORY": "UNSERE GESCHICHTE",
@@ -1592,6 +1810,8 @@ const translations={
   "YUIITSU Original Soundtrack": "YUIITSU Original-Soundtrack",
   "An original song from the YUIITSU universe.": "Ein Originalsong aus dem YUIITSU-Universum.",
   "ORIGINAL SERIES · ACTION": "ORIGINALSERIE · ACTION",
+
+
   "EPISODE I · FULL EPISODE": "EPISODE I · GANZE EPISODE",
   "COMING SOON": "DEMNÄCHST",
   "FIRST ISSUE · VOL. 1": "ERSTE AUSGABE · VOL. 1",
@@ -1621,17 +1841,40 @@ const translations={
   "WATCH EPISODE II ONE WEEK EARLY: SUBSCRIBE": "EPISODE II EINE WOCHE FRÜHER SEHEN: ABONNIEREN"
  }, 
  "ja": {
+  "CHARACTERS": "登場人物",
+  "Everyone has something to lose.": "誰もが、失うものを抱えている。",
+  "She left that world behind. It never left her.": "彼女はその世界を捨てた。だが、その世界は彼女を離さなかった。",
+  "Daughter of a clan leader and a flawless fighter. Then the man she loves disappeared.": "組⻑の娘にして、完璧な戦士。そして、愛する男が姿を消した。", 
+  "His power is fading.": "その力は、衰えつつある。",
+  "Yurika's father, head of the Golden Dragon clan. He needs the daughter he lost.": "ユリカの父。⻩金の龍を掲げる一族の⻑。失った娘の力を必要としている。", 
+  "She says little, and sees everything.": "多くを語らず、すべてを見ている。",
+  "Kenji's right hand, and a former spy.": "ケンジの右腕。元スパイ。",
+  "Cold as her blade. She never smiles.": "その刃のように冷たい。決して笑わない。",
+  "A master of the katana. Only one woman dares to call herself her rival: Kazuhime.": "刀の達人。彼女のライバルを名乗る女はただ一人、和姫。",
+  "Arrogance is her first weapon.": "傲慢こそ、彼女の第一の武器。",
+  "The katana is her second. One name still stands in her way: Raiken.": "第二の武器は刀。その前に立ちはだかる名はただ一つ、雷剣。",
+  "He never raises his voice. He never has to.": "決して声を荒らげない。その必要がないからだ。",
+  "Head of his clan, and the father of Ryūzan.": "一族の⻑。龍山の父。",
+  "He laughs. Everyone else looks down.": "彼は笑う。ほかの誰もが目を伏せる。",
+  "The son of Makoto Kirisaki. Spoiled, unpredictable, untouchable.": "キリサキ・マコトの息子。甘やかされ、予測不能で、誰も手を出せない。",
+  "To reach Ryūzan, you go through her.": "龍山に近づくには、彼女を越えなければならない。",
+  "His bodyguard. She is never far behind him.": "龍山の護衛。常にその背後にいる。",
+  "Power taught him patience.": "権力が、彼に忍耐を教えた。",
+  "A clan leader, and the owner of the Yozakura.": "組⻑であり、「夜桜」の主。",
+  "Her name means black flower. She wears only white.": "その名は「黒い花」。だが、纏うのは白だけ。",
+  "Kazehiro's wife.": "風広の妻。",
+  "Characters": "登場人物",
   "Home": "ホーム",
-
-
-  "Series": "シリーズ", 
-  "Comics": "コミック", 
+  "Series": "シリーズ",
+  "Comics": "コミック",
   "Music": "音楽",
   "INDEPENDENT CINEMATIC STORIES": "インディペンデント・シネマティック・ストーリー",
   "Discover original worlds, unforgettable characters and stories created beyond imagination.":
-    "独創的な世界、忘れられないキャラクター、想像を超えた物語を発見しよう。",
+    "独創的な世界、忘れられないキャラクター、想像を超えた物語を発見しよう。", 
   "DISCOVER OUR SERIES": "シリーズを見る",
   "OUR STORY": "私たちの物語",
+
+
   "OUR VISION": "私たちのビジョン",
   "Stories without limits": "限界のない物語",
   "FEATURED ORIGINAL": "注目のオリジナル作品",
@@ -1685,10 +1928,35 @@ const translations={
   "PLAY EPISODE I": "エピソード I を再生",
   "JANUARY 15": "1月15日",
   "WATCH EPISODE II ONE WEEK EARLY: SUBSCRIBE": "エピソード II を1週間早く見る：登録する"
-
-
  }, 
  "it": {
+  "CHARACTERS": "PERSONAGGI",
+  "Everyone has something to lose.": "Ognuno ha qualcosa da perdere.",
+  "She left that world behind. It never left her.": "Lei ha lasciato quel mondo. Quel mondo non ha mai lasciato lei.", 
+  "Daughter of a clan leader and a flawless fighter. Then the man she loves disappeared.":
+    "Figlia di un capoclan e combattente impeccabile. Poi l'uomo che ama è scomparso.", 
+  "His power is fading.": "Il suo potere sta svanendo.",
+
+
+  "Yurika's father, head of the Golden Dragon clan. He needs the daughter he lost.":
+    "Il padre di Yurika, capo del clan del Drago d'Oro. Ha bisogno della figlia che ha perduto.",
+  "She says little, and sees everything.": "Parla poco e vede tutto.",
+  "Kenji's right hand, and a former spy.": "Il braccio destro di Kenji, ed ex spia.",
+  "Cold as her blade. She never smiles.": "Fredda come la sua lama. Non sorride mai.",
+  "A master of the katana. Only one woman dares to call herself her rival: Kazuhime.": "Maestra della katana. Una sola donna osa dirsi sua rivale: Kazuhime.", 
+  "Arrogance is her first weapon.": "L'arroganza è la sua prima arma.",
+  "The katana is her second. One name still stands in her way: Raiken.": "La katana è la seconda. Un solo nome le sbarra ancora la strada: Raiken.",
+  "He never raises his voice. He never has to.": "Non alza mai la voce. Non ne ha bisogno.",
+  "Head of his clan, and the father of Ryūzan.": "Capo del suo clan e padre di Ryūzan.",
+  "He laughs. Everyone else looks down.": "Lui ride. Tutti gli altri abbassano lo sguardo.",
+  "The son of Makoto Kirisaki. Spoiled, unpredictable, untouchable.": "Il figlio di Makoto Kirisaki. Viziato, imprevedibile, intoccabile.",
+  "To reach Ryūzan, you go through her.": "Per arrivare a Ryūzan, bisogna passare da lei.",
+  "His bodyguard. She is never far behind him.": "La sua guardia del corpo. Non è mai lontana da lui.",
+  "Power taught him patience.": "Il potere gli ha insegnato la pazienza.",
+  "A clan leader, and the owner of the Yozakura.": "Capoclan e proprietario dello Yozakura.",
+  "Her name means black flower. She wears only white.": "Il suo nome significa fiore nero. Veste solo di bianco.",
+  "Kazehiro's wife.": "La moglie di Kazehiro.",
+  "Characters": "Personaggi",
   "Discover TI SENTO ANCORA. Listen to a 30-second preview and contact us to order the full track.":
     "Scopri TI SENTO ANCORA. Ascolta un'anteprima di 30 secondi e contattaci per ordinare il brano completo.",
   "YUIITSU · OFFICIAL SOUNDTRACK": "YUIITSU · COLONNA SONORA UFFICIALE",
@@ -1730,7 +1998,9 @@ const newsletterText={
   "en": "Your email address",
   "fr": "Votre adresse email", 
   "es": "Tu correo electrónico", 
-  "de": "Deine E-Mail-Adresse", 
+  "de": "Deine E-Mail-Adresse",
+
+
   "ja": "メールアドレス",
   "it": "Il tuo indirizzo email"
  }, 
@@ -1748,10 +2018,8 @@ const newsletterText={
   "es": "¡Casi listo! Abre el correo que te acabamos de enviar y haz clic en el enlace para confirmar. Mira también en spam.",
   "de": "Fast geschafft! Öffne die E-Mail, die wir dir gerade geschickt haben, und bestätige über den Link. Schau auch im Spam-Ordner nach.", 
   "ja": "あと少しです。お送りしたメールを開き、リンクをクリックして登録を確定してください。迷惑メールもご確認ください。",
-
-
-  "it": "Quasi fatto! Apri l'email che ti abbiamo appena inviato e clicca sul link per confermare. Controlla anche lo spam." 
- },
+  "it": "Quasi fatto! Apri l'email che ti abbiamo appena inviato e clicca sul link per confermare. Controlla anche lo spam."
+ }, 
  "offline": {
   "en": "You seem to be offline. Please try again.",
   "fr": "Vous semblez hors connexion. Réessayez.",
@@ -1794,6 +2062,8 @@ const newsletterText={
  }
 };
 const privacyText={
+
+
  "en": [
   "This site is published by Hidden Typewriter. For any question about your data, write to the address below.",
   "When you sign up for the newsletter, your email address, your language and the date of your signup are recorded. They are used only to send you news "+
@@ -1811,8 +2081,6 @@ const privacyText={
   "La newsletter est gérée avec le service Brevo, qui conserve la liste et envoie les emails pour nous. Nous ne vendons pas votre adresse.",
   "Nous gardons votre adresse jusqu'à votre désinscription. Vous pouvez vous désinscrire avec le lien présent dans chaque newsletter, et consulter, "+ 
     "corriger ou supprimer vos données à tout moment en nous écrivant. Vous pouvez aussi saisir l'autorité de protection des données de votre pays (la "+
-
-
     "CNIL en France).",
   "L'épisode I est diffusé par YouTube (Google). La page affiche l'image de couverture venant de YouTube, et le lecteur se charge quand vous appuyez sur "+
     "lecture. YouTube reçoit alors des données techniques, comme votre adresse IP." 
@@ -1857,6 +2125,8 @@ const privacyText={
     "riceve quindi dati tecnici, come il tuo indirizzo IP."
  ]
 };
+
+
 function message(key){return newsletterText[key][currentLanguage]||newsletterText[key].en;} 
 function showNote(text,state){
   const note=document.getElementById("newsletterNote"); 
@@ -1873,8 +2143,6 @@ function updateShareLinks(){
   document.getElementById("shareX").href="https://twitter.com/intent/tweet?text="+text+"&url="+url;
 }
 function changeLanguage(language){
-
-
   currentLanguage=language; 
   document.documentElement.lang=language;
   const languageSelect=document.getElementById("languageSelect"); 
@@ -1917,6 +2185,8 @@ if(audio){
 // Background image: light version first, original file if the light one is missing 
 const heroScreen=window.matchMedia("(max-width:700px)");
 function setHeroImage(){
+
+
   const files=heroScreen.matches 
     ?["hero-mobile-light.jpg","yuitsu-mobile.jpg"]
     :["hero-light.jpg","16015a3b06d7d2d9cb0a3251084cdb55.jpg"];
@@ -1928,14 +2198,23 @@ function setHeroImage(){
 }
 setHeroImage(); 
 heroScreen.addEventListener("change",setHeroImage);
-
+// Characters: the section and its menu link appear once the image is available 
+const charactersImage=new Image();
+const characterFiles=["d60528cc-8c4a-454d-a570-5cef550cb039.jpeg","characters.jpg"]; 
+charactersImage.onerror=()=>{
+  if(characterFiles.length){charactersImage.src=characterFiles.shift();}
+};
+charactersImage.onload=()=>{ 
+  document.getElementById("characters").style.setProperty("--characters-image",'url("'+charactersImage.src+'")');
+  document.getElementById("characters").hidden=false; 
+  document.getElementById("charactersLink").hidden=false;
+};
+window.addEventListener("load",()=>{charactersImage.src=characterFiles.shift();});
 // Episode I: YouTube player, with subtitles in the language of the site 
 document.getElementById("playerImage").addEventListener("error",event=>{
   event.target.src="9c618717-55c4-42c5-b256-897b5c095edb.jpeg"; 
 },{once:true}); 
 document.getElementById("playEpisode").addEventListener("click",event=>{
-
-
   const player=document.createElement("iframe"); 
   player.src="https://www.youtube-nocookie.com/embed/P6cd-BklPjM?autoplay=1&rel=0&playsinline=1&cc_load_policy=1"
     +"&cc_lang_pref="+currentLanguage+"&hl="+currentLanguage;
@@ -1964,8 +2243,10 @@ shareCopy.addEventListener("click",async()=>{
     await navigator.clipboard.writeText(pageAddress());
     shareCopy.textContent=message("copied"); 
     setTimeout(()=>{
-      const language=currentLanguage; 
-      shareCopy.textContent=(translations[language]&&translations[language]["Copy link"])||"Copy link";
+      const language=currentLanguage;
+
+
+      shareCopy.textContent=(translations[language]&&translations[language]["Copy link"])||"Copy link"; 
     },2000);
   }catch(error){ 
     window.prompt("",pageAddress());
@@ -1978,6 +2259,7 @@ if(navigator.share){
     navigator.share({title:"YUIITSU Episode I",text:message("share"),url:pageAddress()}).catch(()=>{});
   });
 }
+
 // Privacy policy window
 const privacyDialog=document.getElementById("privacyDialog"); 
 document.querySelectorAll(".privacy-open").forEach(link=>link.addEventListener("click",event=>{
@@ -1993,9 +2275,7 @@ const brevoForm="https://590d9b56.sibforms.com/serve/"
   +"ol8OAcFENuNLZTExLOwyy8AAbiQ2gqo0elN9A70xI8c9ehH_DE3eICU42RLXaTlfM-7wu3ek0x-Cl7sD2HIzzaPjTI" 
   +"psqa9FsCy5jNiTFg7I3_fGCWquDz9A==";
 const newsletterForm=document.getElementById("newsletterForm"); 
-newsletterForm.action=brevoForm;
-
-
+newsletterForm.action=brevoForm; 
 newsletterForm.addEventListener("submit",async event=>{
   event.preventDefault(); 
   if(newsletterForm.elements["email_address_check"].value) return; 
@@ -2026,7 +2306,9 @@ newsletterForm.addEventListener("submit",async event=>{
   }else{ 
     showNote(message(result?"refused":"failed"),"error");
   } 
-}); 
-</script>
+});
+
+
+</script> 
 </body> 
 </html>
