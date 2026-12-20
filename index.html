@@ -1149,30 +1149,17 @@ footer a{color:#aaa}
 .caption-bar button:hover{border-color:#d64b55}
 .caption-bar button[aria-pressed="true"]{background:#bd2935;border-color:#bd2935;color:#fff} 
 .caption-bar button:focus-visible{outline:2px solid #fff;outline-offset:2px}
-/* Our own full screen keeps the choice of subtitles, on iPhone too */ 
-.cinema.wide{position:fixed;
-  inset:0;
-  z-index:1000;
-  display:flex;
-  flex-direction:column;
+.caption-bar a.cinema-button{display:inline-flex;
   align-items:center;
-  justify-content:center;
-  background:#000;
-  padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
-.cinema.wide .yuitsu-player{flex:none;width:min(100%,calc((100vh - 66px)*16/9));width:min(100%,calc((100dvh - 66px)*16/9));margin:0;border:0;border-radius:0} 
-.cinema.wide .caption-bar{justify-content:center;margin:8px 10px}
-/* Phone held sideways: buttons on the side, so that the picture is as big as possible */
-@media(max-height:520px) and (orientation:landscape){
-  .cinema.wide{flex-direction:row;gap:10px}
-  .cinema.wide .yuitsu-player{width:min(calc(100vw - 102px - env(safe-area-inset-left) - env(safe-area-inset-right)),calc(100vh*16/9)); 
-  width:min(calc(100vw - 102px - env(safe-area-inset-left) - env(safe-area-inset-right)),calc(100dvh*16/9))}
-  .cinema.wide .caption-bar{flex:none;flex-direction:column;flex-wrap:nowrap;gap:14px;margin:0}
-  .cinema.wide .caption-choices{display:grid;grid-template-columns:1fr 1fr;width:92px}
-  .cinema.wide .caption-bar button{min-width:0;padding:6px 2px;font-size:12px}
-  .cinema.wide .cinema-button{width:92px;margin:0}
-  .cinema.wide .caption-title{display:none}
-}
-body.cinema-open{overflow:hidden} 
+  min-height:38px;
+  padding:6px 12px;
+  border:1px solid #d64b55;
+  border-radius:5px;
+  background:#161616;
+  color:#fff;
+  font:700 13px/1.2 "Machine","Courier New",Courier,monospace; 
+  text-decoration:none}
+.caption-bar a.cinema-button[hidden]{display:none} 
 </style>
 </head>
 <body>
@@ -1187,9 +1174,7 @@ body.cinema-open{overflow:hidden}
   <div class="time-item time-since"><b
         data-en="TYPING FOR">TYPING FOR</b> <span id="siteTimer">0 D 00:00:00</span><i class="time-cursor" aria-hidden="true"></i></div> 
 </div>
-
-
-<!-- TIME JUMP: five-second countdown, flash, then his new destination --> 
+<!-- TIME JUMP: five-second countdown, flash, then his new destination -->
 <div class="jump" id="jump" aria-hidden="true" hidden>
   <div class="jump-band">
     <div class="jump-label" id="jumpLeaving" data-en="HIDDEN JUMPS IN">HIDDEN JUMPS IN</div>
@@ -1202,6 +1187,8 @@ body.cinema-open{overflow:hidden}
 <div class="header-top">
   <div class="logo">HIDDEN<span>TYPEWRITER</span></div> 
   <nav id="mainNav">
+
+
     <a href="#home" data-en="Home" data-it="Home">Home</a>
     <a href="#series" data-en="Series" data-it="Serie">Series</a>
     <a href="#characters" id="charactersLink" data-en="Characters" hidden>Characters</a>
@@ -1249,11 +1236,9 @@ body.cinema-open{overflow:hidden}
       data-it="STORIE CINEMATOGRAFICHE INDIPENDENTI"> 
       INDEPENDENT CINEMATIC STORIES
     </div>
-    <h1>HIDDEN<br><span>TYPEWRITER</span></h1>
-
-
+    <h1>HIDDEN<br><span>TYPEWRITER</span></h1> 
     <p
-      data-en="Discover original worlds, unforgettable characters and stories created beyond imagination."
+      data-en="Discover original worlds, unforgettable characters and stories created beyond imagination." 
       data-it="Scopri mondi originali, personaggi indimenticabili e storie nate oltre ogni immaginazione."> 
       Discover original worlds, unforgettable characters and stories created beyond imagination.
     </p>
@@ -1265,6 +1250,8 @@ body.cinema-open{overflow:hidden}
         DISCOVER OUR SERIES
       </a>
       <a href="#about" class="btn secondary"
+
+
         data-en="OUR STORY"
         data-it="LA NOSTRA STORIA"> 
         OUR STORY
@@ -1313,8 +1300,6 @@ body.cinema-open{overflow:hidden}
 <p class="intro"
   data-en="Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences."> 
   Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences.
-
-
 </p>
 <p class="intro"
         data-en="At its heart lies the phenomenal story of the Hidden Typewriter Universe. Hidden, Daria and Nayami form a trio with Italian and Japanese roots, at the centre of captivating stories driven by music and cinematic production."> 
@@ -1327,6 +1312,8 @@ body.cinema-open{overflow:hidden}
 <p class="intro intro-call"
   data-en="Are you ready to discover this adventure?"> 
   Are you ready to discover this adventure?
+
+
 </p>
 </div>
 <div class="hero-video-wrap">
@@ -1373,12 +1360,10 @@ body.cinema-open{overflow:hidden}
     <h3>YUIITSU</h3>
     <p class="story-hook" data-en="The greater the love, the deeper the pain.">The greater the love, the deeper the pain.</p> 
     <p
-        data-en="Yurika escaped a life of violence to live far from war with Hidden, the man she loves. Then he vanished without a trace. Now her father's clan is calling her back, and something called YUIITSU is awakening.">
-
-
-      Yurika escaped a life of violence to live far from war with Hidden, the man she loves. Then he vanished without a trace. Now her father's clan is calling her back, and something called YUIITSU is awakening. 
+        data-en="Yurika escaped a life of violence to live far from war with Hidden, the man she loves. Then he vanished without a trace. Now her father's clan is calling her back, and something called YUIITSU is awakening."> 
+      Yurika escaped a life of violence to live far from war with Hidden, the man she loves. Then he vanished without a trace. Now her father's clan is calling her back, and something called YUIITSU is awakening.
     </p>
-    <div class="meta" data-en="16 MIN · JAPANESE AUDIO · SUBTITLES IN 7 LANGUAGES">16 MIN · JAPANESE AUDIO · SUBTITLES IN 7 LANGUAGES</div>
+    <div class="meta" data-en="16 MIN · JAPANESE AUDIO · SUBTITLES IN 7 LANGUAGES">16 MIN · JAPANESE AUDIO · SUBTITLES IN 7 LANGUAGES</div> 
     <div class="meta" data-en="EPISODE I · FULL EPISODE">EPISODE I · FULL EPISODE</div>
     <div class="cinema notranslate" id="cinema" translate="no">
     <div class="yuitsu-player" id="episode" aria-label="YUIITSU Episode I video player">
@@ -1389,20 +1374,25 @@ body.cinema-open{overflow:hidden}
       </button>
     </div>
       <div class="caption-bar" id="captionBar" hidden>
-        <span class="caption-title" data-en="SUBTITLES">SUBTITLES</span>
+
+
+        <span class="caption-title" data-en="SUBTITLES">SUBTITLES</span> 
         <div class="caption-choices" role="group" aria-label="Subtitles">
-          <button type="button" data-caption="en" lang="en" title="English">EN</button>
+          <button type="button" data-caption="en" lang="en" title="English">EN</button> 
           <button type="button" data-caption="it" lang="it" title="Italiano">IT</button> 
           <button type="button" data-caption="fr" lang="fr" title="Français">FR</button> 
-          <button type="button" data-caption="es" lang="es" title="Español">ES</button>
+          <button type="button" data-caption="es" lang="es" title="Español">ES</button> 
           <button type="button" data-caption="de" lang="de" title="Deutsch">DE</button> 
           <button type="button" data-caption="ja" lang="ja" title="日本語">日本語</button> 
           <button type="button" data-caption="ru" lang="ru" title="Русский">РУ</button> 
           <button type="button" data-caption="off" data-en="OFF">OFF</button>
         </div>
         <button type="button" class="cinema-button" id="cinemaButton" hidden><span data-en="FULL SCREEN">FULL SCREEN</span></button> 
+        <a class="cinema-button" id="appButton" href="https://youtu.be/d1XK1rTgbv8" target="_blank" rel="noopener" hidden><span 
+        data-en="FULL SCREEN IN THE YOUTUBE APP">FULL SCREEN IN THE YOUTUBE APP</span></a>
       </div>
     </div>
+
     <div class="share-row">
       <span class="share-label" data-en="SHARE">SHARE</span>
       <a id="shareWhatsapp" href="#episode" target="_blank" rel="noopener noreferrer">WhatsApp</a> 
@@ -1436,9 +1426,7 @@ body.cinema-open{overflow:hidden}
   <div class="next-text">
     <div class="section-label" data-en="NEXT EPISODE">NEXT EPISODE</div> 
     <h3>EPISODE II</h3>
-
-
-    <div class="next-date" data-en="JANUARY 15">JANUARY 15</div> 
+    <div class="next-date" data-en="JANUARY 15">JANUARY 15</div>
     <p class="next-note"
         data-en="Subscribers watch it from January 8, one week before everyone else.">Subscribers watch it from January 8, one week before everyone else.</p> 
     <a class="btn primary" href="#newsletter" data-en="SUBSCRIBE FOR FREE">SUBSCRIBE FOR FREE</a>
@@ -1448,7 +1436,9 @@ body.cinema-open{overflow:hidden}
 <!-- CHARACTERS (appears on its own once the portraits image is in the repository) --> 
 <section class="section characters-section" id="characters" hidden>
 <div class="section-label" data-en="CHARACTERS">CHARACTERS</div>
-<h2 data-en="Everyone has something to lose.">Everyone has something to lose.</h2> 
+<h2 data-en="Everyone has something to lose.">Everyone has something to lose.</h2>
+
+
 <div class="character-grid" tabindex="0" role="group" aria-label="YUIITSU characters">
   <article class="character-card">
     <div class="character-photo" role="img" aria-label="Yurika Da Yamazaki" style="background-position:0% 0%"></div>
@@ -1499,8 +1489,6 @@ body.cinema-open{overflow:hidden}
     </div>
   </article>
   <article class="character-card">
-
-
     <div class="character-photo" role="img" aria-label="Makoto Kirisaki" style="background-position:0% 100%"></div> 
     <div class="character-text">
       <h3>MAKOTO KIRISAKI</h3>
@@ -1512,6 +1500,8 @@ body.cinema-open{overflow:hidden}
   <article class="character-card">
     <div class="character-photo" role="img" aria-label="Ryūzan" style="background-position:25% 100%"></div> 
     <div class="character-text">
+
+
       <h3>RYŪZAN</h3>
       <span class="character-jp" lang="ja">龍山</span>
       <p class="character-line" data-en="He laughs. Everyone else looks down.">He laughs. Everyone else looks down.</p>
@@ -1561,20 +1551,19 @@ body.cinema-open{overflow:hidden}
 </h2>
 <p class="music-intro"
   data-en="Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story." 
-  data-it="Scopri l'universo a fumetti di Hidden Typewriter. Ogni numero apre una nuova porta verso un'altra storia.">
-
-
-  Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story. 
+  data-it="Scopri l'universo a fumetti di Hidden Typewriter. Ogni numero apre una nuova porta verso un'altra storia."> 
+  Discover the comic-book universe of Hidden Typewriter. Every issue opens a new door to another story.
 </p>
 <div class="comics-card">
   <div class="comic-cover-wrap">
-
     <img 
       class="comic-cover"
       src="Cover%20Hidden%20comic.png"
       alt="Hidden Typewriter Comics - Issue 1 cover">
   </div>
   <div class="comic-details">
+
+
     <div class="comic-label" data-en="FIRST ISSUE · VOL. 1">FIRST ISSUE · VOL. 1</div> 
     <h3>HIDDEN TYPEWRITER — ISSUE #1</h3>
     <p
@@ -1623,8 +1612,6 @@ body.cinema-open{overflow:hidden}
     <div class="platform-grid">
       <a class="platform-link spotify-link" 
         href="https://open.spotify.com/intl-fr/album/07nORJq5asmOfFaNQvtG65?si=6Dw4QmppRxCGIBLydxryTA"
-
-
         target="_blank" rel="noopener noreferrer">SPOTIFY</a> 
       <a class="platform-link"
         href="https://link.deezer.com/s/35ebKVFlQfYRdmdiUNhz0" 
@@ -1636,6 +1623,8 @@ body.cinema-open{overflow:hidden}
         href="https://tidal.com/album/581734248/u" 
           target="_blank" rel="noopener noreferrer">TIDAL</a>
         <a class="platform-link"
+
+
           href="https://music.amazon.com.br/albums/B0HSQDDGL1?ref=dm_sh_4cPFP5oZ9zgR5Fs86nEyUB0XI" 
           target="_blank" rel="noopener noreferrer">AMAZON MUSIC</a>
         <a class="platform-link" 
@@ -1685,8 +1674,6 @@ body.cinema-open{overflow:hidden}
       </p>
       <audio class="track-preview" controls preload="none">
         <source src="Ti%20sento%20ancora%2030%20sec.mp3" type="audio/mpeg">
-
-
         Your browser does not support audio playback. 
       </audio>
       <a class="email-order" 
@@ -1698,6 +1685,8 @@ body.cinema-open{overflow:hidden}
     </div>
 </div>
 <a class="social-link"
+
+
   href="https://www.instagram.com/hidden_typewriter/" 
   target="_blank" rel="noopener noreferrer" 
   data-en="FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM" 
@@ -1706,6 +1695,7 @@ body.cinema-open{overflow:hidden}
 </a> 
 </section> 
 </main>
+
 <!-- NEWSLETTER / STAY INFORMED -->
 <section class="newsletter-section" id="newsletter">
   <div class="section-label" 
@@ -1747,8 +1737,6 @@ body.cinema-open{overflow:hidden}
         SUBSCRIBE</button>
     </form>
     <label class="newsletter-consent"><input type="checkbox" id="newsletterConsent" form="newsletterForm" required><span><span
-
-
         data-en="I agree to receive news and updates from Hidden Typewriter by email. I can unsubscribe at any time."
         data-fr="J'accepte de recevoir par email les actualités et nouveautés de Hidden Typewriter. Je peux me désinscrire à tout moment."
         data-es="Acepto recibir por correo electrónico las noticias y novedades de Hidden Typewriter. Puedo darme de baja en cualquier momento." 
@@ -1760,19 +1748,21 @@ body.cinema-open{overflow:hidden}
     <p class="newsletter-note" id="newsletterNote" role="status" aria-live="polite"></p> 
   </div>
 </section>
+
+
 <footer>
 <strong>HIDDEN TYPEWRITER</strong>
 <span data-en="© 2026 Hidden Typewriter. All rights reserved.">© 2026 Hidden Typewriter. All rights reserved.</span> 
 <span data-en="Independent creative platform">Independent creative platform</span>
 <a href="#privacy" class="privacy-open" data-en="Privacy policy">Privacy policy</a>
 </footer>
-
 <dialog class="privacy-dialog" id="privacyDialog" aria-labelledby="privacyTitle">
   <h2 id="privacyTitle" data-en="Privacy policy">Privacy policy</h2>
   <div id="privacyText"></div>
   <p><a href="mailto:contact@hiddentypewriter.com">contact@hiddentypewriter.com</a></p> 
   <button type="button" class="btn primary" id="privacyClose" data-en="Close">Close</button>
 </dialog>
+
 <script>
 let currentLanguage="en"; 
 const translations={
@@ -1780,7 +1770,7 @@ const translations={
   "SUBTITLES": "SOUS-TITRES",
   "OFF": "SANS",
   "FULL SCREEN": "PLEIN ÉCRAN",
-  "CLOSE": "FERMER",
+  "FULL SCREEN IN THE YOUTUBE APP": "PLEIN ÉCRAN DANS L'APP YOUTUBE",
   "HIDDEN JUMPS IN": "HIDDEN SAUTE DANS",
   "HIDDEN IS NOW IN": "HIDDEN EST MAINTENANT ICI",
   "TYPING FOR": "EN ÉCRITURE DEPUIS",
@@ -1809,12 +1799,10 @@ const translations={
   "He laughs. Everyone else looks down.": "Il rit. Tous les autres baissent les yeux.",
   "The son of Makoto Kirisaki. Spoiled, unpredictable, untouchable.": "Le fils de Makoto Kirisaki. Gâté, imprévisible, intouchable.",
   "To reach Ryūzan, you go through her.": "Pour atteindre Ryūzan, il faut passer par elle.",
-
-
   "His bodyguard. She is never far behind him.": "Sa garde du corps. Elle n'est jamais loin derrière lui.",
   "Power taught him patience.": "Le pouvoir lui a appris la patience.",
   "A clan leader, and the owner of the Yozakura.": "Chef de clan et propriétaire du Yozakura.",
-  "Her name means black flower. She wears only white.": "Son nom signifie fleur noire. Elle ne porte que du blanc.", 
+  "Her name means black flower. She wears only white.": "Son nom signifie fleur noire. Elle ne porte que du blanc.",
   "Kazehiro's wife.": "L'épouse de Kazehiro.",
   "Characters": "Personnages",
   "Home": "Accueil",
@@ -1822,8 +1810,10 @@ const translations={
   "Comics": "Comics",
   "Music": "Musique",
   "INDEPENDENT CINEMATIC STORIES": "RÉCITS CINÉMATOGRAPHIQUES INDÉPENDANTS",
+
+
   "Discover original worlds, unforgettable characters and stories created beyond imagination.":
-    "Découvrez des univers originaux, des personnages inoubliables et des histoires qui dépassent l'imagination.", 
+    "Découvrez des univers originaux, des personnages inoubliables et des histoires qui dépassent l'imagination.",
   "DISCOVER OUR SERIES": "DÉCOUVRIR NOS SÉRIES",
   "OUR STORY": "NOTRE HISTOIRE",
   "OUR VISION": "NOTRE VISION",
@@ -1872,8 +1862,6 @@ const translations={
     "En son cœur se trouve l'histoire phénoménale de l'univers Hidden Typewriter. Hidden, Daria et Nayami forment un trio aux racines italiennes et "+ 
     "japonaises, au centre de récits captivants portés par la musique et la production cinématographique.",
   "Our journey begins with an original action series.": "Notre aventure commence avec une série d'action originale.",
-
-
   "Are you ready to discover this adventure?": "Êtes-vous prêts à découvrir cette aventure ?",
   "The greater the love, the deeper the pain.": "Plus l'amour est grand, plus la douleur est profonde.",
   "Yurika escaped a life of violence to live far from war with Hidden, the man she loves. Then he vanished without a trace. Now her father's clan is calling her back, and something called YUIITSU is awakening.":
@@ -1885,10 +1873,12 @@ const translations={
   "WATCH EPISODE II ONE WEEK EARLY: SUBSCRIBE": "VOIR L'ÉPISODE II UNE SEMAINE AVANT : S'INSCRIRE"
  }, 
  "es": {
+
+
   "SUBTITLES": "SUBTÍTULOS",
   "OFF": "SIN",
   "FULL SCREEN": "PANTALLA COMPLETA",
-  "CLOSE": "CERRAR",
+  "FULL SCREEN IN THE YOUTUBE APP": "PANTALLA COMPLETA EN LA APP DE YOUTUBE",
   "HIDDEN JUMPS IN": "HIDDEN SALTA EN",
   "HIDDEN IS NOW IN": "HIDDEN ESTÁ AHORA AQUÍ",
   "TYPING FOR": "ESCRIBE DESDE HACE",
@@ -1935,8 +1925,6 @@ const translations={
   "OUR STORY": "NUESTRA HISTORIA",
   "OUR VISION": "NUESTRA VISIÓN",
   "Stories without limits": "Historias sin límites",
-
-
   "FEATURED ORIGINAL": "PRODUCCIÓN ORIGINAL DESTACADA",
   "Discover the series": "Descubre la serie",
   "HIDDEN TYPEWRITER COMICS": "CÓMICS HIDDEN TYPEWRITER",
@@ -1948,6 +1936,8 @@ const translations={
     "realidades son otra historia.",
   "The first issue preview is presented here. More comic content will be added soon.":
     "Aquí se presenta un adelanto del primer número. Pronto habrá más contenido de cómic.",
+
+
   "OFFICIAL MUSIC": "MÚSICA OFICIAL",
   "Music & Soundtracks": "Música y bandas sonoras",
   "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":
@@ -1995,11 +1985,9 @@ const translations={
   "SUBTITLES": "UNTERTITEL",
   "OFF": "AUS",
   "FULL SCREEN": "VOLLBILD",
-  "CLOSE": "SCHLIESSEN",
-  "HIDDEN JUMPS IN": "HIDDEN SPRINGT IN", 
+  "FULL SCREEN IN THE YOUTUBE APP": "VOLLBILD IN DER YOUTUBE-APP",
+  "HIDDEN JUMPS IN": "HIDDEN SPRINGT IN",
   "HIDDEN IS NOW IN": "HIDDEN IST JETZT HIER",
-
-
   "TYPING FOR": "SCHREIBT SEIT",
   "ITALY": "ITALIEN",
   "JAPAN": "JAPAN",
@@ -2011,6 +1999,8 @@ const translations={
   "Everyone has something to lose.": "Jeder hat etwas zu verlieren.",
   "She left that world behind. It never left her.": "Sie ließ diese Welt hinter sich. Doch diese Welt ließ sie nie los.",
   "Daughter of a clan leader and a flawless fighter. Then the man she loves disappeared.":
+
+
     "Tochter eines Clanchefs und eine makellose Kämpferin. Dann verschwand der Mann, den sie liebt.", 
   "His power is fading.": "Seine Macht schwindet.",
   "Yurika's father, head of the Golden Dragon clan. He needs the daughter he lost.":
@@ -2060,9 +2050,7 @@ const translations={
   "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":
     "Entdecke die Musik von Hidden Typewriter. Höre unsere Veröffentlichungen auf deinen bevorzugten Streaming-Plattformen.", 
   "Listen to AMAMI on your favourite music platform.": "Höre AMAMI auf deiner bevorzugten Musikplattform.",
-  "Listen to VITA DA CLONE on your favourite music platform.": "Höre VITA DA CLONE auf deiner bevorzugten Musikplattform.",
-
-
+  "Listen to VITA DA CLONE on your favourite music platform.": "Höre VITA DA CLONE auf deiner bevorzugten Musikplattform.", 
   "FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM": "FOLGE HIDDEN TYPEWRITER AUF INSTAGRAM",
   "BUY / ORDER BY EMAIL": "PER E-MAIL KAUFEN / BESTELLEN",
   "Discover TI SENTO ANCORA. Listen to a 30-second preview and contact us to order the full track.":
@@ -2074,6 +2062,8 @@ const translations={
   "ORIGINAL SERIES · ACTION": "ORIGINALSERIE · ACTION",
   "EPISODE I · FULL EPISODE": "EPISODE I · GANZE EPISODE",
   "COMING SOON": "DEMNÄCHST",
+
+
   "FIRST ISSUE · VOL. 1": "ERSTE AUSGABE · VOL. 1",
   "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. Alle Rechte vorbehalten.",
   "Independent creative platform": "Unabhängige Kreativplattform",
@@ -2104,7 +2094,7 @@ const translations={
   "SUBTITLES": "字幕",
   "OFF": "なし",
   "FULL SCREEN": "全画面",
-  "CLOSE": "閉じる",
+  "FULL SCREEN IN THE YOUTUBE APP": "YouTubeアプリで全画面",
   "HIDDEN JUMPS IN": "ヒドゥン、跳躍まで",
   "HIDDEN IS NOW IN": "ヒドゥンの現在地",
   "TYPING FOR": "執筆時間",
@@ -2124,19 +2114,19 @@ const translations={
   "Kenji's right hand, and a former spy.": "ケンジの右腕。元スパイ。",
   "Cold as her blade. She never smiles.": "その刃のように冷たい。決して笑わない。",
   "A master of the katana. Only one woman dares to call herself her rival: Kazuhime.": "刀の達人。彼女のライバルを名乗る女はただ一人、和姫。",
-
-
   "Arrogance is her first weapon.": "傲慢こそ、彼女の第一の武器。",
   "The katana is her second. One name still stands in her way: Raiken.": "第二の武器は刀。その前に立ちはだかる名はただ一つ、雷剣。",
   "He never raises his voice. He never has to.": "決して声を荒らげない。その必要がないからだ。",
   "Head of his clan, and the father of Ryūzan.": "一族の長。龍山の父。",
   "He laughs. Everyone else looks down.": "彼は笑う。ほかの誰もが目を伏せる。",
-  "The son of Makoto Kirisaki. Spoiled, unpredictable, untouchable.": "キリサキ・マコトの息子。甘やかされ、予測不能で、誰も手を出せない。", 
+  "The son of Makoto Kirisaki. Spoiled, unpredictable, untouchable.": "キリサキ・マコトの息子。甘やかされ、予測不能で、誰も手を出せない。",
   "To reach Ryūzan, you go through her.": "龍山に近づくには、彼女を越えなければならない。",
   "His bodyguard. She is never far behind him.": "龍山の護衛。常にその背後にいる。",
   "Power taught him patience.": "権力が、彼に忍耐を教えた。",
   "A clan leader, and the owner of the Yozakura.": "組長であり、「夜桜」の主。",
   "Her name means black flower. She wears only white.": "その名は「黒い花」。だが、纏うのは白だけ。",
+
+
   "Kazehiro's wife.": "風広の妻。",
   "Characters": "登場人物",
   "Home": "ホーム",
@@ -2187,8 +2177,6 @@ const translations={
   "Privacy policy": "プライバシーポリシー",
   "Close": "閉じる",
   "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences.":
-
-
     "Hidden Typewriterは、オリジナルの物語、個性的なキャラクター、映画のような体験に特化した独立系クリエイティブプラットフォームです。",
   "At its heart lies the phenomenal story of the Hidden Typewriter Universe. Hidden, Daria and Nayami form a trio with Italian and Japanese roots, at the centre of captivating stories driven by music and cinematic production.":
     "その中心にあるのは、Hidden Typewriterユニバースの驚くべき物語です。イタリアと日本にルーツを持つ三人組、Hidden、Daria、Nayamiが、"+ 
@@ -2199,7 +2187,9 @@ const translations={
   "Yurika escaped a life of violence to live far from war with Hidden, the man she loves. Then he vanished without a trace. Now her father's clan is calling her back, and something called YUIITSU is awakening.":
     "ユリカは暴力の世界を逃れ、愛する男Hiddenと、争いから遠く離れて暮らしていた。だが、彼は跡形もなく姿を消した。そして今、父の一族が彼女を呼び戻し、"+ 
     "「YUIITSU」と呼ばれる何かが目覚めようとしている。",
-  "16 MIN · JAPANESE AUDIO · SUBTITLES IN 7 LANGUAGES": "16分 · 日本語音声 · 7言語字幕", 
+  "16 MIN · JAPANESE AUDIO · SUBTITLES IN 7 LANGUAGES": "16分 · 日本語音声 · 7言語字幕",
+
+
   "PLAY EPISODE I": "エピソード I を再生",
   "JANUARY 15": "1月15日",
   "WATCH EPISODE II ONE WEEK EARLY: SUBSCRIBE": "エピソード II を1週間早く見る：登録する"
@@ -2208,7 +2198,7 @@ const translations={
   "SUBTITLES": "SOTTOTITOLI",
   "OFF": "NO",
   "FULL SCREEN": "SCHERMO INTERO",
-  "CLOSE": "CHIUDI",
+  "FULL SCREEN IN THE YOUTUBE APP": "SCHERMO INTERO NELL'APP YOUTUBE",
   "HIDDEN JUMPS IN": "HIDDEN SALTA TRA",
   "HIDDEN IS NOW IN": "HIDDEN ORA È QUI",
   "TYPING FOR": "SCRIVE DA",
@@ -2250,12 +2240,10 @@ const translations={
   "YUIITSU Original Soundtrack": "Colonna sonora originale di YUIITSU",
   "An original song from the YUIITSU universe.": "Una canzone originale dall'universo di YUIITSU.",
   "ORIGINAL SERIES · ACTION": "SERIE ORIGINALE · AZIONE",
-
-
   "EPISODE I · FULL EPISODE": "EPISODIO I · EPISODIO COMPLETO",
   "COMING SOON": "PROSSIMAMENTE",
   "FIRST ISSUE · VOL. 1": "PRIMO NUMERO · VOL. 1",
-  "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. Tutti i diritti riservati.",
+  "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. Tutti i diritti riservati.", 
   "Independent creative platform": "Piattaforma creativa indipendente",
   "Newsletter": "Newsletter",
   "WATCH EPISODE I": "GUARDA L'EPISODIO I",
@@ -2263,6 +2251,8 @@ const translations={
   "Copy link": "Copia link",
   "More...": "Altro...",
   "Privacy policy": "Informativa sulla privacy",
+
+
   "Close": "Chiudi",
   "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences.":
     "Hidden Typewriter è una piattaforma creativa indipendente dedicata a storie originali, personaggi unici ed esperienze cinematografiche.",
@@ -2313,8 +2303,6 @@ const newsletterText={
   "de": "Du scheinst offline zu sein. Bitte versuche es erneut.", 
   "ja": "オフラインのようです。もう一度お試しください。",
   "it": "Sembra che tu sia offline. Riprova."
-
-
  }, 
  "copied": {
   "en": "Link copied!", 
@@ -2326,6 +2314,8 @@ const newsletterText={
  }, 
  "share": {
   "en": "Watch YUIITSU Episode I on Hidden Typewriter",
+
+
   "fr": "Regardez YUIITSU Épisode I sur Hidden Typewriter", 
   "es": "Mira YUIITSU Episodio I en Hidden Typewriter",
   "de": "Sieh dir YUIITSU Episode I auf Hidden Typewriter an", 
@@ -2376,8 +2366,6 @@ const privacyText={
   "Al suscribirte al boletín se registran tu correo electrónico, tu idioma y la fecha de tu suscripción. Solo se usan para enviarte novedades de Hidden "+
     "Typewriter, con base en tu consentimiento.",
   "El boletín se gestiona con el servicio Brevo, que guarda la lista y envía los correos por nosotros. No vendemos tu dirección.",
-
-
   "Conservamos tu dirección hasta que te des de baja. Puedes darte de baja con el enlace de cada boletín, y consultar, corregir o eliminar tus datos en "+
     "cualquier momento escribiéndonos. También puedes reclamar ante la autoridad de protección de datos de tu país.",
   "El episodio I se emite a través de YouTube (Google). La página muestra la imagen de portada desde YouTube, y el reproductor se carga cuando pulsas "+
@@ -2389,6 +2377,8 @@ const privacyText={
     "um dir Neuigkeiten von Hidden Typewriter zu senden, auf Grundlage deiner Einwilligung.",
   "Der Newsletter wird mit dem Dienst Brevo verwaltet, der die Liste speichert und die E-Mails für uns versendet. Wir verkaufen deine Adresse nicht.",
   "Wir speichern deine Adresse, bis du dich abmeldest. Du kannst dich über den Link in jedem Newsletter abmelden und deine Daten jederzeit einsehen, "+
+
+
     "berichtigen oder löschen lassen, indem du uns schreibst. Du kannst dich auch bei der Datenschutzbehörde deines Landes beschweren.",
   "Episode I wird über YouTube (Google) abgespielt. Die Seite zeigt das Titelbild von YouTube, und der Player wird geladen, wenn du auf Abspielen "+
     "drückst. YouTube erhält dabei technische Daten wie deine IP-Adresse." 
@@ -2419,6 +2409,7 @@ function showNote(text,state){
   note.textContent=text; 
   note.className="newsletter-note"+(state?" "+state:"");
 }
+
 // Sharing: the links always use the current address of the site
 function pageAddress(){return location.href.split("#")[0].split("?")[0];} 
 function updateShareLinks(){
@@ -2433,13 +2424,10 @@ function changeLanguage(language){
   document.documentElement.lang=language;
   const languageSelect=document.getElementById("languageSelect"); 
   if(languageSelect) languageSelect.value=language;
-
   document.querySelectorAll("[data-en]").forEach(element=>{
     const englishText=element.getAttribute("data-en")||"";
     // 1) data-xx attribute on the element, 2) translations table, 3) English 
     const translatedText=element.getAttribute("data-"+language)
-
-
       ||(translations[language]&&translations[language][englishText]) 
       ||englishText;
     // Only update a dedicated text node; preserve icons, spans, buttons and embedded media. 
@@ -2448,9 +2436,10 @@ function changeLanguage(language){
     );
     if(textNodes.length) textNodes[textNodes.length-1].textContent=translatedText;
   });
-
   const email=document.getElementById("newsletterEmail"); 
   if(email){
+
+
     email.placeholder=newsletterText.placeholder[language]||newsletterText.placeholder.en; 
     email.setAttribute("aria-label",email.placeholder); 
     document.getElementById("newsletterLanguage").value=language==="ja"?"en":language;
@@ -2464,13 +2453,13 @@ function changeLanguage(language){
     return p;
   }));
 }
+
 /* Native HTML audio controls use the existing repository MP3 directly.
    Browser handles play, pause, seek and volume without custom button scripts. */
 const audio=document.getElementById("yuitsuAudio"); 
 if(audio){
   audio.addEventListener("error",()=>console.warn("Audio failed to load:",audio.currentSrc),true);
 }
-
 // Home picture: Yurika on the motorcycle, former picture if the file is missing 
 const heroScreen=window.matchMedia("(max-width:700px)");
 function setHeroImage(){
@@ -2489,6 +2478,7 @@ function setHeroImage(){
 }
 setHeroImage(); 
 heroScreen.addEventListener("change",setHeroImage);
+
 // Time bar: real clocks, Hidden's journey, and the time since the first page (December 13, 2026) 
 const siteBirth=Date.parse("2026-12-13T13:32:01+01:00");
 const two=number=>String(number).padStart(2,"0");
@@ -2498,20 +2488,20 @@ const zoneClocks=[...document.querySelectorAll(".time-bar [data-zone]")].map(ele
 }));
 // Hidden travels: a new place and a new year every hour, the same for every visitor 
 const hiddenPlaces=[
-  "MULTIVERSE 45, 1965",
-
-
+  "MULTIVERSE 45, 1965", 
   "NORWAY, 1758", 
   "VENICE, 1574", 
-  "MULTIVERSE 12, 2140",
+  "MULTIVERSE 12, 2140", 
   "NEW YORK, 1929", 
   "ICELAND, 1104", 
   "MULTIVERSE 7, 1983", 
-  "CAIRO, 1922",
+  "CAIRO, 1922", 
   "LISBON, 1755", 
   "MULTIVERSE 88, 3021", 
   "SCOTLAND, 1296", 
-  "PARIS, 1889", 
+  "PARIS, 1889",
+
+
   "MULTIVERSE 3, 1741", 
   "PERU, 1450",
   "LONDON, 1666", 
@@ -2561,9 +2551,7 @@ const jumpAllowed=()=>!document.hidden&&!document.querySelector("#episode iframe
 function showJump(arrived,text){
   clearTimeout(jumpTimer); 
   document.getElementById("jumpLeaving").hidden=arrived; 
-  document.getElementById("jumpArrived").hidden=!arrived;
-
-
+  document.getElementById("jumpArrived").hidden=!arrived; 
   jumpBox.classList.toggle("jump-count",!arrived); 
   jumpBig.textContent=text;
   jumpBox.hidden=false; 
@@ -2575,6 +2563,8 @@ function jumpCountdown(seconds){
 function jumpArrival(place){ 
   if(!jumpAllowed()){jumpBox.hidden=true;return;}
   showJump(true,place);
+
+
   const flash=document.getElementById("jumpFlash"); 
   flash.classList.remove("on");
   void flash.offsetWidth; 
@@ -2614,6 +2604,7 @@ function hiddenJumpTo(place,step=0){
   setTimeout(()=>hiddenJumpTo(place,step+1),90);
 }
 updateTime();
+
 // Characters: the section and its menu link appear once the image is available 
 const charactersImage=new Image();
 const characterFiles=["d60528cc-8c4a-454d-a570-5cef550cb039.jpeg","characters.jpg"]; 
@@ -2624,18 +2615,21 @@ charactersImage.onload=()=>{
   document.getElementById("characters").style.setProperty("--characters-image",'url("'+charactersImage.src+'")');
   document.getElementById("characters").hidden=false; 
   document.getElementById("charactersLink").hidden=false;
-
-
 };
 window.addEventListener("load",()=>{charactersImage.src=characterFiles.shift();});
+
 // Episode I: YouTube player, with subtitles in the language of the site 
 document.getElementById("playerImage").addEventListener("error",event=>{
   event.target.src="partage.jpg";
 },{once:true});
-const cinema=document.getElementById("cinema");
 const captionBar=document.getElementById("captionBar");
 const captionButtons=[...document.querySelectorAll("[data-caption]")]; 
 const cinemaButton=document.getElementById("cinemaButton");
+const appButton=document.getElementById("appButton");
+
+
+// The full screen of the iPhone loses the subtitles: there, the YouTube app does it better
+const onPhone=/iPhone|iPod/.test(navigator.userAgent)||!document.documentElement.requestFullscreen; 
 const captionNames=["en","it","fr","es","de","ja","ru"];
 let captionLanguage="en";
 let captionChosen=false;
@@ -2670,7 +2664,8 @@ function connectPlayer(frame){
     const player=new YT.Player(frame,{host:"https://www.youtube-nocookie.com",events:{
       onReady:()=>{
         episodePlayer=player;
-        cinemaButton.hidden=false; 
+        cinemaButton.hidden=onPhone; 
+        appButton.hidden=!onPhone; 
         showCaptions(false);
       }, 
       onApiChange:()=>showCaptions(false)
@@ -2678,16 +2673,13 @@ function connectPlayer(frame){
   };
   // If the connection fails, the player comes back with YouTube's own subtitles 
   setTimeout(()=>{
-    if(episodePlayer){return;} 
+    if(episodePlayer){return;}
     captionBar.hidden=true; 
-    frame.allowFullscreen=true; 
-    frame.src=frame.src.replace(/&fs=0.*$/,"");
+    frame.src=frame.src.replace(/&(fs=0&)?enablejsapi=.*$/,"");
   },9000);
   if(window.YT&&YT.Player){start();return;} 
   window.onYouTubeIframeAPIReady=start;
-  const script=document.createElement("script");
-
-
+  const script=document.createElement("script"); 
   script.src="https://www.youtube.com/iframe_api"; 
   document.head.append(script);
 }
@@ -2696,33 +2688,28 @@ document.getElementById("playEpisode").addEventListener("click",event=>{
   player.id="episodeFrame"; 
   player.src="https://www.youtube-nocookie.com/embed/d1XK1rTgbv8?autoplay=1&rel=0&playsinline=1&hl="+currentLanguage
     +(captionLanguage==="off"?"":"&cc_load_policy=1&cc_lang_pref="+captionLanguage) 
-    +"&fs=0&enablejsapi=1&origin="+encodeURIComponent(location.origin);
+    +(onPhone?"&fs=0":"")+"&enablejsapi=1&origin="+encodeURIComponent(location.origin);
+
+
   player.title="YUIITSU EPISODE I";
   player.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"; 
   player.referrerPolicy="strict-origin-when-cross-origin";
-  player.allowFullscreen=false;
+  player.allowFullscreen=!onPhone;
   event.currentTarget.replaceWith(player);
   player.focus();
   connectPlayer(player);
-});
-function setCinema(open){
-  cinema.classList.toggle("wide",open);
-  document.body.classList.toggle("cinema-open",open);
-  const label=cinemaButton.querySelector("span");
-  label.dataset.en=open?"CLOSE":"FULL SCREEN"; 
-  label.textContent=(translations[currentLanguage]&&translations[currentLanguage][label.dataset.en])||label.dataset.en;
-}
-cinemaButton.addEventListener("click",()=>{ 
-  const open=!cinema.classList.contains("wide");
-  setCinema(open); 
-  if(open&&cinema.requestFullscreen){cinema.requestFullscreen().catch(()=>{});} 
-  if(!open&&document.fullscreenElement){document.exitFullscreen().catch(()=>{});}
 }); 
-document.addEventListener("fullscreenchange",()=>{if(!document.fullscreenElement){setCinema(false);}}); 
-document.addEventListener("keydown",event=>{
-  if(event.key==="Escape"&&cinema.classList.contains("wide")&&!document.fullscreenElement){setCinema(false);} 
+cinemaButton.addEventListener("click",()=>{
+  const frame=document.getElementById("episodeFrame"); 
+  if(frame){frame.requestFullscreen().catch(()=>{});frame.focus();}
 });
-
+// The app continues where the visitor is 
+appButton.addEventListener("click",()=>{
+  try{ 
+    appButton.href="https://youtu.be/d1XK1rTgbv8?t="+Math.floor(episodePlayer.getCurrentTime());
+    episodePlayer.pauseVideo(); 
+  }catch(error){}
+});
 // Mobile menu
 const mainNav=document.getElementById("mainNav");
 const menuToggle=document.getElementById("menuToggle"); 
@@ -2733,8 +2720,8 @@ function setMenu(open){
 }
 menuToggle.addEventListener("click",()=>setMenu(!mainNav.classList.contains("open"))); 
 mainNav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>setMenu(false)));
-changeLanguage("en");
 
+changeLanguage("en");
 const shareCopy=document.getElementById("shareCopy"); 
 shareCopy.addEventListener("click",async()=>{
   try{
@@ -2747,14 +2734,12 @@ shareCopy.addEventListener("click",async()=>{
   }catch(error){ 
     window.prompt("",pageAddress());
   } 
-});
-
-
-const shareMore=document.getElementById("shareMore"); 
-if(navigator.share){
-  shareMore.hidden=false; 
+}); 
+const shareMore=document.getElementById("shareMore");
+if(navigator.share){ 
+  shareMore.hidden=false;
   shareMore.addEventListener("click",()=>{
-    navigator.share({title:"YUIITSU Episode I",text:message("share"),url:pageAddress()}).catch(()=>{}); 
+    navigator.share({title:"YUIITSU Episode I",text:message("share"),url:pageAddress()}).catch(()=>{});
   });
 }
 // Privacy policy window
@@ -2764,6 +2749,8 @@ document.querySelectorAll(".privacy-open").forEach(link=>link.addEventListener("
   privacyDialog.showModal();
 })); 
 document.getElementById("privacyClose").addEventListener("click",()=>privacyDialog.close());
+
+
 // Newsletter: signups go to the "Newsletter" list in Brevo (form "Newsletter site"). 
 // Brevo then sends a confirmation email to the visitor.
 const brevoForm="https://590d9b56.sibforms.com/serve/"
