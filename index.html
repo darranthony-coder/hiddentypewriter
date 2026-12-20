@@ -2705,11 +2705,11 @@ document.getElementById("playEpisode").addEventListener("click",event=>{
   player.id="episodeFrame"; 
   player.src="https://www.youtube-nocookie.com/embed/d1XK1rTgbv8?autoplay=1&rel=0&playsinline=1&hl="+currentLanguage
     +(captionLanguage==="off"?"":"&cc_load_policy=1&cc_lang_pref="+captionLanguage) 
-    +(onPhone?"&fs=0":"")+"&enablejsapi=1&origin="+encodeURIComponent(location.origin);
+    +"&enablejsapi=1&origin="+encodeURIComponent(location.origin);
   player.title="YUIITSU EPISODE I";
   player.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"; 
   player.referrerPolicy="strict-origin-when-cross-origin";
-  player.allowFullscreen=!onPhone;
+  player.allowFullscreen=true;
   event.currentTarget.replaceWith(player);
   player.focus();
   connectPlayer(player);
