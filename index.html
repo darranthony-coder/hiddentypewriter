@@ -1186,15 +1186,13 @@ footer a{color:#aaa}
 .episode-card .episode-number{text-shadow:0 0 10px #000,0 1px 3px #000}
 .ep2::before{background-image:url(ep2-card.jpg);filter:blur(0) brightness(.75)}
 .ep3::before{background-image:url(ep3-card.jpg);background-position:50% 30%}
-.ep5::before{background-image:url(ep5-card.jpg);background-position:72% 40%}
+.ep5::before{background-image:url(ep5-fire.jpg);background-position:50% 45%}
 /* Episode IV stays a mystery: only a turquoise light in the dark */
 
 
-.ep4::before{background:radial-gradient(ellipse 55% 90% at 50% 115%,rgba(80,240,225,.95),rgba(25,120,125,.55) 45%,#061010 85%);
-  filter:none;
-  animation:ep4Glow 4s ease-in-out infinite}
+.ep4::before{background-image:url(ep4-hidden.jpg);background-position:50% 45%} 
 @keyframes ep4Glow{0%,100%{opacity:.75}50%{opacity:1}} 
-@media(prefers-reduced-motion:reduce){.ep4::before{animation:none}} 
+@media(prefers-reduced-motion:reduce){.ep4::before{animation:none}}
 /* v31: Yurika's message video */
 .yurika-msg{margin:46px auto 0;text-align:center} 
 .yurika-frame{position:relative;
@@ -1237,22 +1235,29 @@ footer a{color:#aaa}
   -webkit-box-decoration-break:clone; 
   box-decoration-break:clone; 
   text-shadow:0 1px 2px #000}
-@media (max-width:600px){.yk-sub span{font-size:13.5px}} 
+@media (max-width:600px){.yk-sub span{font-size:13.5px}}
+/* v33: Episode I card (out now) and the last three episodes */ 
+.ep1::before{background-image:url(https://i.ytimg.com/vi/d1XK1rTgbv8/maxresdefault.jpg);background-position:50% 35%;filter:blur(0) brightness(.7)} 
+a.ep-out{color:inherit;text-decoration:none;cursor:pointer;border-color:#b3121b;box-shadow:0 0 18px rgba(179,18,27,.35)}
+a.ep-out .episode-status{color:#ff4b55}
+a.ep-out:focus-visible{outline:2px solid #ff4b55;outline-offset:2px}
+.ep6::before{background:radial-gradient(ellipse 60% 90% at 20% 110%,rgba(200,30,30,.75),rgba(60,8,8,.5) 45%,#0b0505 85%);filter:none} 
+.ep7::before{background:radial-gradient(ellipse 60% 90% at 50% 110%,rgba(220,120,30,.7),rgba(70,30,8,.5) 45%,#0b0705 85%);filter:none} 
+.ep8::before{background:radial-gradient(ellipse 60% 90% at 80% 110%,rgba(170,170,190,.55),rgba(40,40,55,.5) 45%,#07070a 85%);filter:none}
 </style>
 </head>
 <body>
-
 <!-- TIME BAR: Italy, Japan, Hidden, and the time since the site was created --> 
 <div class="time-bar" role="group" aria-label="Clocks">
   <div class="time-clocks">
-    <span class="time-item"><b data-en="ITALY">ITALY</b> <time data-zone="Europe/Rome">00:00:00</time></span>
+
+
+    <span class="time-item"><b data-en="ITALY">ITALY</b> <time data-zone="Europe/Rome">00:00:00</time></span> 
     <span class="time-item"><b data-en="JAPAN">JAPAN</b> <time data-zone="Asia/Tokyo">00:00:00</time></span>
   </div>
   <div class="time-item time-hidden"><b>HIDDEN</b> <span id="hiddenPlace">MULTIVERSE 45, 1965</span> <span class="time-jump"><span
         data-en="NEXT JUMP">NEXT JUMP</span> <span id="hiddenJump">00:00</span></span></div> 
   <div class="time-item time-since"><b
-
-
         data-en="TYPING FOR">TYPING FOR</b> <span id="siteTimer">0 D 00:00:00</span><i class="time-cursor" aria-hidden="true"></i></div> 
 </div>
 <!-- TIME JUMP: five-second countdown, flash, then his new destination -->
@@ -1304,18 +1309,18 @@ footer a{color:#aaa}
   <a href="https://www.instagram.com/hidden_typewriter/" target="_blank" rel="noopener noreferrer">
     <span class="mini-icon instagram-icon">I</span> INSTAGRAM 
   </a>
-</div>
-</header>
+</div> 
+</header> 
 <main>
 <!-- HOME -->
+
+
 <section class="hero" id="home">
   <div class="hero-content">
     <div class="eyebrow" 
      data-en="INDEPENDENT CINEMATIC STORIES"
       data-it="STORIE CINEMATOGRAFICHE INDIPENDENTI"> 
       INDEPENDENT CINEMATIC STORIES
-
-
     </div>
     <h1>HIDDEN<br><span>TYPEWRITER</span></h1> 
     <p
@@ -1370,20 +1375,19 @@ footer a{color:#aaa}
   data-en="OUR VISION" 
   data-it="LA NOSTRA VISIONE"> 
   OUR VISION
-</div> 
+</div>
+
+
 <h2
-  data-en="Stories without limits" 
+  data-en="Stories without limits"
   data-it="Storie senza limiti"> 
   Stories without limits
 </h2>
 <p class="intro"
-
-
   data-en="Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences."> 
   Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences.
 </p>
 <p class="intro"
-
         data-en="At its heart lies the phenomenal story of the Hidden Typewriter Universe. Hidden, Daria and Nayami form a trio with Italian and Japanese roots, at the centre of captivating stories driven by music and cinematic production."> 
   At its heart lies the phenomenal story of the Hidden Typewriter Universe. Hidden, Daria and Nayami form a trio with Italian and Japanese roots, at the centre of captivating stories driven by music and cinematic production.
 </p>
@@ -1422,7 +1426,6 @@ footer a{color:#aaa}
   data-it="Scopri la serie"> 
   Discover the series
 </h2>
-
 <div class="series-card">
   <div class="poster">
     <img 
@@ -1433,22 +1436,26 @@ footer a{color:#aaa}
     <div class="yuitsu-logo-wrap">
       <img
          class="yuitsu-logo"
-         src="a_clean_graphic_png_logo_on_a_transparent_checkerb.png" 
-         alt="YUIITSU Tabula rasa logo">
+         src="a_clean_graphic_png_logo_on_a_transparent_checkerb.png"
+
+
+         alt="YUIITSU Tabula rasa logo"> 
   </div>
     <p class="unique" lang="ja">唯一<span lang="en">the only one…</span></p>
     <div class="meta" data-en="ORIGINAL SERIES · ACTION">ORIGINAL SERIES · ACTION</div>
     <h3>YUIITSU</h3>
-    <p class="story-hook" data-en="The greater the love, the deeper the pain.">The greater the love, the deeper the pain.</p>
-
-
+    <p class="story-hook" data-en="The greater the love, the deeper the pain.">The greater the love, the deeper the pain.</p> 
     <p
-        data-en="Yurika escaped a life of violence to live far from war with Hidden, the man she loves. Then he vanished without a trace. Now her father's clan is calling her back, and something called YUIITSU is awakening.">
-      Yurika escaped a life of violence to live far from war with Hidden, the man she loves. Then he vanished without a trace. Now her father's clan is calling her back, and something called YUIITSU is awakening. 
+        data-en="Yurika escaped a life of violence to live far from war with Hidden, the man she loves. Then he vanished without a trace. Now her father's clan is calling her back, and something called YUIITSU is awakening."> 
+      Yurika escaped a life of violence to live far from war with Hidden, the man she loves. Then he vanished without a trace. Now her father's clan is calling her back, and something called YUIITSU is awakening.
     </p>
-    <div class="meta" data-en="16 MIN · JAPANESE AUDIO · SUBTITLES IN 7 LANGUAGES">16 MIN · JAPANESE AUDIO · SUBTITLES IN 7 LANGUAGES</div>
+    <div class="meta" data-en="16 MIN · JAPANESE AUDIO · SUBTITLES IN 7 LANGUAGES">16 MIN · JAPANESE AUDIO · SUBTITLES IN 7 LANGUAGES</div> 
     <div class="watch-row"><a href="#episode" class="btn primary" data-en="WATCH EPISODE I">WATCH EPISODE I</a></div>
-    <div class="episode-list" aria-label="Upcoming YUIITSU episodes">
+    <div class="episode-list" aria-label="YUIITSU episodes">
+      <a class="episode-card ep1 ep-out" href="#episode">
+        <div class="episode-number">EPISODE I</div>
+        <div class="episode-status" data-en="OUT NOW">OUT NOW</div>
+      </a>
       <div class="episode-card ep2">
         <div class="episode-number">EPISODE II</div>
         <div class="episode-status episode-date" data-en="JANUARY 15">JANUARY 15</div> 
@@ -1463,6 +1470,18 @@ footer a{color:#aaa}
       </div>
       <div class="episode-card ep5">
         <div class="episode-number">EPISODE V</div>
+        <div class="episode-status" data-en="COMING SOON">COMING SOON</div> 
+      </div>
+      <div class="episode-card ep6">
+        <div class="episode-number">EPISODE VI</div>
+        <div class="episode-status" data-en="COMING SOON">COMING SOON</div> 
+      </div>
+      <div class="episode-card ep7">
+        <div class="episode-number">EPISODE VII</div>
+        <div class="episode-status" data-en="COMING SOON">COMING SOON</div> 
+      </div>
+      <div class="episode-card ep8">
+        <div class="episode-number">EPISODE VIII</div>
         <div class="episode-status" data-en="COMING SOON">COMING SOON</div> 
       </div>
     </div>
@@ -1481,10 +1500,12 @@ footer a{color:#aaa}
       <div class="caption-bar" id="captionBar" hidden>
         <span class="caption-title" data-en="SUBTITLES">SUBTITLES</span>
         <div class="caption-choices" role="group" aria-label="Subtitles">
-          <button type="button" data-caption="en" lang="en" title="English">EN</button>
+
+
+          <button type="button" data-caption="en" lang="en" title="English">EN</button> 
           <button type="button" data-caption="it" lang="it" title="Italiano">IT</button> 
           <button type="button" data-caption="fr" lang="fr" title="Français">FR</button> 
-          <button type="button" data-caption="es" lang="es" title="Español">ES</button>
+          <button type="button" data-caption="es" lang="es" title="Español">ES</button> 
           <button type="button" data-caption="de" lang="de" title="Deutsch">DE</button> 
           <button type="button" data-caption="ja" lang="ja" title="日本語">日本語</button> 
           <button type="button" data-caption="ru" lang="ru" title="Русский">РУ</button> 
@@ -1502,8 +1523,6 @@ footer a{color:#aaa}
       <a id="shareX" href="#episode" target="_blank" rel="noopener noreferrer">X</a>
       <button type="button" id="shareCopy" data-en="Copy link">Copy link</button> 
       <button type="button" id="shareMore" data-en="More..." hidden>More...</button>
-
-
     </div>
 </div>
 <div class="yurika-msg">
@@ -1541,7 +1560,9 @@ footer a{color:#aaa}
       <span class="character-jp" lang="ja">ユリカ・ダ・ヤマザキ</span>
       <p class="character-line" data-en="She left that world behind. It never left her.">She left that world behind. It never left her.</p> 
       <p
-        data-en="Daughter of a clan leader and a flawless fighter. Then the man she loves disappeared.">Daughter of a clan leader and a flawless fighter. Then the man she loves disappeared.</p> 
+        data-en="Daughter of a clan leader and a flawless fighter. Then the man she loves disappeared.">Daughter of a clan leader and a flawless fighter. Then the man she loves disappeared.</p>
+
+
     </div>
   </article>
   <article class="character-card">
@@ -1564,8 +1585,6 @@ footer a{color:#aaa}
     </div>
   </article>
   <article class="character-card">
-
-
     <div class="character-photo" role="img" aria-label="Raiken" style="background-position:75% 0%"></div> 
     <div class="character-text">
       <h3>RAIKEN</h3>
@@ -1605,6 +1624,8 @@ footer a{color:#aaa}
   <article class="character-card">
     <div class="character-photo" role="img" aria-label="Seiran" style="background-position:50% 100%"></div> 
     <div class="character-text">
+
+
       <h3>SEIRAN</h3>
       <span class="character-jp" lang="ja">晴嵐</span>
       <p class="character-line" data-en="To reach Ryūzan, you go through her.">To reach Ryūzan, you go through her.</p> 
@@ -1627,8 +1648,6 @@ footer a{color:#aaa}
       <span class="character-jp" lang="ja">黒花</span>
       <p class="character-line" data-en="Her name means black flower. She wears only white.">Her name means black flower. She wears only white.</p> 
       <p data-en="Kazehiro's wife.">Kazehiro's wife.</p>
-
-
     </div>
   </article>
 </div>
@@ -1661,12 +1680,15 @@ footer a{color:#aaa}
     <div class="comic-label" data-en="FIRST ISSUE · VOL. 1">FIRST ISSUE · VOL. 1</div> 
     <h3>HIDDEN TYPEWRITER — ISSUE #1</h3>
     <p
+
         data-en="A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story."
         data-it="Un viaggiatore. Uno scrittore. Un guardiano. Un uomo di molti mondi. Entra nell'universo di Hidden Typewriter e scopri una storia in cui le realtà sono solo un'altra storia."> 
       A traveler. A writer. A guardian. A man of many worlds. Enter the world of Hidden Typewriter and discover a story where realities are just another story.
     </p>
+
+
     <div class="comic-quote">
-      “WORDS TRAVEL FURTHER THAN BULLETS.” 
+      “WORDS TRAVEL FURTHER THAN BULLETS.”
     </div>
     <div class="notice"
       data-en="The first issue preview is presented here. More comic content will be added soon."
@@ -1687,8 +1709,6 @@ footer a{color:#aaa}
   data-en="Music & Soundtracks" 
   data-it="Musica e colonne sonore"> 
   Music & Soundtracks
-
-
 </h2>
 <p class="music-intro"
   data-en="Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms." 
@@ -1728,11 +1748,14 @@ footer a{color:#aaa}
         target="_blank" rel="noopener noreferrer">DEEZER</a>
       <a class="platform-link" 
         href="https://music.apple.com/lu/album/amami/6838495882?l=fr-FR"
+
+
         target="_blank" rel="noopener noreferrer">APPLE MUSIC</a> 
       <a class="platform-link"
         href="https://tidal.com/album/581734248/u" 
           target="_blank" rel="noopener noreferrer">TIDAL</a>
         <a class="platform-link"
+
           href="https://music.amazon.com.br/albums/B0HSQDDGL1?ref=dm_sh_4cPFP5oZ9zgR5Fs86nEyUB0XI" 
           target="_blank" rel="noopener noreferrer">AMAZON MUSIC</a>
         <a class="platform-link" 
@@ -1748,9 +1771,7 @@ footer a{color:#aaa}
         src="Vita%20da%20clone.png" alt="Vita da Clone album cover"> 
       <h3>VITA DA CLONE</h3>
       <p
-        data-en="Listen to VITA DA CLONE on your favourite music platform."
-
-
+        data-en="Listen to VITA DA CLONE on your favourite music platform." 
         data-it="Ascolta VITA DA CLONE sulla tua piattaforma musicale preferita."> 
         Listen to VITA DA CLONE on your favourite music platform.
       </p>
@@ -1789,7 +1810,9 @@ footer a{color:#aaa}
       <a class="email-order" 
         href="mailto:contact@hiddentypewriter.com?subject=Order%20-%20Ti%20sento%20ancora&body=Hello%2C%20I%20would%20like%20to%20order%20the%20full%20track%20Ti%20sento%20ancora."
         data-en="BUY / ORDER BY EMAIL" 
-        data-it="ACQUISTA / ORDINA VIA EMAIL"> 
+        data-it="ACQUISTA / ORDINA VIA EMAIL">
+
+
         BUY / ORDER BY EMAIL
       </a>
     </div>
@@ -1811,9 +1834,7 @@ footer a{color:#aaa}
         data-fr="RESTEZ CONNECTÉS" 
         data-es="MANTENTE CONECTADO" 
         data-de="BLEIB IN KONTAKT" 
-        data-ja="つながり続けよう"
-
-
+        data-ja="つながり続けよう" 
         data-it="RESTA CONNESSO"> 
         STAY CONNECTED</div>
   <div class="newsletter-card">
@@ -1848,11 +1869,13 @@ footer a{color:#aaa}
     </form>
     <label class="newsletter-consent"><input type="checkbox" id="newsletterConsent" form="newsletterForm" required><span><span
         data-en="I agree to receive news and updates from Hidden Typewriter by email. I can unsubscribe at any time."
-        data-fr="J'accepte de recevoir par email les actualités et nouveautés de Hidden Typewriter. Je peux me désinscrire à tout moment."
+        data-fr="J'accepte de recevoir par email les actualités et nouveautés de Hidden Typewriter. Je peux me désinscrire à tout moment." 
         data-es="Acepto recibir por correo electrónico las noticias y novedades de Hidden Typewriter. Puedo darme de baja en cualquier momento." 
         data-de="Ich möchte Neuigkeiten von Hidden Typewriter per E-Mail erhalten. Ich kann mich jederzeit abmelden."
         data-ja="Hidden Typewriterのニュースや最新情報をメールで受け取ることに同意します。いつでも配信を停止できます。"
         data-it="Accetto di ricevere via email notizie e novità di Hidden Typewriter. Posso annullare l'iscrizione in qualsiasi momento.">
+
+
         I agree to receive news and updates from Hidden Typewriter by email. I can unsubscribe at any time.</span> <a href="#privacy" class="privacy-open" 
         data-en="Privacy policy">Privacy policy</a></span></label>
     <p class="newsletter-note" id="newsletterNote" role="status" aria-live="polite"></p> 
@@ -1870,11 +1893,10 @@ footer a{color:#aaa}
   <p><a href="mailto:contact@hiddentypewriter.com">contact@hiddentypewriter.com</a></p> 
   <button type="button" class="btn primary" id="privacyClose" data-en="Close">Close</button>
 </dialog>
+
 <script>
 let currentLanguage="en"; 
 const translations={
-
-
  "fr": {
   "SUBTITLES": "SOUS-TITRES",
   "OFF": "SANS",
@@ -1914,6 +1936,8 @@ const translations={
   "Her name means black flower. She wears only white.": "Son nom signifie fleur noire. Elle ne porte que du blanc.",
   "Kazehiro's wife.": "L'épouse de Kazehiro.",
   "Characters": "Personnages",
+
+
   "Home": "Accueil",
   "Series": "Séries",
   "Comics": "Comics",
@@ -1936,8 +1960,6 @@ const translations={
     "réalités ne sont qu'une autre histoire.",
   "The first issue preview is presented here. More comic content will be added soon.":
     "Un aperçu du premier numéro est présenté ici. D'autres contenus seront bientôt ajoutés.",
-
-
   "OFFICIAL MUSIC": "MUSIQUE OFFICIELLE",
   "Music & Soundtracks": "Musique et bandes originales",
   "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":
@@ -1958,6 +1980,7 @@ const translations={
   "An original song from the YUIITSU universe.": "Une chanson originale issue de l'univers de YUIITSU.",
   "ORIGINAL SERIES · ACTION": "SÉRIE ORIGINALE · ACTION",
   "EPISODE I · FULL EPISODE": "ÉPISODE I · ÉPISODE COMPLET",
+  "OUT NOW": "DISPONIBLE",
   "COMING SOON": "BIENTÔT DISPONIBLE",
   "FIRST ISSUE · VOL. 1": "PREMIER NUMÉRO · VOL. 1",
   "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. Tous droits réservés.",
@@ -1974,8 +1997,10 @@ const translations={
   "At its heart lies the phenomenal story of the Hidden Typewriter Universe. Hidden, Daria and Nayami form a trio with Italian and Japanese roots, at the centre of captivating stories driven by music and cinematic production.":
     "En son cœur se trouve l'histoire phénoménale de l'univers Hidden Typewriter. Hidden, Daria et Nayami forment un trio aux racines italiennes et "+ 
     "japonaises, au centre de récits captivants portés par la musique et la production cinématographique.",
-  "Our journey begins with an original action series.": "Notre aventure commence avec une série d'action originale.",
+  "Our journey begins with an original action series.": "Notre aventure commence avec une série d'action originale.", 
   "Are you ready to discover this adventure?": "Êtes-vous prêts à découvrir cette aventure ?",
+
+
   "The greater the love, the deeper the pain.": "Plus l'amour est grand, plus la douleur est profonde.",
   "Yurika escaped a life of violence to live far from war with Hidden, the man she loves. Then he vanished without a trace. Now her father's clan is calling her back, and something called YUIITSU is awakening.":
     "Yurika a fui une vie de violence pour vivre loin de la guerre avec Hidden, l'homme qu'elle aime. Puis il a disparu sans laisser de trace. "+ 
@@ -1999,11 +2024,9 @@ const translations={
   "NEXT EPISODE": "PRÓXIMO EPISODIO",
   "Subscribers watch it from January 8, one week before everyone else.": "Los suscriptores lo ven desde el 8 de enero, una semana antes que nadie.", 
   "SUBSCRIBE FOR FREE": "SUSCRIBIRSE GRATIS",
-
-
   "CHARACTERS": "PERSONAJES",
   "Everyone has something to lose.": "Todos tienen algo que perder.",
-  "She left that world behind. It never left her.": "Ella dejó atrás ese mundo. Ese mundo nunca la dejó a ella.", 
+  "She left that world behind. It never left her.": "Ella dejó atrás ese mundo. Ese mundo nunca la dejó a ella.",
   "Daughter of a clan leader and a flawless fighter. Then the man she loves disappeared.":
     "Hija de un jefe de clan y luchadora impecable. Entonces el hombre que ama desapareció.", 
   "His power is fading.": "Su poder se desvanece.",
@@ -2039,6 +2062,8 @@ const translations={
   "OUR VISION": "NUESTRA VISIÓN",
   "Stories without limits": "Historias sin límites",
   "FEATURED ORIGINAL": "PRODUCCIÓN ORIGINAL DESTACADA",
+
+
   "Discover the series": "Descubre la serie",
   "HIDDEN TYPEWRITER COMICS": "CÓMICS HIDDEN TYPEWRITER",
   "Stories beyond the page.": "Historias más allá de la página.",
@@ -2062,8 +2087,6 @@ const translations={
   "FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM": "SIGUE A HIDDEN TYPEWRITER EN INSTAGRAM",
   "BUY / ORDER BY EMAIL": "COMPRAR / PEDIR POR EMAIL",
   "Discover TI SENTO ANCORA. Listen to a 30-second preview and contact us to order the full track.":
-
-
     "Descubre TI SENTO ANCORA. Escucha un adelanto de 30 segundos y contáctanos para pedir la canción completa.",
   "YUIITSU · OFFICIAL SOUNDTRACK": "YUIITSU · BANDA SONORA OFICIAL",
   "NEW RELEASE": "NUEVO LANZAMIENTO",
@@ -2071,6 +2094,7 @@ const translations={
   "An original song from the YUIITSU universe.": "Una canción original del universo de YUIITSU.",
   "ORIGINAL SERIES · ACTION": "SERIE ORIGINAL · ACCIÓN",
   "EPISODE I · FULL EPISODE": "EPISODIO I · EPISODIO COMPLETO",
+  "OUT NOW": "YA DISPONIBLE",
   "COMING SOON": "PRÓXIMAMENTE",
   "FIRST ISSUE · VOL. 1": "PRIMER NÚMERO · VOL. 1",
   "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. Todos los derechos reservados.",
@@ -2099,8 +2123,10 @@ const translations={
   "WATCH EPISODE II ONE WEEK EARLY: SUBSCRIBE": "VER EL EPISODIO II UNA SEMANA ANTES: SUSCRIBIRSE"
  }, 
  "de": {
-  "SUBTITLES": "UNTERTITEL",
+  "SUBTITLES": "UNTERTITEL", 
   "OFF": "AUS",
+
+
   "FULL SCREEN": "VOLLBILD",
   "FULL SCREEN IN THE YOUTUBE APP": "VOLLBILD IN DER YOUTUBE-APP",
   "HIDDEN JUMPS IN": "HIDDEN SPRINGT IN",
@@ -2125,8 +2151,6 @@ const translations={
   "Cold as her blade. She never smiles.": "Kalt wie ihre Klinge. Sie lächelt nie.",
   "A master of the katana. Only one woman dares to call herself her rival: Kazuhime.":
     "Eine Meisterin des Katana. Nur eine Frau wagt es, sich ihre Rivalin zu nennen: Kazuhime.",
-
-
   "Arrogance is her first weapon.": "Arroganz ist ihre erste Waffe.",
   "The katana is her second. One name still stands in her way: Raiken.": "Das Katana ist ihre zweite. Nur ein Name steht ihr noch im Weg: Raiken.", 
   "He never raises his voice. He never has to.": "Er erhebt nie die Stimme. Er muss es nie.",
@@ -2164,6 +2188,8 @@ const translations={
     "Hier wird eine Vorschau der ersten Ausgabe gezeigt. Weitere Comic-Inhalte folgen bald.",
   "OFFICIAL MUSIC": "OFFIZIELLE MUSIK",
   "Music & Soundtracks": "Musik und Soundtracks",
+
+
   "Discover the music of Hidden Typewriter. Listen to our releases on your favourite streaming platforms.":
     "Entdecke die Musik von Hidden Typewriter. Höre unsere Veröffentlichungen auf deinen bevorzugten Streaming-Plattformen.",
   "A MESSAGE FROM YURIKA": "EINE BOTSCHAFT VON YURIKA",
@@ -2182,14 +2208,13 @@ const translations={
   "An original song from the YUIITSU universe.": "Ein Originalsong aus dem YUIITSU-Universum.",
   "ORIGINAL SERIES · ACTION": "ORIGINALSERIE · ACTION",
   "EPISODE I · FULL EPISODE": "EPISODE I · GANZE EPISODE",
+  "OUT NOW": "JETZT ONLINE",
   "COMING SOON": "DEMNÄCHST",
   "FIRST ISSUE · VOL. 1": "ERSTE AUSGABE · VOL. 1",
   "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. Alle Rechte vorbehalten.",
   "Independent creative platform": "Unabhängige Kreativplattform",
   "Newsletter": "Newsletter",
   "WATCH EPISODE I": "EPISODE I ANSEHEN",
-
-
   "SHARE": "TEILEN",
   "Copy link": "Link kopieren",
   "More...": "Mehr...",
@@ -2223,9 +2248,11 @@ const translations={
   "JAPAN": "日本",
   "NEXT JUMP": "次の跳躍",
   "NEXT EPISODE": "次のエピソード",
-  "Subscribers watch it from January 8, one week before everyone else.": "登録者は1月8日から、一般公開より1週間早く視聴できます。",
+  "Subscribers watch it from January 8, one week before everyone else.": "登録者は1月8日から、一般公開より1週間早く視聴できます。", 
   "SUBSCRIBE FOR FREE": "無料で登録する",
   "CHARACTERS": "登場人物",
+
+
   "Everyone has something to lose.": "誰もが、失うものを抱えている。",
   "She left that world behind. It never left her.": "彼女はその世界を捨てた。だが、その世界は彼女を離さなかった。",
   "Daughter of a clan leader and a flawless fighter. Then the man she loves disappeared.": "組長の娘にして、完璧な戦士。そして、愛する男が姿を消した。", 
@@ -2251,8 +2278,6 @@ const translations={
   "Home": "ホーム",
   "Series": "シリーズ",
   "Comics": "コミック",
-
-
   "Music": "音楽",
   "INDEPENDENT CINEMATIC STORIES": "インディペンデント・シネマティック・ストーリー",
   "Discover original worlds, unforgettable characters and stories created beyond imagination.":
@@ -2283,13 +2308,16 @@ const translations={
   "FOLLOW HIDDEN TYPEWRITER ON INSTAGRAM": "InstagramでHIDDEN TYPEWRITERをフォロー",
   "BUY / ORDER BY EMAIL": "メールで購入・注文",
   "Discover TI SENTO ANCORA. Listen to a 30-second preview and contact us to order the full track.":
-    "TI SENTO ANCORAをご紹介します。30秒の試聴をお聴きいただき、フル音源のご注文はお問い合わせください。",
+    "TI SENTO ANCORAをご紹介します。30秒の試聴をお聴きいただき、フル音源のご注文はお問い合わせください。", 
   "YUIITSU · OFFICIAL SOUNDTRACK": "YUIITSU · 公式サウンドトラック",
   "NEW RELEASE": "新着リリース",
   "YUIITSU Original Soundtrack": "YUIITSU オリジナル・サウンドトラック",
   "An original song from the YUIITSU universe.": "YUIITSUの世界から生まれたオリジナル楽曲。",
   "ORIGINAL SERIES · ACTION": "オリジナルシリーズ · アクション",
+
+
   "EPISODE I · FULL EPISODE": "エピソード I · 全編",
+  "OUT NOW": "公開中",
   "COMING SOON": "近日公開",
   "FIRST ISSUE · VOL. 1": "創刊号 · VOL. 1",
   "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. 無断転載を禁じます。",
@@ -2314,8 +2342,6 @@ const translations={
     "「YUIITSU」と呼ばれる何かが目覚めようとしている。",
   "16 MIN · JAPANESE AUDIO · SUBTITLES IN 7 LANGUAGES": "16分 · 日本語音声 · 7言語字幕", 
   "PLAY EPISODE I": "エピソード I を再生",
-
-
   "JANUARY 15": "1月15日",
   "WATCH EPISODE II ONE WEEK EARLY: SUBSCRIBE": "エピソード II を1週間早く見る：登録する"
  }, 
@@ -2351,24 +2377,27 @@ const translations={
   "Head of his clan, and the father of Ryūzan.": "Capo del suo clan e padre di Ryūzan.",
   "He laughs. Everyone else looks down.": "Lui ride. Tutti gli altri abbassano lo sguardo.",
   "The son of Makoto Kirisaki. Spoiled, unpredictable, untouchable.": "Il figlio di Makoto Kirisaki. Viziato, imprevedibile, intoccabile.",
+
+
   "To reach Ryūzan, you go through her.": "Per arrivare a Ryūzan, bisogna passare da lei.",
   "His bodyguard. She is never far behind him.": "La sua guardia del corpo. Non è mai lontana da lui.",
   "Power taught him patience.": "Il potere gli ha insegnato la pazienza.",
   "A clan leader, and the owner of the Yozakura.": "Capoclan e proprietario dello Yozakura.",
-  "Her name means black flower. She wears only white.": "Il suo nome significa fiore nero. Veste solo di bianco.",
+  "Her name means black flower. She wears only white.": "Il suo nome significa fiore nero. Veste solo di bianco.", 
   "Kazehiro's wife.": "La moglie di Kazehiro.",
   "Characters": "Personaggi",
   "Discover TI SENTO ANCORA. Listen to a 30-second preview and contact us to order the full track.":
-    "Scopri TI SENTO ANCORA. Ascolta un'anteprima di 30 secondi e contattaci per ordinare il brano completo.", 
+    "Scopri TI SENTO ANCORA. Ascolta un'anteprima di 30 secondi e contattaci per ordinare il brano completo.",
   "YUIITSU · OFFICIAL SOUNDTRACK": "YUIITSU · COLONNA SONORA UFFICIALE",
   "NEW RELEASE": "NUOVA USCITA",
   "YUIITSU Original Soundtrack": "Colonna sonora originale di YUIITSU",
   "An original song from the YUIITSU universe.": "Una canzone originale dall'universo di YUIITSU.",
   "ORIGINAL SERIES · ACTION": "SERIE ORIGINALE · AZIONE",
   "EPISODE I · FULL EPISODE": "EPISODIO I · EPISODIO COMPLETO",
+  "OUT NOW": "ORA ONLINE",
   "COMING SOON": "PROSSIMAMENTE",
   "FIRST ISSUE · VOL. 1": "PRIMO NUMERO · VOL. 1",
-  "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. Tutti i diritti riservati.", 
+  "© 2026 Hidden Typewriter. All rights reserved.": "© 2026 Hidden Typewriter. Tutti i diritti riservati.",
   "Independent creative platform": "Piattaforma creativa indipendente",
   "Newsletter": "Newsletter",
   "WATCH EPISODE I": "GUARDA L'EPISODIO I",
@@ -2377,8 +2406,6 @@ const translations={
   "More...": "Altro...",
   "Privacy policy": "Informativa sulla privacy",
   "Close": "Chiudi",
-
-
   "Hidden Typewriter is an independent creative platform dedicated to original stories, unique characters and cinematic experiences.":
     "Hidden Typewriter è una piattaforma creativa indipendente dedicata a storie originali, personaggi unici ed esperienze cinematografiche.",
   "At its heart lies the phenomenal story of the Hidden Typewriter Universe. Hidden, Daria and Nayami form a trio with Italian and Japanese roots, at the centre of captivating stories driven by music and cinematic production.":
@@ -2412,7 +2439,9 @@ const newsletterText={
   "de": "Wird gesendet...", 
   "ja": "送信中...",
   "it": "Invio in corso..."
- }, 
+ },
+
+
  "ok": {
   "en": "Almost done! Open the email we just sent you and click the link to confirm. Check your spam folder too.",
   "fr": "Presque fini ! Ouvrez l'email que nous venons de vous envoyer et cliquez sur le lien pour confirmer. Regardez aussi dans les spams.", 
@@ -2438,10 +2467,8 @@ const newsletterText={
   "it": "Link copiato!"
  }, 
  "share": {
-  "en": "Watch YUIITSU Episode I on Hidden Typewriter", 
-  "fr": "Regardez YUIITSU Épisode I sur Hidden Typewriter",
-
-
+  "en": "Watch YUIITSU Episode I on Hidden Typewriter",
+  "fr": "Regardez YUIITSU Épisode I sur Hidden Typewriter", 
   "es": "Mira YUIITSU Episodio I en Hidden Typewriter",
   "de": "Sieh dir YUIITSU Episode I auf Hidden Typewriter an", 
   "ja": "Hidden TypewriterでYUIITSU エピソード I を見よう", 
@@ -2476,6 +2503,8 @@ const privacyText={
     "technical data such as your IP address." 
  ],
  "fr": [
+
+
   "Ce site est édité par Hidden Typewriter. Pour toute question sur vos données, écrivez à l'adresse ci-dessous.",
   "Quand vous vous inscrivez à la newsletter, votre adresse email, votre langue et la date de votre inscription sont enregistrées. Elles servent "+
     "uniquement à vous envoyer les nouveautés de Hidden Typewriter, sur la base de votre consentement.",
@@ -2503,8 +2532,6 @@ const privacyText={
   "Der Newsletter wird mit dem Dienst Brevo verwaltet, der die Liste speichert und die E-Mails für uns versendet. Wir verkaufen deine Adresse nicht.",
   "Wir speichern deine Adresse, bis du dich abmeldest. Du kannst dich über den Link in jedem Newsletter abmelden und deine Daten jederzeit einsehen, "+
     "berichtigen oder löschen lassen, indem du uns schreibst. Du kannst dich auch bei der Datenschutzbehörde deines Landes beschweren.",
-
-
   "Episode I wird über YouTube (Google) abgespielt. Die Seite zeigt das Titelbild von YouTube, und der Player wird geladen, wenn du auf Abspielen "+
     "drückst. YouTube erhält dabei technische Daten wie deine IP-Adresse." 
  ],
@@ -2539,6 +2566,8 @@ function showNote(text,state){
 function pageAddress(){return location.href.split("#")[0].split("?")[0];} 
 function updateShareLinks(){
   const url=encodeURIComponent(pageAddress());
+
+
   const text=encodeURIComponent(message("share")); 
   document.getElementById("shareWhatsapp").href="https://wa.me/?text="+text+"%20"+url; 
   document.getElementById("shareFacebook").href="https://www.facebook.com/sharer/sharer.php?u="+url; 
@@ -2566,8 +2595,6 @@ function updateShareLinks(){
   ui();
 })(); 
 (function(){
-
-
   const v=document.getElementById("yurikaVideo"),box=document.getElementById("yurikaSub"); 
   if(!v||!box) return;
   const C=[
@@ -2602,6 +2629,8 @@ function updateShareLinks(){
      "it":"Yurika ha accettato la missione YUIITSU…", 
      "es":"Yurika ha aceptado la misión YUIITSU…", 
      "de":"Yurika hat die YUIITSU-Mission angenommen…"
+
+
    }], 
    [12.6,15.3,{
      "ja":"どんな一族の長も、彼女を止めることはできない。", 
@@ -2629,8 +2658,6 @@ function updateShareLinks(){
    }], 
    [21.5,25.6,{
      "ja":"応援していただけるなら、PayPalのリンクもプロフィールにあります。",
-
-
      "en":"If you'd like to support us, the PayPal link is in our profile too.",
      "fr":"Si vous souhaitez nous soutenir, le lien PayPal est aussi dans notre profil.",
      "it":"Se vuoi sostenerci, anche il link PayPal è nel nostro profilo.",
@@ -2664,7 +2691,9 @@ function updateShareLinks(){
    [42.7,48.3,{
      "en":"Unforgettable moments… and lessons that can help us in our own lives.", 
      "ja":"忘れられない瞬間…そして、私たちの人生の助けになる教訓。",
-     "fr":"Des moments inoubliables… et des leçons qui pourront nous aider dans notre propre vie.", 
+     "fr":"Des moments inoubliables… et des leçons qui pourront nous aider dans notre propre vie.",
+
+
      "it":"Momenti indimenticabili… e lezioni che possono aiutarci nella nostra vita.", 
      "es":"Momentos inolvidables… y lecciones que pueden ayudarnos en nuestra propia vida.", 
      "de":"Unvergessliche Momente… und Lektionen, die uns im eigenen Leben helfen können."
@@ -2692,8 +2721,6 @@ function updateShareLinks(){
      "it":"Il primo episodio ti aspetta… il link è nella bio.",
      "es":"El primer episodio te espera… el enlace está en la bio.", 
      "de":"Die erste Folge wartet auf dich… der Link ist in der Bio."
-
-
    }]
   ];
   let shown=""; 
@@ -2727,6 +2754,8 @@ function changeLanguage(language){
     const translatedText=element.getAttribute("data-"+language)
       ||(translations[language]&&translations[language][englishText]) 
       ||englishText;
+
+
     // Only update a dedicated text node; preserve icons, spans, buttons and embedded media. 
     const textNodes=Array.from(element.childNodes).filter(
       node=>node.nodeType===Node.TEXT_NODE&&node.textContent.trim().length
@@ -2753,10 +2782,9 @@ function changeLanguage(language){
    Browser handles play, pause, seek and volume without custom button scripts. */
 const audio=document.getElementById("yuitsuAudio"); 
 if(audio){
-
-
   audio.addEventListener("error",()=>console.warn("Audio failed to load:",audio.currentSrc),true);
 }
+
 // Home picture: Yurika on the motorcycle, former picture if the file is missing 
 const heroScreen=window.matchMedia("(max-width:700px)");
 function setHeroImage(){
@@ -2787,7 +2815,9 @@ const zoneClocks=[...document.querySelectorAll(".time-bar [data-zone]")].map(ele
 const hiddenPlaces=[
   "MULTIVERSE 45, 1965", 
   "NORWAY, 1758", 
-  "VENICE, 1574", 
+  "VENICE, 1574",
+
+
   "MULTIVERSE 12, 2140", 
   "NEW YORK, 1929", 
   "ICELAND, 1104", 
@@ -2814,9 +2844,7 @@ const hiddenPlaces=[
   "FLORENCE, 1504", 
   "MULTIVERSE 52, 2399", 
   "INDIA, 1653", 
-  "CHICAGO, 1893",
-
-
+  "CHICAGO, 1893", 
   "MULTIVERSE 9, 1020", 
   "GREENLAND, 1001", 
   "NAPLES, 1632", 
@@ -2851,6 +2879,8 @@ function showJump(arrived,text){
   document.getElementById("jumpArrived").hidden=!arrived; 
   jumpBox.classList.toggle("jump-count",!arrived); 
   jumpBig.textContent=text;
+
+
   jumpBox.hidden=false; 
   jumpTimer=setTimeout(()=>{jumpBox.hidden=true;},arrived?4500:1600);
 }
@@ -2878,8 +2908,6 @@ function updateTime(){
   zoneClocks.forEach(clock=>{clock.element.textContent=clock.format.format(now);}); 
   const total=Math.max(0,Math.floor((now-siteBirth)/1000)); 
   document.getElementById("siteTimer").textContent=Math.floor(total/86400)+" D "
-
-
     +two(Math.floor(total/3600)%24)+":"+two(Math.floor(total/60)%60)+":"+two(total%60);
   const left=Math.ceil((jumpLength-now%jumpLength)/1000); 
   document.getElementById("hiddenJump").textContent=two(Math.floor(left/60)%60)+":"+two(left%60); 
@@ -2915,6 +2943,7 @@ charactersImage.onload=()=>{
 };
 window.addEventListener("load",()=>{charactersImage.src=characterFiles.shift();});
 
+
 // Episode I: YouTube player, with subtitles in the language of the site 
 document.getElementById("playerImage").addEventListener("error",event=>{
   event.target.src="partage.jpg";
@@ -2941,8 +2970,6 @@ captionButtons.forEach(button=>button.addEventListener("click",()=>{
   setCaptions(button.dataset.caption);
 })); 
 document.getElementById("languageSelect").addEventListener("change",event=>{
-
-
   if(!captionChosen){setCaptions(event.target.value);}
 });
 captionBar.hidden=false;
@@ -2976,7 +3003,9 @@ function connectPlayer(frame){
   },9000);
   if(window.YT&&YT.Player){start();return;} 
   window.onYouTubeIframeAPIReady=start;
-  const script=document.createElement("script"); 
+  const script=document.createElement("script");
+
+
   script.src="https://www.youtube.com/iframe_api"; 
   document.head.append(script);
 }
@@ -3004,10 +3033,7 @@ appButton.addEventListener("click",()=>{
     appButton.href="https://youtu.be/d1XK1rTgbv8?t="+Math.floor(episodePlayer.getCurrentTime());
     episodePlayer.pauseVideo(); 
   }catch(error){}
-
-
 });
-
 // Mobile menu
 const mainNav=document.getElementById("mainNav");
 const menuToggle=document.getElementById("menuToggle"); 
@@ -3039,6 +3065,8 @@ if(navigator.share){
   shareMore.addEventListener("click",()=>{
     navigator.share({title:"YUIITSU Episode I",text:message("share"),url:pageAddress()}).catch(()=>{});
   });
+
+
 }
 
 // Privacy policy window
@@ -3066,9 +3094,7 @@ newsletterForm.addEventListener("submit",async event=>{
   showNote(message("sending"),"");
   // Never wait more than 15 seconds for an answer
   const limit=new AbortController();
-
-
-  const timer=setTimeout(()=>limit.abort(),15000); 
+  const timer=setTimeout(()=>limit.abort(),15000);
   let result=null;
   try{
     const response=await fetch(brevoForm+"?isAjax=1",{
